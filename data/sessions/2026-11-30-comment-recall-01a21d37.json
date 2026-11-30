@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-30-comment-recall-01a21d37",
+  "date": "2026-11-30",
+  "source": "Optional Spanish recall during an ordinary conversation",
+  "lessonTheme": "Check whether there are comments",
+  "summary": "On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed.",
+  "observations": [
+    {
+      "id": "o-2026-11-30-comment-recall-01a21d37-check",
+      "kind": "prompted_recall",
+      "prompt": "Check whether there are comments. The hint supplied comprobar + si + hay and comentarios.",
+      "learnerText": "combrueba si hay commentarios",
+      "correctedText": "Comprueba si hay comentarios.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-si-whether",
+        "v-hay",
+        "v-comentarios"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Si hay is correct. Correct combrueba to comprueba and commentarios to comentarios, with one m."
+    }
+  ],
+  "nextSteps": [
+    "Recall comprueba spelling and comentarios after intervening material."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One hinted attempt; no corrected retry or mastery inferred."
+}

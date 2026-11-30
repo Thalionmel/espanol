@@ -57,7 +57,9 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 - [Checking for more problems: comprueba ending and más accent](data/sessions/2026-11-24-check-01a20876.json)
 
-## Current learning position — 27 November 2026
+## Current learning position — 30 November 2026
+
+Latest short recall: **si hay** was correct with hints. **Combrueba → comprueba** and **commentarios → comentarios** were corrected: **Comprueba si hay comentarios.** No corrected retry was observed; revisit spelling after a gap. [Session evidence](data/sessions/2026-11-30-comment-recall-01a21d37.json).
 
 Latest dedicated number practice: **del** was retained after an initial correction, and **El descuento es del cincuenta por ciento** was completely correct. **Descuente → descuento** recurred once before later correct uses. **Veinta → veinte** was retained after a price interruption; final **treinte → treinta** still needed correction. **El precio es de ciento ochenta euros** was correct after a gap. **Seisciento → seiscientos** was retained in the following **1670** sentence, where **setanta → setenta** needed correction. Next: recall these number endings after a gap. Within-session improvement does not establish mastery. [Session evidence](data/sessions/2026-11-27-numbers-01a21ca0.json).
 
