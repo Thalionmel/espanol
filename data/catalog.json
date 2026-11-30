@@ -2584,22 +2584,24 @@
       "spanish": "abre",
       "english": "open (affirmative tú command)",
       "status": "used_successfully",
-      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery.",
+      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2026-11-30, abre el video was recalled correctly without a fresh model; abre and el were correct in this transfer.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-30",
       "sessionIds": [
         "2026-11-11-13",
         "2026-11-12-02",
         "2026-11-16-01",
         "2026-11-16-04",
-        "2026-11-17-01"
+        "2026-11-17-01",
+        "2026-11-30-open-video-01a22c78"
       ],
       "observationIds": [
         "o-2026-11-11-13-5",
         "o-2026-11-12-02-open-file",
         "o-2026-11-16-01-open-profile",
         "o-2026-11-16-04-open-file",
-        "o-2026-11-17-01-open-file"
+        "o-2026-11-17-01-open-file",
+        "o-2026-11-30-open-video-01a22c78-recall"
       ]
     },
     {

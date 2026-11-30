@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-30-open-video-01a22c78",
+  "date": "2026-11-30",
+  "source": "Optional Spanish recall during an ordinary conversation",
+  "lessonTheme": "Open a video using the tú command",
+  "summary": "Abre and the masculine article el were recalled correctly without a fresh Spanish model. One successful transfer does not establish mastery.",
+  "observations": [
+    {
+      "id": "o-2026-11-30-open-video-01a22c78-recall",
+      "kind": "prompted_recall",
+      "prompt": "Say: Open the video, as a short instruction.",
+      "learnerText": "abre el video",
+      "correctedText": "Abre el vídeo.",
+      "grammarIds": [
+        "g-regular-imperative-tu"
+      ],
+      "vocabularyIds": [
+        "v-abre"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Abre and el were correct. Vídeo and video are valid regional spellings; the tutor used vídeo. Capitalization and punctuation supplied."
+    }
+  ],
+  "nextSteps": [
+    "Recall abre with the correct article after a gap."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One delayed recall; no mastery inferred."
+}
