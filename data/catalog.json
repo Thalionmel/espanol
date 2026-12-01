@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "vocabulary": [
     {
       "id": "v-quiero",
@@ -2267,9 +2267,9 @@
       "spanish": "si",
       "english": "whether / if (in an indirect yes/no question)",
       "status": "used_successfully",
-      "note": "Explained unaccented si in Dime si está lista, distinct from affirmative sí. Correctly used throughout dime-si attempts; full conditional grammar not taught. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed.",
+      "note": "Explained unaccented si in Dime si está lista, distinct from affirmative sí. Correctly used throughout dime-si attempts; full conditional grammar not taught. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "sessionIds": [
         "2026-11-11-08",
         "2026-11-11-14",
@@ -2278,7 +2278,8 @@
         "2026-11-26-recall-01a21887",
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
-        "2026-11-30-comment-recall-01a21d37"
+        "2026-11-30-comment-recall-01a21d37",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-08-tell-ready",
@@ -2293,7 +2294,8 @@
         "o-2026-11-26-recall-01a21887-check",
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
-        "o-2026-11-30-comment-recall-01a21d37-check"
+        "o-2026-11-30-comment-recall-01a21d37-check",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ]
     },
     {
@@ -2414,14 +2416,15 @@
       "id": "v-problema",
       "spanish": "problema",
       "english": "problem (masculine noun)",
-      "status": "used_with_correction",
-      "note": "Esto problema recurred after correction; then correct este choice and two complete este problema instructions. Delayed gender recall untested. Later chose masculine un correctly but changed noun ending to problemo once; corrected to problema, then singular form correctly reused.",
+      "status": "used_successfully",
+      "note": "Esto problema recurred after correction; then correct este choice and two complete este problema instructions. Delayed gender recall untested. Later chose masculine un correctly but changed noun ending to problemo once; corrected to problema, then singular form correctly reused. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-01",
       "sessionIds": [
         "2026-11-11-12",
         "2026-11-11-13",
-        "2026-11-11-15"
+        "2026-11-11-15",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-12-self-chosen-image",
@@ -2436,7 +2439,8 @@
         "o-2026-11-11-15-check-one-problem",
         "o-2026-11-11-15-tell-one-file-problem",
         "o-2026-11-11-15-check-no-one-problem",
-        "o-2026-11-11-15-singular-instead-plural"
+        "o-2026-11-11-15-singular-instead-plural",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ]
     },
     {
@@ -2654,9 +2658,9 @@
       "spanish": "comprueba",
       "english": "check / verify (affirmative tú command)",
       "status": "used_successfully",
-      "note": "Correctly used after a readiness model, then with ability clause and two sequences. Longer-gap recall untested. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed.",
+      "note": "Correctly used after a readiness model, then with ability clause and two sequences. Longer-gap recall untested. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "sessionIds": [
         "2026-11-11-14",
         "2026-11-11-15",
@@ -2666,7 +2670,8 @@
         "2026-11-26-recall-01a21887",
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
-        "2026-11-30-comment-recall-01a21d37"
+        "2026-11-30-comment-recall-01a21d37",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -2682,7 +2687,8 @@
         "o-2026-11-26-recall-01a21887-check",
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
-        "o-2026-11-30-comment-recall-01a21d37-check"
+        "o-2026-11-30-comment-recall-01a21d37-check",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ]
     },
     {
@@ -2690,9 +2696,9 @@
       "spanish": "hay",
       "english": "there is / there are",
       "status": "used_successfully",
-      "note": "Correct singular existence requests and a negative check after models. Plural target first answered with singular, then son used for existential are; corrected. Hay problemas correct in focused retry. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed.",
+      "note": "Correct singular existence requests and a negative check after models. Plural target first answered with singular, then son used for existential are; corrected. Hay problemas correct in focused retry. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "sessionIds": [
         "2026-11-11-15",
         "2026-11-12-01",
@@ -2701,7 +2707,8 @@
         "2026-11-26-recall-01a21887",
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
-        "2026-11-30-comment-recall-01a21d37"
+        "2026-11-30-comment-recall-01a21d37",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-one-problem",
@@ -2716,7 +2723,8 @@
         "o-2026-11-26-recall-01a21887-check",
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
-        "o-2026-11-30-comment-recall-01a21d37-check"
+        "o-2026-11-30-comment-recall-01a21d37-check",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ]
     },
     {
@@ -4957,12 +4965,13 @@
       "id": "g-problema-gender",
       "pattern": "el problema / este problema / attached masculine lo",
       "meaning": "Use masculine reference with problema despite its final -a.",
-      "status": "used_with_correction",
+      "status": "used_successfully",
       "explanation": "Corrected la problema to el problema. Learner used el once after a reminder, then la recurred; tutor explicitly explained the masculine noun. Correct lo in review/fix sequences does not itself prove article recall. Latest esto problema was corrected to este problema; no correct este retry yet.",
       "sessionIds": [
         "2026-11-11-12",
         "2026-11-11-13",
-        "2026-11-11-15"
+        "2026-11-11-15",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-12-self-chosen-image",
@@ -4975,10 +4984,13 @@
         "o-2026-11-11-13-3",
         "o-2026-11-11-13-4",
         "o-2026-11-11-15-check-one-problem",
-        "o-2026-11-11-15-tell-one-file-problem"
+        "o-2026-11-11-15-tell-one-file-problem",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ],
       "lastPractised": "2026-11-11",
-      "nextReview": "Esto problema recurred, followed by correct cued este and complete revisa/investiga este problema instructions. Recheck later without a fresh contrast."
+      "nextReview": "Esto problema recurred, followed by correct cued este and complete revisa/investiga este problema instructions. Recheck later without a fresh contrast.",
+      "lastSeen": "2026-12-01",
+      "note": " On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery."
     },
     {
       "id": "g-comprueba-si",
@@ -4995,7 +5007,8 @@
         "2026-11-26-recall-01a21887",
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
-        "2026-11-30-comment-recall-01a21d37"
+        "2026-11-30-comment-recall-01a21d37",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -5011,12 +5024,13 @@
         "o-2026-11-26-recall-01a21887-check",
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
-        "o-2026-11-30-comment-recall-01a21d37-check"
+        "o-2026-11-30-comment-recall-01a21d37-check",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ],
       "lastPractised": "2026-11-26",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
-      "lastSeen": "2026-11-30",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed."
+      "lastSeen": "2026-12-01",
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery."
     },
     {
       "id": "g-hay-existential",
@@ -5032,7 +5046,8 @@
         "2026-11-26-recall-01a21887",
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
-        "2026-11-30-comment-recall-01a21d37"
+        "2026-11-30-comment-recall-01a21d37",
+        "2026-12-01-problem-recall-01a23178"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-one-problem",
@@ -5047,12 +5062,13 @@
         "o-2026-11-26-recall-01a21887-check",
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
-        "o-2026-11-30-comment-recall-01a21d37-check"
+        "o-2026-11-30-comment-recall-01a21d37-check",
+        "o-2026-12-01-problem-recall-01a23178-check"
       ],
       "lastPractised": "2026-11-26",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
-      "lastSeen": "2026-11-30",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed."
+      "lastSeen": "2026-12-01",
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery."
     },
     {
       "id": "g-para-recipient",
@@ -6190,11 +6206,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 14,
-      "lastAttempt": "2026-11-30",
-      "lastAttemptSessionId": "2026-11-30-comment-recall-01a21d37",
-      "lastAttemptVariant": "On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed.",
-      "lastOutcome": "used_with_correction",
+      "attemptCount": 15,
+      "lastAttempt": "2026-12-01",
+      "lastAttemptSessionId": "2026-12-01-problem-recall-01a23178",
+      "lastAttemptVariant": "On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
+      "lastOutcome": "used_successfully",
       "nextReview": "after_a_gap"
     },
     {
