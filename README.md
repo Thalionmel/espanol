@@ -57,7 +57,9 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 - [Checking for more problems: comprueba ending and más accent](data/sessions/2026-11-24-check-01a20876.json)
 
-## Current learning position — 30 November 2026
+## Current learning position — 1 December 2026
+
+Latest option-check recall: **Comprueba si hay** was correct without a fresh verb model. With **otra opción** supplied, **una otra opcion → otra opción** needed the extra article removed and the accent restored: **Comprueba si hay otra opción.** No corrected retry observed. [Session evidence](data/sessions/2026-12-01-check-option-4e8d2b.json).
 
 Latest opening-command recall: **abre el video** was correct without a fresh Spanish model: **Abre el vídeo.** Both **abre** and **el** were correct; one successful transfer does not establish mastery. [Session evidence](data/sessions/2026-11-30-open-video-01a22c78.json).
 

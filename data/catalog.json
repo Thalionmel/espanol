@@ -3571,6 +3571,21 @@
       "observationIds": [
         "o-2026-11-30-comment-recall-01a21d37-check"
       ]
+    },
+    {
+      "id": "v-otra-opcion",
+      "spanish": "otra opción",
+      "english": "another option",
+      "status": "used_with_correction",
+      "note": "Vocabulary supplied before the attempt; learner added una and omitted the accent on opción. No independent vocabulary recall inferred.",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "sessionIds": [
+        "2026-12-01-check-option-4e8d2b"
+      ],
+      "observationIds": [
+        "o-2026-12-01-check-option-4e8d2b-check"
+      ]
     }
   ],
   "grammar": [
@@ -5008,7 +5023,8 @@
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
-        "2026-12-01-problem-recall-01a23178"
+        "2026-12-01-problem-recall-01a23178",
+        "2026-12-01-check-option-4e8d2b"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -5025,12 +5041,13 @@
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
-        "o-2026-12-01-problem-recall-01a23178-check"
+        "o-2026-12-01-problem-recall-01a23178-check",
+        "o-2026-12-01-check-option-4e8d2b-check"
       ],
       "lastPractised": "2026-11-26",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
       "lastSeen": "2026-12-01",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery."
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed."
     },
     {
       "id": "g-hay-existential",
@@ -5047,7 +5064,8 @@
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
-        "2026-12-01-problem-recall-01a23178"
+        "2026-12-01-problem-recall-01a23178",
+        "2026-12-01-check-option-4e8d2b"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-one-problem",
@@ -5063,12 +5081,13 @@
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
-        "o-2026-12-01-problem-recall-01a23178-check"
+        "o-2026-12-01-problem-recall-01a23178-check",
+        "o-2026-12-01-check-option-4e8d2b-check"
       ],
       "lastPractised": "2026-11-26",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
       "lastSeen": "2026-12-01",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery."
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed."
     },
     {
       "id": "g-para-recipient",
@@ -5273,6 +5292,21 @@
       "nextReview": "Recall del in a complete percentage sentence after intervening material.",
       "lastSeen": "2026-11-27",
       "note": "On 27 November initial de needed del, then del retained in all four later percentage attempts, including after price practice. Full 50% sentence correct; other attempts retained separate vocabulary errors."
+    },
+    {
+      "id": "g-otro-without-un",
+      "pattern": "otro / otra + noun (without un / una)",
+      "meaning": "Another or a different thing.",
+      "status": "used_with_correction",
+      "explanation": "Spanish uses otra opción, without the indefinite article una. Learner initially added una; no corrected retry observed.",
+      "sessionIds": [
+        "2026-12-01-check-option-4e8d2b"
+      ],
+      "observationIds": [
+        "o-2026-12-01-check-option-4e8d2b-check"
+      ],
+      "lastPractised": "2026-12-01",
+      "nextReview": "Recall otra opción without una after a gap."
     }
   ],
   "practiceUnits": [
@@ -6206,11 +6240,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 15,
+      "attemptCount": 16,
       "lastAttempt": "2026-12-01",
-      "lastAttemptSessionId": "2026-12-01-problem-recall-01a23178",
-      "lastAttemptVariant": "On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
-      "lastOutcome": "used_successfully",
+      "lastAttemptSessionId": "2026-12-01-check-option-4e8d2b",
+      "lastAttemptVariant": "Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed.",
+      "lastOutcome": "used_with_correction",
       "nextReview": "after_a_gap"
     },
     {

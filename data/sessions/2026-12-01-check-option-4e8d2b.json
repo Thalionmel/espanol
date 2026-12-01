@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-01-check-option-4e8d2b",
+  "date": "2026-12-01",
+  "source": "Optional Spanish practice during an ordinary conversation",
+  "lessonTheme": "Check whether another option exists",
+  "summary": "Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed.",
+  "observations": [
+    {
+      "id": "o-2026-12-01-check-option-4e8d2b-check",
+      "kind": "prompted_recall",
+      "prompt": "Say: Check whether there is another option. Vocabulary supplied: otra opción.",
+      "learnerText": "Comprueba si hay una otra opcion",
+      "correctedText": "Comprueba si hay otra opción.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential",
+        "g-otro-without-un"
+      ],
+      "vocabularyIds": [
+        "v-otra-opcion"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Comprueba si hay was correct. Omit una before otra; opción needs its written accent."
+    }
+  ],
+  "nextSteps": [
+    "Recall otra opción without una after intervening material; retain Comprueba si hay."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One recalled command with supplied noun vocabulary; no corrected retry or mastery inferred."
+}
