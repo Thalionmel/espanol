@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-01-problem-recall-01a23178",
+  "date": "2026-12-01",
+  "source": "Optional Spanish recall during an ordinary conversation",
+  "lessonTheme": "Check whether there is a problem",
+  "summary": "On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
+  "observations": [
+    {
+      "id": "o-2026-12-01-problem-recall-01a23178-check",
+      "kind": "prompted_recall",
+      "prompt": "Say: Check whether there is a problem, using the pattern from recent practice.",
+      "learnerText": "comprueba si hay un problema",
+      "correctedText": "Comprueba si hay un problema.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential",
+        "g-problema-gender"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-si-whether",
+        "v-hay",
+        "v-problema"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct, including comprueba and si hay; capitalization and punctuation supplied."
+    }
+  ],
+  "nextSteps": [
+    "Reuse comprueba si hay after intervening material; one correct recall does not establish mastery."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "English prompt only; no fresh Spanish model or word hint before the learner response."
+}
