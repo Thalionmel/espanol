@@ -3618,6 +3618,21 @@
       "observationIds": [
         "o-2026-12-01-check-option-4e8d2b-check"
       ]
+    },
+    {
+      "id": "v-otras-opciones",
+      "spanish": "otras opciones",
+      "english": "other options",
+      "status": "used_successfully",
+      "note": "Learner chose grammatical plural for a singular-target prompt; command clause was supplied as a cue. No mastery or independent command recall inferred.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-other-options-01a235c9"
+      ],
+      "observationIds": [
+        "o-2026-12-02-other-options-01a235c9-check"
+      ]
     }
   ],
   "grammar": [
@@ -5345,16 +5360,18 @@
       "id": "g-otro-without-un",
       "pattern": "otro / otra + noun (without un / una)",
       "meaning": "Another or a different thing.",
-      "status": "used_with_correction",
-      "explanation": "Spanish uses otra opción, without the indefinite article una. Learner initially added una; no corrected retry observed.",
+      "status": "used_successfully",
+      "explanation": "Spanish uses otra opción, without the indefinite article una. Learner initially added una; no corrected retry observed. On 2 December, correctly produced plural otras opciones without una after the command-clause cue; singular recall remains to revisit.",
       "sessionIds": [
-        "2026-12-01-check-option-4e8d2b"
+        "2026-12-01-check-option-4e8d2b",
+        "2026-12-02-other-options-01a235c9"
       ],
       "observationIds": [
-        "o-2026-12-01-check-option-4e8d2b-check"
+        "o-2026-12-01-check-option-4e8d2b-check",
+        "o-2026-12-02-other-options-01a235c9-check"
       ],
-      "lastPractised": "2026-12-01",
-      "nextReview": "Recall otra opción without una after a gap."
+      "lastPractised": "2026-12-02",
+      "nextReview": "Recall singular otra opción and contrast with plural otras opciones after a gap."
     }
   ],
   "practiceUnits": [
@@ -6288,11 +6305,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 16,
-      "lastAttempt": "2026-12-01",
-      "lastAttemptSessionId": "2026-12-01-check-option-4e8d2b",
-      "lastAttemptVariant": "Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed.",
-      "lastOutcome": "used_with_correction",
+      "attemptCount": 17,
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-other-options-01a235c9",
+      "lastAttemptVariant": "With Comprueba si hay cued, correctly used plural otras opciones without una. This differed from the singular target but was acknowledged as valid; independent verb and singular-accent recall not tested.",
+      "lastOutcome": "used_successfully",
       "nextReview": "after_a_gap"
     },
     {
