@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-other-options-01a235c9",
+  "date": "2026-12-02",
+  "source": "Optional Spanish practice during an ordinary conversation",
+  "lessonTheme": "Checking for other options",
+  "summary": "With Comprueba si hay supplied as a cue, produced the grammatical plural variant Comprueba si hay otras opciones. The singular prompt meant another option; tutor acknowledged the plural meaning and supplied otra opción for singular. No una-before-otras error recurred in this attempt; independent command recall and singular accent recall were not tested.",
+  "observations": [
+    {
+      "id": "o-2026-12-02-other-options-01a235c9-check",
+      "kind": "prompted_recall",
+      "prompt": "Try: Check whether there is another option. Cue supplied: Comprueba si hay…",
+      "learnerText": "Comprueba si hay otras opciones",
+      "correctedText": "Comprueba si hay otras opciones.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential",
+        "g-otro-without-un"
+      ],
+      "vocabularyIds": [
+        "v-otras-opciones"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct plural: Check whether there are other options. For singular, use otra opción."
+    }
+  ],
+  "nextSteps": [
+    "Recall singular otra opción without una after a gap, then contrast it with plural otras opciones.",
+    "Recheck the command without a supplied verb cue in a later suitable exchange."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One successful plural variant after a partial phrase cue. It does not establish independent command recall or mastery."
+}
