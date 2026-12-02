@@ -140,9 +140,15 @@
     "g-cuesta-price",
     "g-puedo-infinitive",
     "g-payment-method",
-    "g-aqui-tiene"
+    "g-aqui-tiene",
+    "g-location",
+    "g-donde-esta",
+    "g-directions-left-right"
   ],
   "nextUnitIds": [
+    "u-location-directions",
+    "u-location-question",
+    "u-receipt-request",
     "u-cafe-payment",
     "u-cafe-handover",
     "u-cafe-order",
@@ -205,7 +211,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-02-cafe-payment-01a23218",
+  "latestSessionId": "2026-12-02-receipt-location-01a23218",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
