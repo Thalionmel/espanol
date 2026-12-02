@@ -57,7 +57,9 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 - [Checking for more problems: comprueba ending and más accent](data/sessions/2026-11-24-check-01a20876.json)
 
-## Current learning position — 1 December 2026
+## Current learning position — 2 December 2026
+
+Latest price and discount lesson (1–2 December): six attempts; the last three full sentences were correct. Recalled **El descuento es del treinta por ciento**, **mil seiscientos setenta**, then **seiscientos cincuenta** on 2 December. Earlier **dscuento / de**, merged **eiscientoscincuanta**, and **setanta** needed correction. Revisit spelling and **del** after a further gap; these successes do not establish mastery. [Session evidence](data/sessions/2026-12-01-prices-01a23218.json).
 
 Latest option-check recall: **Comprueba si hay** was correct without a fresh verb model. With **otra opción** supplied, **una otra opcion → otra opción** needed the extra article removed and the accent restored: **Comprueba si hay otra opción.** No corrected retry observed. [Session evidence](data/sessions/2026-12-01-check-option-4e8d2b.json).
 
