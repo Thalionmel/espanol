@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-cafe-01a23218",
+  "date": "2026-12-02",
+  "source": "Learner requested a new topic during an ongoing Spanish lesson",
+  "lessonTheme": "Ordering drinks and asking prices at a café",
+  "summary": "Introduced Me gustaría as a polite request, con/sin leche, ¿Cuánto cuesta? and Cuesta + price. Six prompted exercises, one por favor supplement and one duplicate price-question submission. Request wording mostly retained; gusteria corrected to gustaría once, and gustaría/té/café accents supplied throughout. A requested coffee-with-milk sentence was answered as a valid tea order. Price question wording correct with a starting-phrase cue; accents/opening punctuation supplied. Cuesta tres euros correct. Final tea-with-milk order recalled after intervening price practice, with accents still supplied.",
+  "observations": [
+    {
+      "id": "o-2026-12-02-cafe-01a23218-tea-first",
+      "kind": "prompted_practice",
+      "prompt": "I'd like a tea, please. Model for coffee and vocabulary un té supplied.",
+      "learnerText": "me gustaria un te",
+      "correctedText": "Me gustaría un té, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Me gustaría un té had correct words and structure after the model. Gustaría/té accents supplied. Requested please omitted; tutor did not explicitly address that omission at this point."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-milk",
+      "kind": "prompted_practice",
+      "prompt": "I'd like a coffee with milk, please. Con leche supplied.",
+      "learnerText": "me gusteria un te con leche, por favor",
+      "correctedText": "Me gustaría un té con leche, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-con",
+        "v-leche",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Valid tea-with-milk order acknowledged, distinct from requested coffee. Gusteria corrected to gustaría; a in gustaría explained. Coffee vocabulary un café supplied."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-without-milk",
+      "kind": "prompted_practice",
+      "prompt": "I'd like a coffee without milk, please. Sin introduced.",
+      "learnerText": "me gustaria un cafe sin leche",
+      "correctedText": "Me gustaría un café sin leche, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-cafe-drink",
+        "v-sin",
+        "v-leche",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Words and main meaning correct; gustaría/café accents supplied and por favor requested to include please."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-please-supplement",
+      "kind": "supplemental_response",
+      "prompt": "Learner added please after the order correction, while a price-question prompt was pending.",
+      "learnerText": "por favor",
+      "correctedText": "por favor",
+      "grammarIds": [
+        "g-me-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-por-favor"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Accepted as a supplement to the preceding order, not a failed answer or new attempt at the price question. Tutor displayed the full polite order."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-price-question",
+      "kind": "prompted_practice",
+      "prompt": "How much does a tea cost? Starting phrase ¿Cuánto cuesta…? supplied.",
+      "learnerText": "cuanto cuesta un te?",
+      "correctedText": "¿Cuánto cuesta un té?",
+      "grammarIds": [
+        "g-cuanto-cuesta"
+      ],
+      "vocabularyIds": [
+        "v-cuanto",
+        "v-cuesta",
+        "v-te-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Words and order correct with a starting-phrase cue. Opening question mark and cuánto/té accents supplied."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-price-question-repeat",
+      "kind": "repeated_response",
+      "prompt": "Exact repeated price-question submission without a new exercise.",
+      "learnerText": "cuanto cuesta un te?",
+      "correctedText": "¿Cuánto cuesta un té?",
+      "grammarIds": [
+        "g-cuanto-cuesta"
+      ],
+      "vocabularyIds": [
+        "v-cuanto",
+        "v-cuesta",
+        "v-te-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Exact duplicate, not treated as independent recall."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-price-three",
+      "kind": "prompted_practice",
+      "prompt": "It costs three euros. Cuesta dos euros model supplied; spell out the number.",
+      "learnerText": "cuesta tres euros",
+      "correctedText": "Cuesta tres euros.",
+      "grammarIds": [
+        "g-cuesta-price"
+      ],
+      "vocabularyIds": [
+        "v-cuesta",
+        "v-tres",
+        "v-euros"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Cost statement and number correct; capitalization/punctuation supplied. Transfer after the two-euro model, not durable mastery."
+    },
+    {
+      "id": "o-2026-12-02-cafe-01a23218-order-recall",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a tea with milk, please. Recall the polite request without a new model.",
+      "learnerText": "me gustaria un te con leche por favor",
+      "correctedText": "Me gustaría un té con leche, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-con",
+        "v-leche",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete order wording recalled after intervening price practice. Gustaría/té accents and punctuation supplied; no accented retry observed."
+    }
+  ],
+  "nextSteps": [
+    "Use the polite request in a short café role-play.",
+    "Revisit gustaría spelling and written accents in gustaría, té and café after a gap.",
+    "Recall ¿Cuánto cuesta un té? without a starting-phrase cue.",
+    "Retain successful con/sin leche and Cuesta tres euros; do not infer mastery."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Six prompted exercises plus a supplemental por favor and an exact duplicate question. Accents remain a separate written-form target; keyboard limitations have not been assessed."
+}
