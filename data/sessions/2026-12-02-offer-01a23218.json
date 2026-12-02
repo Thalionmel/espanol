@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-offer-01a23218",
+  "date": "2026-12-02",
+  "source": "Continuation of a dedicated Spanish lesson requested by the learner",
+  "lessonTheme": "A customer offer with technical support, a price and a discount",
+  "summary": "Five prompted exercises and one repeated discount submission. Incluye recalled correctly throughout. Initial oferty / soporto technical corrected to oferta / soporte técnico; later oferta and soporte retained, with técnico accent still omitted twice. Initial 750-euro sentence entirely correct; final combined offer had English is and setescientos cincenta, corrected to es and setecientos cincuenta. Complete 20% discount sentence correct and repeated unchanged; repetition is not independent recall.",
+  "observations": [
+    {
+      "id": "o-2026-12-02-offer-01a23218-includes-first",
+      "kind": "prompted_recall",
+      "prompt": "The offer includes technical support.",
+      "learnerText": "la oferty incluye soporto technical",
+      "correctedText": "La oferta incluye soporte técnico.",
+      "grammarIds": [
+        "g-oferta-incluye"
+      ],
+      "vocabularyIds": [
+        "v-oferta",
+        "v-incluye",
+        "v-soporte-tecnico"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Incluye correct; oferta and the phrase soporte técnico supplied."
+    },
+    {
+      "id": "o-2026-12-02-offer-01a23218-price-750",
+      "kind": "prompted_recall",
+      "prompt": "The price is 750 euros. Spell out the number.",
+      "learnerText": "el precio es de setecientos cincuenta euros",
+      "correctedText": "El precio es de setecientos cincuenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-setecientos",
+        "v-cincuenta",
+        "v-euros"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full sentence correct without a fresh number model. Capitalization and punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-02-offer-01a23218-includes-recall",
+      "kind": "prompted_recall",
+      "prompt": "The offer includes technical support. Recall the corrected phrase.",
+      "learnerText": "La oferta incluye soporte tecnico",
+      "correctedText": "La oferta incluye soporte técnico.",
+      "grammarIds": [
+        "g-oferta-incluye"
+      ],
+      "vocabularyIds": [
+        "v-oferta",
+        "v-incluye",
+        "v-soporte-tecnico"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Words and grammar correct after an intervening price sentence; accent on técnico supplied."
+    },
+    {
+      "id": "o-2026-12-02-offer-01a23218-discount-20",
+      "kind": "prompted_recall",
+      "prompt": "The discount is 20%. Spell out the number.",
+      "learnerText": "El descuento es del veinte por ciento",
+      "correctedText": "El descuento es del veinte por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-veinte",
+        "v-por-ciento"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete sentence correct without a fresh discount model; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-02-offer-01a23218-discount-repeat",
+      "kind": "repeated_response",
+      "prompt": "Repeated the preceding 20% answer without a new exercise.",
+      "learnerText": "El descuento es del veinte por ciento",
+      "correctedText": "El descuento es del veinte por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-veinte",
+        "v-por-ciento"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Exact repeated submission after a clarification request; acknowledged as correct, not counted as a separate recall exercise."
+    },
+    {
+      "id": "o-2026-12-02-offer-01a23218-combined-offer",
+      "kind": "prompted_recall",
+      "prompt": "The offer includes technical support. The price is 750 euros. Spell out the number.",
+      "learnerText": "La oferta incluye soporte tecnico. El precio is de setescientos cincenta euros",
+      "correctedText": "La oferta incluye soporte técnico. El precio es de setecientos cincuenta euros.",
+      "grammarIds": [
+        "g-oferta-incluye",
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-oferta",
+        "v-incluye",
+        "v-soporte-tecnico",
+        "v-precio-es-de",
+        "v-setecientos",
+        "v-cincuenta",
+        "v-euros"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Oferta incluye soporte retained. Técnico accent, English is to Spanish es, setescientos to setecientos and cincenta to cincuenta corrected. No corrected retry observed."
+    }
+  ],
+  "nextSteps": [
+    "Recall soporte técnico with its accent after a gap.",
+    "Revisit setecientos cincuenta and Spanish es in a complete price sentence.",
+    "Retain successful del veinte por ciento; check again later without a model."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Five prompted exercises plus one repeated submission. Initial price sentence and discount exercise correct; final combined offer still needed corrections. No mastery inferred."
+}
