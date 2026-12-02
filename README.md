@@ -59,6 +59,8 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 ## Current learning position — 2 December 2026
 
+Latest customer-offer lesson (2 December): **incluye** was recalled correctly; after correction, **oferta** and **soporte** were retained. **Técnico** still needed its accent. Initial **El precio es de setecientos cincuenta euros** was correct; the later combined offer had **is / setescientos cincenta**, corrected to **es / setecientos cincuenta** without a retry. **El descuento es del veinte por ciento** was correct and repeated unchanged; the repetition is not independent recall. [Session evidence](data/sessions/2026-12-02-offer-01a23218.json).
+
 Latest option-check practice: with **Comprueba si hay…** supplied as a cue, correctly produced **Comprueba si hay otras opciones** (check whether there are other options). The plural was grammatical and omitted **una**; the singular target remains **otra opción**. Independent command and singular-accent recall were not tested. [Session evidence](data/sessions/2026-12-02-other-options-01a235c9.json).
 
 Latest price and discount lesson (1–2 December): six attempts; the last three full sentences were correct. Recalled **El descuento es del treinta por ciento**, **mil seiscientos setenta**, then **seiscientos cincuenta** on 2 December. Earlier **dscuento / de**, merged **eiscientoscincuanta**, and **setanta** needed correction. Revisit spelling and **del** after a further gap; these successes do not establish mastery. [Session evidence](data/sessions/2026-12-01-prices-01a23218.json).
