@@ -59,6 +59,8 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 ## Current learning position — 2 December 2026
 
+Latest new topic (2 December): café requests with **Me gustaría…**, **con / sin leche**, and price questions/answers. Final **Me gustaría un té con leche, por favor** wording recalled after intervening price practice; written accents still supplied. **Gusteria → gustaría** corrected once. **¿Cuánto cuesta un té?** wording correct with a starting-phrase cue; **Cuesta tres euros** transferred correctly after a model. Duplicate question submission is not independent recall. Next: a short role-play, followed by uncued recall and accent review. [Session evidence](data/sessions/2026-12-02-cafe-01a23218.json).
+
 Latest customer-offer lesson (2 December): **incluye** was recalled correctly; after correction, **oferta** and **soporte** were retained. **Técnico** still needed its accent. Initial **El precio es de setecientos cincuenta euros** was correct; the later combined offer had **is / setescientos cincenta**, corrected to **es / setecientos cincuenta** without a retry. **El descuento es del veinte por ciento** was correct and repeated unchanged; the repetition is not independent recall. [Session evidence](data/sessions/2026-12-02-offer-01a23218.json).
 
 Latest option-check practice: with **Comprueba si hay…** supplied as a cue, correctly produced **Comprueba si hay otras opciones** (check whether there are other options). The plural was grammatical and omitted **una**; the singular target remains **otra opción**. Independent command and singular-accent recall were not tested. [Session evidence](data/sessions/2026-12-02-other-options-01a235c9.json).
