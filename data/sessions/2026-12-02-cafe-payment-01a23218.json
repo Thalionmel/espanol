@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-cafe-payment-01a23218",
+  "date": "2026-12-02",
+  "source": "Continuation of requested Spanish lesson",
+  "lessonTheme": "Café role-play and paying by cash or card",
+  "summary": "Six responses. Combined a coffee-with-milk order and price question with correct wording; accents/punctuation supplied. Declined extras with valid No, gracias. Solo un café, café accent supplied. Cash payment question first needed in effectivo → en efectivo; card question then had Pudeo → Puedo. After an intervening handing-over phrase, correctly recalled Puedo pagar en efectivo?, needing only opening ¿. Aquí tiene, gracias wording correct after a model, aquí accent supplied.",
+  "observations": [
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-order-question",
+      "kind": "role_play_response",
+      "prompt": "Waiter: ¡Hola! ¿Qué te gustaría tomar? Translation supplied; reply with an order.",
+      "learnerText": "Me gustaria un cafe con leche por favor. Cuanto cuesta?",
+      "correctedText": "Me gustaría un café con leche, por favor. ¿Cuánto cuesta?",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin",
+        "g-cuanto-cuesta"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-cafe-drink",
+        "v-con",
+        "v-leche",
+        "v-por-favor",
+        "v-cuanto",
+        "v-cuesta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Combined order and price question correctly without a fresh answer model. Accents in gustaría/café/cuánto and question punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-decline",
+      "kind": "role_play_response",
+      "prompt": "Waiter: Cuesta tres euros. ¿Algo más? No, gracias supplied; reply.",
+      "learnerText": "No gracias. Solo un cafe.",
+      "correctedText": "No, gracias. Solo un café.",
+      "grammarIds": [],
+      "vocabularyIds": [
+        "v-gracias",
+        "v-solo",
+        "v-cafe-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Valid decline and only-a-coffee wording. Café accent and punctuation supplied. Solo does not require an accent here."
+    },
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-cash-first",
+      "kind": "role_play_response",
+      "prompt": "Can I pay in cash? ¿Puedo pagar con tarjeta? model and en efectivo translation supplied.",
+      "learnerText": "Puedo pagar in effectivo?",
+      "correctedText": "¿Puedo pagar en efectivo?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-en-efectivo"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Question structure and Puedo correct; English in → Spanish en and effectivo → efectivo with one f corrected. Opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-card",
+      "kind": "role_play_response",
+      "prompt": "Can I pay by card? Switch payment methods.",
+      "learnerText": "Pudeo pagar con tarjeta?",
+      "correctedText": "¿Puedo pagar con tarjeta?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-con-tarjeta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Pagar con tarjeta correct. Pudeo transposition corrected to puedo with p-u-e-d-o spelling; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-handover",
+      "kind": "role_play_response",
+      "prompt": "Here you are, thank you. Aquí tiene meaning and model supplied.",
+      "learnerText": "Aqui tiene, gracias",
+      "correctedText": "Aquí tiene, gracias.",
+      "grammarIds": [
+        "g-aqui-tiene"
+      ],
+      "vocabularyIds": [
+        "v-aqui-tiene",
+        "v-gracias"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Phrase and gracias correct after model. Accent in aquí and punctuation supplied; no accented retry."
+    },
+    {
+      "id": "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+      "kind": "role_play_response",
+      "prompt": "Can I pay in cash? Recall without a fresh model.",
+      "learnerText": "Puedo pagar en efectivo?",
+      "correctedText": "¿Puedo pagar en efectivo?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-en-efectivo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Puedo and en efectivo correctly recalled after intervening handing-over phrase; only opening ¿ supplied. Successful wording distinguished from question-punctuation correction."
+    }
+  ],
+  "introducedPhrases": [
+    {
+      "spanish": "¿Qué te gustaría tomar?",
+      "english": "What would you like to drink?",
+      "evidence": "Waiter prompt with translation; no learner production of this question."
+    },
+    {
+      "spanish": "¿Algo más?",
+      "english": "Anything else?",
+      "evidence": "Waiter prompt with translation; learner responded."
+    },
+    {
+      "spanish": "Son tres euros, por favor.",
+      "english": "That's three euros, please.",
+      "evidence": "Waiter model only; no learner production."
+    },
+    {
+      "spanish": "Sí, claro.",
+      "english": "Yes, of course.",
+      "evidence": "Waiter response with translation; no learner production."
+    }
+  ],
+  "nextSteps": [
+    "Recall ¿Puedo pagar con tarjeta? after a gap, keeping puedo vowel order.",
+    "Reuse en efectivo with one f and Spanish en.",
+    "Revisit written accents in aquí, café, gustaría and cuánto and opening question marks.",
+    "Use complete café exchanges with gradually fewer translations; no mastery inferred."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Six observed responses. Final cash-question wording correct after intervening material; one within-session recall does not establish durable retention. Written accents/punctuation remain separately identified."
+}
