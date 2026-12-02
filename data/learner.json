@@ -136,13 +136,13 @@
     "g-discount-percentage"
   ],
   "nextUnitIds": [
+    "u-offer-includes",
     "u-price-hundreds-recall",
     "u-discount-percentage",
     "u-price-thousands",
     "u-comprueba-si",
     "u-cien-ciento",
     "u-customer-offer",
-    "u-offer-includes",
     "u-price-hundreds-tens",
     "u-regular-imperative-tu",
     "u-open-profile",
@@ -193,7 +193,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-02-other-options-01a235c9",
+  "latestSessionId": "2026-12-02-offer-01a23218",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
