@@ -1827,10 +1827,10 @@
       "id": "v-por-favor",
       "spanish": "por favor",
       "english": "please",
-      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery.",
+      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order.",
       "status": "used_successfully",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-11-02",
         "2026-11-11-03",
@@ -1848,7 +1848,8 @@
         "2026-11-17-01",
         "2026-11-18-01",
         "2026-11-18-02",
-        "2026-11-23-offer-f13dad"
+        "2026-11-23-offer-f13dad",
+        "2026-12-02-cafe-01a23218"
       ],
       "observationIds": [
         "o-2026-11-11-02-review-function",
@@ -1893,7 +1894,12 @@
         "o-2026-11-18-01-offer-repeat",
         "o-2026-11-18-01-offer-new",
         "o-2026-11-18-02-review-function",
-        "o-2026-11-23-offer-f13dad-recall"
+        "o-2026-11-23-offer-f13dad-recall",
+        "o-2026-12-02-cafe-01a23218-tea-first",
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-01a23218-please-supplement",
+        "o-2026-12-02-cafe-01a23218-order-recall"
       ]
     },
     {
@@ -3018,7 +3024,7 @@
       "spanish": "euros",
       "english": "euros",
       "status": "used_successfully",
-      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December. Euros retained in both price statements on 2 December.",
+      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December. Euros retained in both price statements on 2 December. Correctly used in Cuesta tres euros on 2 December.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-02",
       "sessionIds": [
@@ -3029,7 +3035,8 @@
         "2026-11-18-06",
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
-        "2026-12-02-offer-01a23218"
+        "2026-12-02-offer-01a23218",
+        "2026-12-02-cafe-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-digits",
@@ -3063,7 +3070,8 @@
         "o-2026-12-01-prices-01a23218-price-1670",
         "o-2026-12-01-prices-01a23218-price-650-recall",
         "o-2026-12-02-offer-01a23218-price-750",
-        "o-2026-12-02-offer-01a23218-combined-offer"
+        "o-2026-12-02-offer-01a23218-combined-offer",
+        "o-2026-12-02-cafe-01a23218-price-three"
       ]
     },
     {
@@ -3180,15 +3188,17 @@
       "id": "v-tres",
       "spanish": "tres",
       "english": "three",
-      "status": "introduced",
-      "note": "Shown in 53 and 253 models; not attempted.",
+      "status": "used_successfully",
+      "note": "Shown in 53 and 253 models; not attempted. On 2 December correctly used tres in Cuesta tres euros after a two-euro model; one immediate transfer.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-11-18-01"
+        "2026-11-18-01",
+        "2026-12-02-cafe-01a23218"
       ],
       "observationIds": [
-        "o-2026-11-18-01-number-models"
+        "o-2026-11-18-01-number-models",
+        "o-2026-12-02-cafe-01a23218-price-three"
       ]
     },
     {
@@ -3665,6 +3675,139 @@
       ],
       "observationIds": [
         "o-2026-12-02-other-options-01a235c9-check"
+      ]
+    },
+    {
+      "id": "v-me-gustaria",
+      "spanish": "Me gustaría…",
+      "english": "I'd like…",
+      "status": "used_with_correction",
+      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-tea-first",
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ]
+    },
+    {
+      "id": "v-te-drink",
+      "spanish": "un té",
+      "english": "a tea",
+      "status": "used_with_correction",
+      "note": "Té vocabulary supplied; te used in several orders/questions, with accent supplied. No accented retry observed.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-tea-first",
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-price-question",
+        "o-2026-12-02-cafe-01a23218-price-question-repeat",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ]
+    },
+    {
+      "id": "v-cafe-drink",
+      "spanish": "un café",
+      "english": "a coffee",
+      "status": "used_with_correction",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-without-milk"
+      ]
+    },
+    {
+      "id": "v-con",
+      "spanish": "con",
+      "english": "with",
+      "status": "used_successfully",
+      "note": "Con leche introduced, used correctly in the next order and recalled after intervening price practice.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ]
+    },
+    {
+      "id": "v-sin",
+      "spanish": "sin",
+      "english": "without",
+      "status": "used_successfully",
+      "note": "Sin introduced and correctly transferred to a coffee-without-milk order.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-without-milk"
+      ]
+    },
+    {
+      "id": "v-leche",
+      "spanish": "leche",
+      "english": "milk",
+      "status": "used_successfully",
+      "note": "Correct with con and sin; final con leche recalled after price practice.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ]
+    },
+    {
+      "id": "v-cuanto",
+      "spanish": "cuánto",
+      "english": "how much",
+      "status": "used_with_correction",
+      "note": "Cuanto used correctly in a cued price question; accent supplied. Duplicate submission is not separate recall.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-price-question",
+        "o-2026-12-02-cafe-01a23218-price-question-repeat"
+      ]
+    },
+    {
+      "id": "v-cuesta",
+      "spanish": "cuesta",
+      "english": "costs / does it cost",
+      "status": "used_successfully",
+      "note": "Correctly used in a question with a starting-phrase cue, then in Cuesta tres euros after a two-euro model.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-price-question",
+        "o-2026-12-02-cafe-01a23218-price-question-repeat",
+        "o-2026-12-02-cafe-01a23218-price-three"
       ]
     }
   ],
@@ -5419,6 +5562,77 @@
       ],
       "lastPractised": "2026-12-02",
       "nextReview": "Recall singular otra opción and contrast with plural otras opciones after a gap."
+    },
+    {
+      "id": "g-me-gustaria-request",
+      "pattern": "Me gustaría + noun phrase",
+      "meaning": "Make a polite request.",
+      "status": "used_with_correction",
+      "explanation": "Taught as a useful fixed phrase meaning I'd like. Gustaría spelling corrected once; final complete order wording recalled, with accents still supplied.",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-tea-first",
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-01a23218-please-supplement",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-con-sin",
+      "pattern": "con / sin + noun",
+      "meaning": "Say with or without something.",
+      "status": "used_successfully",
+      "explanation": "Con leche and sin leche introduced; both used correctly. Final con leche recalled after intervening price practice.",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-milk",
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-01a23218-order-recall"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-cuanto-cuesta",
+      "pattern": "¿Cuánto cuesta + singular item?",
+      "meaning": "Ask how much an item costs.",
+      "status": "used_with_correction",
+      "explanation": "Correct cued question wording; opening question mark and accents in cuánto/té supplied. Independent uncued question recall pending.",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-price-question",
+        "o-2026-12-02-cafe-01a23218-price-question-repeat"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-cuesta-price",
+      "pattern": "Cuesta + amount + euros",
+      "meaning": "State how much an item costs.",
+      "status": "used_successfully",
+      "explanation": "Cuesta dos euros model supplied; learner correctly transferred Cuesta tres euros. One successful immediate transfer.",
+      "sessionIds": [
+        "2026-12-02-cafe-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-01a23218-price-three"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
     }
   ],
   "practiceUnits": [
@@ -6593,6 +6807,78 @@
       "lastAttemptSessionId": "2026-12-02-offer-01a23218",
       "lastOutcome": "used_successfully",
       "lastAttemptVariant": "Full 20% sentence correct without a fresh model. Exact repeated submission recorded separately, not counted as another exercise.",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-cafe-order",
+      "title": "Order a drink politely",
+      "grammarIds": [
+        "g-me-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-por-favor"
+      ],
+      "prompt": "Say: I'd like a tea, please.",
+      "modelAnswer": "Me gustaría un té, por favor.",
+      "feedbackFocus": "Request wording, gustaría spelling, drink choice and accents assessed separately.",
+      "attemptCount": 4,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Final tea-with-milk request wording recalled after price practice; accents in gustaría and té still supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-cafe-price-question",
+      "title": "Ask how much a drink costs",
+      "grammarIds": [
+        "g-cuanto-cuesta"
+      ],
+      "vocabularyIds": [
+        "v-cuanto",
+        "v-cuesta",
+        "v-te-drink"
+      ],
+      "prompt": "Ask: How much does a tea cost?",
+      "modelAnswer": "¿Cuánto cuesta un té?",
+      "feedbackFocus": "Recall without a starting-phrase cue; retain accents and opening question mark.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct wording with starting phrase supplied; accents and opening question mark corrected. Duplicate submission not another exercise.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-cafe-price-answer",
+      "title": "State a café price",
+      "grammarIds": [
+        "g-cuesta-price"
+      ],
+      "vocabularyIds": [
+        "v-cuesta",
+        "v-tres",
+        "v-euros"
+      ],
+      "prompt": "Say: It costs three euros.",
+      "modelAnswer": "Cuesta tres euros.",
+      "feedbackFocus": "Cuesta price construction and transfer to a different amount.",
+      "attemptCount": 1,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Cuesta tres euros correct immediately after Cuesta dos euros model.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
       "nextReview": "after_a_gap"
     }
   ]
