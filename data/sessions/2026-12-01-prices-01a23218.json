@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-01-prices-01a23218",
+  "date": "2026-12-01",
+  "completedOn": "2026-12-02",
+  "source": "Dedicated Spanish lesson requested by the learner",
+  "lessonTheme": "Recall prices and a 30% discount",
+  "summary": "Six observed attempts across 1–2 December. First three needed corrections: dscuento/de, merged eiscientoscincuanta, and setanta. Last three full sentences were correct: 30%, 1670 euros, and 650 euros. Treinta was correct from the first attempt; corrected descuento/del and setenta were reused after intervening material. Final 650 sentence correctly recalled seiscientos cincuenta with separate words. These results do not establish mastery.",
+  "observations": [
+    {
+      "id": "o-2026-12-01-prices-01a23218-discount-first",
+      "date": "2026-12-01",
+      "kind": "prompted_recall",
+      "prompt": "The discount is 30%. Spell out the number.",
+      "learnerText": "El dscuento es de treinta por ciento",
+      "correctedText": "El descuento es del treinta por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-treinta",
+        "v-por-ciento"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Treinta por ciento correct. Dscuento needed descuento; de + el becomes del."
+    },
+    {
+      "id": "o-2026-12-01-prices-01a23218-price-650-first",
+      "date": "2026-12-01",
+      "kind": "prompted_recall",
+      "prompt": "The price is 650 euros. Spell out the number.",
+      "learnerText": "El precio es de eiscientoscincuanta euros",
+      "correctedText": "El precio es de seiscientos cincuenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-euros",
+        "v-seiscientos",
+        "v-cincuenta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Price sentence structure correct. Initial s in seiscientos, cincuenta spelling and separate number words supplied."
+    },
+    {
+      "id": "o-2026-12-01-prices-01a23218-price-670",
+      "date": "2026-12-01",
+      "kind": "prompted_recall",
+      "prompt": "The price is 670 euros. Spell out the number.",
+      "learnerText": "el precio es de seiscientos setanta euros",
+      "correctedText": "El precio es de seiscientos setenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-euros",
+        "v-seiscientos",
+        "v-setenta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Seiscientos retained after correction. Setanta needed setenta, with e after t."
+    },
+    {
+      "id": "o-2026-12-01-prices-01a23218-discount-recall",
+      "date": "2026-12-01",
+      "kind": "prompted_recall",
+      "prompt": "The discount is 30%. Spell out the number.",
+      "learnerText": "El descuento es del treinta por ciento",
+      "correctedText": "El descuento es del treinta por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-treinta",
+        "v-por-ciento"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full sentence correct after two intervening price attempts. Corrected descuento and del retained; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-01-prices-01a23218-price-1670",
+      "date": "2026-12-01",
+      "kind": "prompted_recall",
+      "prompt": "The price is 1670 euros. Spell out the number.",
+      "learnerText": "El precio es de mil seiscientos setenta euros",
+      "correctedText": "El precio es de mil seiscientos setenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens",
+        "g-mil-cardinals"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-euros",
+        "v-seiscientos",
+        "v-mil",
+        "v-setenta"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Mil, seiscientos and corrected setenta all correct after intervening discount practice. Punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-01-prices-01a23218-price-650-recall",
+      "date": "2026-12-02",
+      "kind": "prompted_recall",
+      "prompt": "The price is 650 euros. Spell out the number.",
+      "learnerText": "El precio es de seiscientos cincuenta euros",
+      "correctedText": "El precio es de seiscientos cincuenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-euros",
+        "v-seiscientos",
+        "v-cincuenta"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete sentence correct on resuming the lesson on 2 December; seiscientos and cincuenta spelled correctly as separate words. Punctuation supplied."
+    }
+  ],
+  "nextSteps": [
+    "Recall full discount pattern with del after a further gap.",
+    "Revisit cincuenta versus setenta and seiscientos spelling in different prices.",
+    "Continue practical offers once number recall is secure; do not infer general number mastery."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Six observed attempts; last three complete sentences correct. Earlier corrections retained separately. No formal assessment or measured lesson duration."
+}
