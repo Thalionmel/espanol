@@ -701,13 +701,17 @@
       "spanish": "gracias",
       "english": "thank you",
       "status": "used_successfully",
-      "note": "Used spontaneously in conversation.",
+      "note": "Used spontaneously in conversation. Gracias used correctly in declining extras and handing over money/card.",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-11-10-01"
+        "2026-11-10-01",
+        "2026-12-02-cafe-payment-01a23218"
       ],
-      "observationIds": []
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-decline",
+        "o-2026-12-02-cafe-payment-01a23218-handover"
+      ]
     },
     {
       "id": "v-bueno",
@@ -1827,7 +1831,7 @@
       "id": "v-por-favor",
       "spanish": "por favor",
       "english": "please",
-      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order.",
+      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order. Por favor retained in café order.",
       "status": "used_successfully",
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-12-02",
@@ -1849,7 +1853,8 @@
         "2026-11-18-01",
         "2026-11-18-02",
         "2026-11-23-offer-f13dad",
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-11-11-02-review-function",
@@ -1899,7 +1904,8 @@
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-please-supplement",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ]
     },
     {
@@ -3682,17 +3688,19 @@
       "spanish": "Me gustaría…",
       "english": "I'd like…",
       "status": "used_with_correction",
-      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied.",
+      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied. Later café role-play recalled request wording; gustaría accent supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ]
     },
     {
@@ -3719,14 +3727,17 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
-        "o-2026-12-02-cafe-01a23218-without-milk"
+        "o-2026-12-02-cafe-01a23218-without-milk",
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-02-cafe-payment-01a23218-decline"
       ]
     },
     {
@@ -3734,15 +3745,17 @@
       "spanish": "con",
       "english": "with",
       "status": "used_successfully",
-      "note": "Con leche introduced, used correctly in the next order and recalled after intervening price practice.",
+      "note": "Con leche introduced, used correctly in the next order and recalled after intervening price practice. Con leche retained in café order.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-milk",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ]
     },
     {
@@ -3765,16 +3778,18 @@
       "spanish": "leche",
       "english": "milk",
       "status": "used_successfully",
-      "note": "Correct with con and sin; final con leche recalled after price practice.",
+      "note": "Correct with con and sin; final con leche recalled after price practice. Leche retained in café order.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ]
     },
     {
@@ -3782,15 +3797,17 @@
       "spanish": "cuánto",
       "english": "how much",
       "status": "used_with_correction",
-      "note": "Cuanto used correctly in a cued price question; accent supplied. Duplicate submission is not separate recall.",
+      "note": "Cuanto used correctly in a cued price question; accent supplied. Duplicate submission is not separate recall. Cuanto cuesta? added spontaneously to order; cuánto accent and opening ¿ supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-question",
-        "o-2026-12-02-cafe-01a23218-price-question-repeat"
+        "o-2026-12-02-cafe-01a23218-price-question-repeat",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ]
     },
     {
@@ -3798,16 +3815,113 @@
       "spanish": "cuesta",
       "english": "costs / does it cost",
       "status": "used_successfully",
-      "note": "Correctly used in a question with a starting-phrase cue, then in Cuesta tres euros after a two-euro model.",
+      "note": "Correctly used in a question with a starting-phrase cue, then in Cuesta tres euros after a two-euro model. Cuesta retained in price question added to café order.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-question",
         "o-2026-12-02-cafe-01a23218-price-question-repeat",
-        "o-2026-12-02-cafe-01a23218-price-three"
+        "o-2026-12-02-cafe-01a23218-price-three",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
+      ]
+    },
+    {
+      "id": "v-solo",
+      "spanish": "solo",
+      "english": "only / just",
+      "status": "used_successfully",
+      "note": "Spontaneously used Solo un café to limit an order; solo needs no accent here.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-decline"
+      ]
+    },
+    {
+      "id": "v-puedo",
+      "spanish": "puedo",
+      "english": "I can / can I",
+      "status": "used_successfully",
+      "note": "Puedo initially correct in cash question; Pudeo transposition then corrected for card question. Puedo correctly recalled in final cash question after intervening phrase.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-cash-first",
+        "o-2026-12-02-cafe-payment-01a23218-card",
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+      ]
+    },
+    {
+      "id": "v-pagar",
+      "spanish": "pagar",
+      "english": "to pay",
+      "status": "used_successfully",
+      "note": "Correct pagar after puedo in cash/card questions and final recall.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-cash-first",
+        "o-2026-12-02-cafe-payment-01a23218-card",
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+      ]
+    },
+    {
+      "id": "v-en-efectivo",
+      "spanish": "en efectivo",
+      "english": "in cash",
+      "status": "used_successfully",
+      "note": "Initial in effectivo corrected to Spanish en efectivo with one f. Correct final recall after intervening phrase.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-cash-first",
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+      ]
+    },
+    {
+      "id": "v-con-tarjeta",
+      "spanish": "con tarjeta",
+      "english": "by card",
+      "status": "used_successfully",
+      "note": "Model supplied; correctly recalled in card-payment question, whose separate Pudeo error was corrected.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-card"
+      ]
+    },
+    {
+      "id": "v-aqui-tiene",
+      "spanish": "Aquí tiene.",
+      "english": "Here you are. (polite)",
+      "status": "used_with_correction",
+      "note": "Model introduced for handing over money/card. Aqui tiene, gracias retained wording; aquí accent supplied.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-handover"
       ]
     }
   ],
@@ -5570,18 +5684,21 @@
       "status": "used_with_correction",
       "explanation": "Taught as a useful fixed phrase meaning I'd like. Gustaría spelling corrected once; final complete order wording recalled, with accents still supplied.",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-please-supplement",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "nextReview": "after_a_gap",
+      "note": "Request wording recalled in coffee-with-milk role-play; written accent supplied."
     },
     {
       "id": "g-con-sin",
@@ -5590,16 +5707,19 @@
       "status": "used_successfully",
       "explanation": "Con leche and sin leche introduced; both used correctly. Final con leche recalled after intervening price practice.",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
-        "o-2026-12-02-cafe-01a23218-order-recall"
+        "o-2026-12-02-cafe-01a23218-order-recall",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "nextReview": "after_a_gap",
+      "note": "Con leche correctly recalled in café role-play."
     },
     {
       "id": "g-cuanto-cuesta",
@@ -5608,15 +5728,18 @@
       "status": "used_with_correction",
       "explanation": "Correct cued question wording; opening question mark and accents in cuánto/té supplied. Independent uncued question recall pending.",
       "sessionIds": [
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-02-cafe-payment-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-question",
-        "o-2026-12-02-cafe-01a23218-price-question-repeat"
+        "o-2026-12-02-cafe-01a23218-price-question-repeat",
+        "o-2026-12-02-cafe-payment-01a23218-order-question"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "nextReview": "after_a_gap",
+      "note": "Price question wording added correctly to order without a fresh answer model; cuánto accent/opening ¿ supplied."
     },
     {
       "id": "g-cuesta-price",
@@ -5629,6 +5752,58 @@
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-three"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-puedo-infinitive",
+      "pattern": "¿Puedo + infinitive + …?",
+      "meaning": "Ask whether I can do something.",
+      "status": "used_successfully",
+      "explanation": "Payment question model introduced. Puedo pagar correct first; Pudeo transposition corrected, then Puedo pagar recalled after intervening phrase. Question punctuation supplied separately.",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-cash-first",
+        "o-2026-12-02-cafe-payment-01a23218-card",
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-payment-method",
+      "pattern": "pagar en efectivo / pagar con tarjeta",
+      "meaning": "Specify cash or card payment.",
+      "status": "used_successfully",
+      "explanation": "Cash expression needs en efectivo, with one f; initial English in and doubled f corrected. Con tarjeta correct; en efectivo recalled after intervening phrase.",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-cash-first",
+        "o-2026-12-02-cafe-payment-01a23218-card",
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-aqui-tiene",
+      "pattern": "Aquí tiene.",
+      "meaning": "Politely hand something to someone.",
+      "status": "used_with_correction",
+      "explanation": "Taught as a fixed phrase meaning Here you are. Wording used correctly with gracias after model; aquí accent supplied. No conjugation mastery inferred.",
+      "sessionIds": [
+        "2026-12-02-cafe-payment-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-cafe-payment-01a23218-handover"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
@@ -6823,14 +6998,14 @@
       "prompt": "Say: I'd like a tea, please.",
       "modelAnswer": "Me gustaría un té, por favor.",
       "feedbackFocus": "Request wording, gustaría spelling, drink choice and accents assessed separately.",
-      "attemptCount": 4,
+      "attemptCount": 5,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Final tea-with-milk request wording recalled after price practice; accents in gustaría and té still supplied.",
+      "lastAttemptVariant": "Coffee-with-milk order recalled in role-play; gustaría/café accents and punctuation supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
+      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
       "nextReview": "after_a_gap"
     },
     {
@@ -6847,14 +7022,14 @@
       "prompt": "Ask: How much does a tea cost?",
       "modelAnswer": "¿Cuánto cuesta un té?",
       "feedbackFocus": "Recall without a starting-phrase cue; retain accents and opening question mark.",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Correct wording with starting phrase supplied; accents and opening question mark corrected. Duplicate submission not another exercise.",
+      "lastAttemptVariant": "Price question added correctly to order without a fresh answer model; cuánto accent/opening ¿ supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
+      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
       "nextReview": "after_a_gap"
     },
     {
@@ -6879,6 +7054,55 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-02",
       "lastAttemptSessionId": "2026-12-02-cafe-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-cafe-payment",
+      "title": "Ask to pay by cash or card",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-en-efectivo",
+        "v-con-tarjeta"
+      ],
+      "prompt": "Ask: Can I pay in cash?",
+      "modelAnswer": "¿Puedo pagar en efectivo?",
+      "feedbackFocus": "Puedo vowel order, Spanish en efectivo with one f, con tarjeta and question punctuation assessed separately.",
+      "attemptCount": 3,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Cash expression and puedo corrected in earlier attempts; final cash question wording recalled correctly after intervening handing-over phrase. Opening ¿ supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-cafe-handover",
+      "title": "Politely hand over money or a card",
+      "grammarIds": [
+        "g-aqui-tiene"
+      ],
+      "vocabularyIds": [
+        "v-aqui-tiene",
+        "v-gracias"
+      ],
+      "prompt": "Say: Here you are, thank you.",
+      "modelAnswer": "Aquí tiene, gracias.",
+      "feedbackFocus": "Recall the fixed polite phrase and aquí accent.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct wording immediately after model; aquí accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
       "nextReview": "after_a_gap"
     }
   ]
