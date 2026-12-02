@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-receipt-location-01a23218",
+  "date": "2026-12-02",
+  "source": "Continuation of requested Spanish lesson",
+  "lessonTheme": "A receipt, finding the exit and location with estar",
+  "summary": "Six responses. Quiero pagar en efectivo, por favor fully correct. Receipt request retained Me gustaría wording and new recibo; gustaría accent supplied. Where-is-exit question had correct wording, accents/opening punctuation supplied. Both location statements used es instead of está despite feedback. In a focused verb-gap exercise, learner chose esta correctly but wrote al al izquierda; corrected to a la izquierda. Baño ñ and está accent still supplied. No independent complete location-statement success observed.",
+  "observations": [
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-payment-choice",
+      "kind": "role_play_response",
+      "prompt": "Waiter: ¿En efectivo o con tarjeta? Reply with your choice, adding please.",
+      "learnerText": "Quiero pagar en efectivo, por favor",
+      "correctedText": "Quiero pagar en efectivo, por favor.",
+      "grammarIds": [
+        "g-quiero-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-quiero",
+        "v-pagar",
+        "v-en-efectivo",
+        "v-por-favor"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Valid full cash-payment statement with quiero + infinitive. Punctuation supplied. This exercise tested a choice, not a permission question."
+    },
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-receipt",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a receipt, please. Un recibo supplied; use the polite request learned earlier.",
+      "learnerText": "Me gustaria un recibo por favor",
+      "correctedText": "Me gustaría un recibo, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-recibo",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct words and request pattern, including new recibo. Gustaría accent and punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-where-exit",
+      "kind": "prompted_transfer",
+      "prompt": "Where is the exit? ¿Dónde está el baño? model and la salida supplied.",
+      "learnerText": "Donde esta la salida?",
+      "correctedText": "¿Dónde está la salida?",
+      "grammarIds": [
+        "g-location",
+        "g-donde-esta"
+      ],
+      "vocabularyIds": [
+        "v-donde-esta",
+        "v-salida"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct question wording and está choice after model. Accents in dónde/está and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-bathroom-left",
+      "kind": "prompted_transfer",
+      "prompt": "The bathroom is on the left. Está a la derecha model and a la izquierda meaning supplied.",
+      "learnerText": "El bano es a la izquierda",
+      "correctedText": "El baño está a la izquierda.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-bano",
+        "v-a-la-izquierda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "A la izquierda correctly retained. Es corrected to está for location; baño ñ supplied."
+    },
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-exit-right",
+      "kind": "prompted_transfer",
+      "prompt": "The exit is on the right, following location feedback.",
+      "learnerText": "La salida es a la derecha",
+      "correctedText": "La salida está a la derecha.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-salida",
+        "v-a-la-derecha"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "La salida and a la derecha correct. Es recurred despite preceding correction; está supplied again and explained as is located."
+    },
+    {
+      "id": "o-2026-12-02-receipt-location-01a23218-location-gap",
+      "kind": "focused_gap_fill",
+      "prompt": "Complete the missing verb: El baño ___ a la izquierda. Focused scaffold after two es errors.",
+      "learnerText": "el bano esta al al izquierda",
+      "correctedText": "El baño está a la izquierda.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-bano",
+        "v-a-la-izquierda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct verb choice esta in focused practice; accent supplied. Al al izquierda corrected to the three-word chunk a la izquierda; baño ñ supplied. This does not establish independent full-sentence recall."
+    }
+  ],
+  "nextSteps": [
+    "Revisit está for location after intervening material; two full statements used es.",
+    "Practise a la izquierda as a three-word chunk while retaining correct a la derecha.",
+    "Recall ¿Dónde está la salida? with accents/opening punctuation and new bathroom spelling baño.",
+    "Retain correct receipt-request words and cash-payment statement; revisit gustaría accent."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Six observed responses. Correct focused verb choice is separate from spontaneous location use; direction spelling and diacritics remain review targets."
+}
