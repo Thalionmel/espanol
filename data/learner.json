@@ -137,9 +137,14 @@
     "g-me-gustaria-request",
     "g-con-sin",
     "g-cuanto-cuesta",
-    "g-cuesta-price"
+    "g-cuesta-price",
+    "g-puedo-infinitive",
+    "g-payment-method",
+    "g-aqui-tiene"
   ],
   "nextUnitIds": [
+    "u-cafe-payment",
+    "u-cafe-handover",
     "u-cafe-order",
     "u-cafe-price-question",
     "u-cafe-price-answer",
@@ -200,7 +205,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-02-cafe-01a23218",
+  "latestSessionId": "2026-12-02-cafe-payment-01a23218",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
