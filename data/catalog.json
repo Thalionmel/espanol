@@ -2870,19 +2870,23 @@
       "spanish": "una oferta",
       "english": "an offer",
       "status": "used_successfully",
-      "note": "Correctly used after supplied vocabulary.",
+      "note": "Correctly used after supplied vocabulary. On 2 December oferty corrected to oferta, retained in the following recall and combined offer.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-18-01",
-        "2026-11-23-offer-f13dad"
+        "2026-11-23-offer-f13dad",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-offer-first",
         "o-2026-11-18-01-offer-repeat",
         "o-2026-11-18-01-offer-new",
         "o-2026-11-18-01-includes",
-        "o-2026-11-23-offer-f13dad-recall"
+        "o-2026-11-23-offer-f13dad-recall",
+        "o-2026-12-02-offer-01a23218-includes-first",
+        "o-2026-12-02-offer-01a23218-includes-recall",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -2923,14 +2927,18 @@
       "spanish": "incluye",
       "english": "includes",
       "status": "used_successfully",
-      "note": "Correct immediate use in La oferta incluye after phrase model.",
+      "note": "Correct immediate use in La oferta incluye after phrase model. Incluye correctly recalled throughout three offer attempts on 2 December.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-11-18-01"
+        "2026-11-18-01",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
-        "o-2026-11-18-01-includes"
+        "o-2026-11-18-01-includes",
+        "o-2026-12-02-offer-01a23218-includes-first",
+        "o-2026-12-02-offer-01a23218-includes-recall",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -2938,22 +2946,26 @@
       "spanish": "soporte técnico",
       "english": "technical support",
       "status": "used_with_correction",
-      "note": "Attempted soporto technico; spelling corrected. No corrected retry.",
+      "note": "Attempted soporto technico; spelling corrected. No corrected retry. On 2 December soporto technical corrected to soporte técnico. Later soporte tecnico retained the words twice, but accent on técnico still supplied; no accented retry.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-11-18-01"
+        "2026-11-18-01",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
-        "o-2026-11-18-01-includes"
+        "o-2026-11-18-01-includes",
+        "o-2026-12-02-offer-01a23218-includes-first",
+        "o-2026-12-02-offer-01a23218-includes-recall",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
       "id": "v-precio-es-de",
       "spanish": "El precio es de…",
       "english": "The price is…",
-      "status": "used_successfully",
-      "note": "Correct price statements with digits and written-out numbers after phrase model. Price pattern correct in all four price attempts during 1–2 December.",
+      "status": "used_with_correction",
+      "note": "Correct price statements with digits and written-out numbers after phrase model. Price pattern correct in all four price attempts during 1–2 December. Initial price pattern correct on 2 December; final combined offer used English is, corrected to Spanish es.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-02",
       "sessionIds": [
@@ -2963,7 +2975,8 @@
         "2026-11-18-05",
         "2026-11-18-06",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-digits",
@@ -2995,7 +3008,9 @@
         "o-2026-12-01-prices-01a23218-price-650-first",
         "o-2026-12-01-prices-01a23218-price-670",
         "o-2026-12-01-prices-01a23218-price-1670",
-        "o-2026-12-01-prices-01a23218-price-650-recall"
+        "o-2026-12-01-prices-01a23218-price-650-recall",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -3003,7 +3018,7 @@
       "spanish": "euros",
       "english": "euros",
       "status": "used_successfully",
-      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December.",
+      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December. Euros retained in both price statements on 2 December.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-02",
       "sessionIds": [
@@ -3013,7 +3028,8 @@
         "2026-11-18-05",
         "2026-11-18-06",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-digits",
@@ -3045,7 +3061,9 @@
         "o-2026-12-01-prices-01a23218-price-650-first",
         "o-2026-12-01-prices-01a23218-price-670",
         "o-2026-12-01-prices-01a23218-price-1670",
-        "o-2026-12-01-prices-01a23218-price-650-recall"
+        "o-2026-12-01-prices-01a23218-price-650-recall",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -3074,8 +3092,8 @@
       "id": "v-cincuenta",
       "spanish": "cincuenta",
       "english": "fifty",
-      "status": "used_successfully",
-      "note": "Correct in 250 and 258 immediately after models; delayed recall untested. Later cinquenta needed spelling correction; correctly retained cincuenta in two following sentences for 650 and 550. Later cinuenta omitted c; corrected cincuenta retained in following 850 and 1650. Recurring spelling target, despite successful uses. Correctly recalled cincuenta for 50% on 19 November without a fresh number model; surrounding grammar needed correction. Cincuanta in a merged number needed cincuenta; complete seiscientos cincuenta correctly recalled on 2 December after intervening material.",
+      "status": "used_with_correction",
+      "note": "Correct in 250 and 258 immediately after models; delayed recall untested. Later cinquenta needed spelling correction; correctly retained cincuenta in two following sentences for 650 and 550. Later cinuenta omitted c; corrected cincuenta retained in following 850 and 1650. Recurring spelling target, despite successful uses. Correctly recalled cincuenta for 50% on 19 November without a fresh number model; surrounding grammar needed correction. Cincuanta in a merged number needed cincuenta; complete seiscientos cincuenta correctly recalled on 2 December after intervening material. On 2 December cincuenta correct in initial 750 sentence; later combined offer had cincenta, corrected with no retry.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-02",
       "sessionIds": [
@@ -3085,7 +3103,8 @@
         "2026-11-18-06",
         "2026-11-19-01",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-250",
@@ -3103,7 +3122,9 @@
         "o-2026-11-27-numbers-01a21ca0-discount-50",
         "o-2026-11-27-numbers-01a21ca0-price-650",
         "o-2026-12-01-prices-01a23218-price-650-first",
-        "o-2026-12-01-prices-01a23218-price-650-recall"
+        "o-2026-12-01-prices-01a23218-price-650-recall",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -3299,16 +3320,19 @@
       "spanish": "setecientos",
       "english": "seven hundred",
       "status": "used_with_correction",
-      "note": "First correct setecientos in a 700 sentence when 750 requested; then seteciento omitted final s. Full 750 model supplied; corrected retry pending.",
+      "note": "First correct setecientos in a 700 sentence when 750 requested; then seteciento omitted final s. Full 750 model supplied; corrected retry pending. On 2 December setecientos correct in 750 without a fresh model; final combined offer had setescientos, corrected with no retry.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-11-18-03"
+        "2026-11-18-03",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-03-750-first",
         "o-2026-11-18-03-750-retry",
-        "o-2026-11-18-03-hundred-models"
+        "o-2026-11-18-03-hundred-models",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ]
     },
     {
@@ -3453,15 +3477,16 @@
       "spanish": "descuento",
       "english": "discount",
       "status": "used_successfully",
-      "note": "Initially copied correctly, then discuento recurred twice. Corrected with des-cuen-to breakdown; final two-sentence offer spelled descuento correctly. Correct spelling recalled on 19 November; sentence still needed de → del. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November descuente recurred in two attempts; descuento was correct in three others, including the last two discount attempts. Revisit final o after a gap. On 1 December dscuento needed descuento; full descuento correctly recalled after two price attempts.",
+      "note": "Initially copied correctly, then discuento recurred twice. Corrected with des-cuen-to breakdown; final two-sentence offer spelled descuento correctly. Correct spelling recalled on 19 November; sentence still needed de → del. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November descuente recurred in two attempts; descuento was correct in three others, including the last two discount attempts. Revisit final o after a gap. On 1 December dscuento needed descuento; full descuento correctly recalled after two price attempts. Descuento correct in 20% sentence on 2 December and its exact repeated submission.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-18-06",
         "2026-11-19-01",
         "2026-11-23-01",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -3476,7 +3501,9 @@
         "o-2026-11-27-numbers-01a21ca0-discount-50",
         "o-2026-11-27-numbers-01a21ca0-discount-30-final",
         "o-2026-12-01-prices-01a23218-discount-first",
-        "o-2026-12-01-prices-01a23218-discount-recall"
+        "o-2026-12-01-prices-01a23218-discount-recall",
+        "o-2026-12-02-offer-01a23218-discount-20",
+        "o-2026-12-02-offer-01a23218-discount-repeat"
       ]
     },
     {
@@ -3499,18 +3526,21 @@
       "spanish": "veinte",
       "english": "twenty",
       "status": "used_successfully",
-      "note": "Initially joined diez and veinte for requested 20%. After clarification, final veinte por ciento was correct. On 27 November veinta needed veinte; correctly recalled veinte after intervening price practice.",
+      "note": "Initially joined diez and veinte for requested 20%. After clarification, final veinte por ciento was correct. On 27 November veinta needed veinte; correctly recalled veinte after intervening price practice. Veinte correctly recalled for 20% on 2 December; repeated unchanged without a new exercise.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-18-06",
-        "2026-11-27-numbers-01a21ca0"
+        "2026-11-27-numbers-01a21ca0",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
         "o-2026-11-18-06-mini-offer",
         "o-2026-11-27-numbers-01a21ca0-discount-20-first",
-        "o-2026-11-27-numbers-01a21ca0-discount-20-recall"
+        "o-2026-11-27-numbers-01a21ca0-discount-20-recall",
+        "o-2026-12-02-offer-01a23218-discount-20",
+        "o-2026-12-02-offer-01a23218-discount-repeat"
       ]
     },
     {
@@ -3518,15 +3548,16 @@
       "spanish": "por ciento",
       "english": "percent",
       "status": "used_successfully",
-      "note": "Learner asked about the percentage expression. Explained por ciento = percent and separate number slot; final 20% phrase correct. Correctly used por ciento on 19 November; de → del corrected separately. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. Por ciento correct in both 30% attempts on 1 December.",
+      "note": "Learner asked about the percentage expression. Explained por ciento = percent and separate number slot; final 20% phrase correct. Correctly used por ciento on 19 November; de → del corrected separately. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. Por ciento correct in both 30% attempts on 1 December. Por ciento correct in 20% sentence and unchanged repetition on 2 December.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-18-06",
         "2026-11-19-01",
         "2026-11-23-01",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -3541,7 +3572,9 @@
         "o-2026-11-27-numbers-01a21ca0-discount-50",
         "o-2026-11-27-numbers-01a21ca0-discount-30-final",
         "o-2026-12-01-prices-01a23218-discount-first",
-        "o-2026-12-01-prices-01a23218-discount-recall"
+        "o-2026-12-01-prices-01a23218-discount-recall",
+        "o-2026-12-02-offer-01a23218-discount-20",
+        "o-2026-12-02-offer-01a23218-discount-repeat"
       ]
     },
     {
@@ -5163,21 +5196,26 @@
       "explanation": "Incluye was correct after a model; support phrase spelling corrected separately.",
       "status": "used_successfully",
       "sessionIds": [
-        "2026-11-18-01"
+        "2026-11-18-01",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
-        "o-2026-11-18-01-includes"
+        "o-2026-11-18-01-includes",
+        "o-2026-12-02-offer-01a23218-includes-first",
+        "o-2026-12-02-offer-01a23218-includes-recall",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ],
-      "lastPractised": "2026-11-18",
+      "lastPractised": "2026-12-02",
       "nextReview": "after_a_gap",
-      "lastSeen": "2026-11-18"
+      "lastSeen": "2026-12-02",
+      "note": "On 2 December La oferta incluye retained; vocabulary spelling and técnico accent corrected separately."
     },
     {
       "id": "g-price-es-de",
       "pattern": "El precio es de + amount + euros",
       "meaning": "State a price.",
       "explanation": "Correct in three immediate price statements, first digits then written-out numbers.",
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "sessionIds": [
         "2026-11-18-01",
         "2026-11-18-03",
@@ -5185,7 +5223,8 @@
         "2026-11-18-05",
         "2026-11-18-06",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-digits",
@@ -5217,12 +5256,14 @@
         "o-2026-12-01-prices-01a23218-price-650-first",
         "o-2026-12-01-prices-01a23218-price-670",
         "o-2026-12-01-prices-01a23218-price-1670",
-        "o-2026-12-01-prices-01a23218-price-650-recall"
+        "o-2026-12-01-prices-01a23218-price-650-recall",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ],
       "lastPractised": "2026-12-02",
       "nextReview": "after_a_gap",
       "lastSeen": "2026-12-02",
-      "note": "Price pattern correct in all four price attempts during 1–2 December."
+      "note": "Price pattern correct in all four price attempts during 1–2 December. On 2 December first price pattern correct; final combined offer had English is corrected to Spanish es, with no retry."
     },
     {
       "id": "g-cardinal-hundreds-tens",
@@ -5236,7 +5277,8 @@
         "2026-11-18-04",
         "2026-11-18-06",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-250",
@@ -5265,12 +5307,14 @@
         "o-2026-12-01-prices-01a23218-price-650-first",
         "o-2026-12-01-prices-01a23218-price-670",
         "o-2026-12-01-prices-01a23218-price-1670",
-        "o-2026-12-01-prices-01a23218-price-650-recall"
+        "o-2026-12-01-prices-01a23218-price-650-recall",
+        "o-2026-12-02-offer-01a23218-price-750",
+        "o-2026-12-02-offer-01a23218-combined-offer"
       ],
       "lastPractised": "2026-12-02",
       "nextReview": "Recall seiscientos and setecientos spelling after a gap; retain exact 700 versus 750 meaning.",
       "lastSeen": "2026-12-02",
-      "note": "Extended to 800/900 and tens 80/90. Seiscenta corrected, then immediate seiscientos and full 1670 retry correct; 1890/1980 contrast correct. On 27 November number structure correct for 650 and 1670; seisciento final s and setanta spelling corrected separately. Initial merged number spelling corrected; later complete 1670 and next-day 650 correct."
+      "note": "Extended to 800/900 and tens 80/90. Seiscenta corrected, then immediate seiscientos and full 1670 retry correct; 1890/1980 contrast correct. On 27 November number structure correct for 650 and 1670; seisciento final s and setanta spelling corrected separately. Initial merged number spelling corrected; later complete 1670 and next-day 650 correct. On 2 December 750 structure correct initially and in the combined offer; later setescientos cincenta needed lexical spelling corrections."
     },
     {
       "id": "g-mil-cardinals",
@@ -5334,7 +5378,8 @@
         "2026-11-19-01",
         "2026-11-23-01",
         "2026-11-27-numbers-01a21ca0",
-        "2026-12-01-prices-01a23218"
+        "2026-12-01-prices-01a23218",
+        "2026-12-02-offer-01a23218"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -5349,12 +5394,14 @@
         "o-2026-11-27-numbers-01a21ca0-discount-50",
         "o-2026-11-27-numbers-01a21ca0-discount-30-final",
         "o-2026-12-01-prices-01a23218-discount-first",
-        "o-2026-12-01-prices-01a23218-discount-recall"
+        "o-2026-12-01-prices-01a23218-discount-recall",
+        "o-2026-12-02-offer-01a23218-discount-20",
+        "o-2026-12-02-offer-01a23218-discount-repeat"
       ],
-      "lastPractised": "2026-12-01",
+      "lastPractised": "2026-12-02",
       "nextReview": "Recall del in a complete percentage sentence after intervening material.",
-      "lastSeen": "2026-12-01",
-      "note": "On 27 November initial de needed del, then del retained in all four later percentage attempts, including after price practice. Full 50% sentence correct; other attempts retained separate vocabulary errors. On 1 December de needed del; complete 30% sentence recalled correctly after two intervening price attempts."
+      "lastSeen": "2026-12-02",
+      "note": "On 27 November initial de needed del, then del retained in all four later percentage attempts, including after price practice. Full 50% sentence correct; other attempts retained separate vocabulary errors. On 1 December de needed del; complete 30% sentence recalled correctly after two intervening price attempts. Complete del veinte por ciento sentence correct on 2 December and repeated unchanged; repetition is not independent recall."
     },
     {
       "id": "g-otro-without-un",
@@ -6406,14 +6453,15 @@
         "v-soporte-tecnico"
       ],
       "feedbackFocus": "Recall soporte técnico spelling separately from correct incluye.",
-      "attemptCount": 1,
+      "attemptCount": 4,
       "lastOutcome": "used_with_correction",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "lastAttempt": "2026-11-18",
-      "lastAttemptSessionId": "2026-11-18-01",
-      "nextReview": "after_a_gap"
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-offer-01a23218",
+      "nextReview": "after_a_gap",
+      "lastAttemptVariant": "Initial oferty/soporto technical corrected; oferta incluye soporte retained twice, but técnico accent omitted in both later attempts."
     },
     {
       "id": "u-price-hundreds-tens",
@@ -6461,11 +6509,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 12,
+      "attemptCount": 14,
       "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-01-prices-01a23218",
-      "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Initial eiscientoscincuanta corrected; 670 retained seiscientos but needed setenta. Final 650 sentence correctly recalled on 2 December.",
+      "lastAttemptSessionId": "2026-12-02-offer-01a23218",
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Initial full 750 sentence correct; combined offer later used is and setescientos cincenta. Corrected es de setecientos cincuenta; no retry.",
       "nextReview": "after_a_gap"
     },
     {
@@ -6540,11 +6588,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 13,
-      "lastAttempt": "2026-12-01",
-      "lastAttemptSessionId": "2026-12-01-prices-01a23218",
+      "attemptCount": 14,
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-offer-01a23218",
       "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Initial dscuento/de corrected; full 30% sentence correct after two price attempts. Treinta correct throughout.",
+      "lastAttemptVariant": "Full 20% sentence correct without a fresh model. Exact repeated submission recorded separately, not counted as another exercise.",
       "nextReview": "after_a_gap"
     }
   ]
