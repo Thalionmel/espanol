@@ -133,9 +133,16 @@
     "g-cardinal-hundreds-tens",
     "g-mil-cardinals",
     "g-cien-ciento",
-    "g-discount-percentage"
+    "g-discount-percentage",
+    "g-me-gustaria-request",
+    "g-con-sin",
+    "g-cuanto-cuesta",
+    "g-cuesta-price"
   ],
   "nextUnitIds": [
+    "u-cafe-order",
+    "u-cafe-price-question",
+    "u-cafe-price-answer",
     "u-offer-includes",
     "u-price-hundreds-recall",
     "u-discount-percentage",
@@ -193,7 +200,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-02-offer-01a23218",
+  "latestSessionId": "2026-12-02-cafe-01a23218",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
