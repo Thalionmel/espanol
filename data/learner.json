@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "learnerId": "primary",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "interfaceLanguage": "en",
   "targetLanguage": "es",
   "selfReportedLevel": "Speaks a little Spanish",
@@ -136,9 +136,9 @@
     "g-discount-percentage"
   ],
   "nextUnitIds": [
+    "u-price-hundreds-recall",
     "u-discount-percentage",
     "u-price-thousands",
-    "u-price-hundreds-recall",
     "u-comprueba-si",
     "u-cien-ciento",
     "u-customer-offer",
@@ -193,7 +193,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-01-check-option-4e8d2b",
+  "latestSessionId": "2026-12-01-prices-01a23218",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
