@@ -7,17 +7,19 @@
       "spanish": "quiero",
       "english": "I want",
       "status": "used_successfully",
-      "note": "First-person form of querer.",
+      "note": "First-person form of querer. Correctly used Quiero pagar en efectivo, por favor in a café choice response on 2 December.",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-11-10-01",
-        "2026-11-10-03"
+        "2026-11-10-03",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-independent",
         "o-l3-reason-success",
-        "o-l3-aprender-first"
+        "o-l3-aprender-first",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice"
       ]
     },
     {
@@ -1831,7 +1833,7 @@
       "id": "v-por-favor",
       "spanish": "por favor",
       "english": "please",
-      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order. Por favor retained in café order.",
+      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order. Por favor retained in café order. Retained in cash-payment statement and receipt request.",
       "status": "used_successfully",
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-12-02",
@@ -1854,7 +1856,8 @@
         "2026-11-18-02",
         "2026-11-23-offer-f13dad",
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-11-11-02-review-function",
@@ -1905,7 +1908,9 @@
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-please-supplement",
         "o-2026-12-02-cafe-01a23218-order-recall",
-        "o-2026-12-02-cafe-payment-01a23218-order-question"
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice",
+        "o-2026-12-02-receipt-location-01a23218-receipt"
       ]
     },
     {
@@ -3688,19 +3693,21 @@
       "spanish": "Me gustaría…",
       "english": "I'd like…",
       "status": "used_with_correction",
-      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied. Later café role-play recalled request wording; gustaría accent supplied.",
+      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied. Later café role-play recalled request wording; gustaría accent supplied. Request wording recalled for new recibo; gustaría accent still supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-order-recall",
-        "o-2026-12-02-cafe-payment-01a23218-order-question"
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-02-receipt-location-01a23218-receipt"
       ]
     },
     {
@@ -3866,16 +3873,18 @@
       "spanish": "pagar",
       "english": "to pay",
       "status": "used_successfully",
-      "note": "Correct pagar after puedo in cash/card questions and final recall.",
+      "note": "Correct pagar after puedo in cash/card questions and final recall. Retained pagar after quiero in a correct cash-payment statement.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
-        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice"
       ]
     },
     {
@@ -3883,15 +3892,17 @@
       "spanish": "en efectivo",
       "english": "in cash",
       "status": "used_successfully",
-      "note": "Initial in effectivo corrected to Spanish en efectivo with one f. Correct final recall after intervening phrase.",
+      "note": "Initial in effectivo corrected to Spanish en efectivo with one f. Correct final recall after intervening phrase. En efectivo correctly recalled in a full cash-payment choice statement.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
-        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice"
       ]
     },
     {
@@ -3923,6 +3934,99 @@
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-handover"
       ]
+    },
+    {
+      "id": "v-recibo",
+      "spanish": "un recibo",
+      "english": "a receipt",
+      "status": "used_successfully",
+      "note": "Vocabulary supplied and correctly transferred to Me gustaría un recibo; request accent corrected separately.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-receipt"
+      ]
+    },
+    {
+      "id": "v-donde-esta",
+      "spanish": "¿Dónde está…?",
+      "english": "Where is…?",
+      "status": "used_with_correction",
+      "note": "Question model introduced; Donde esta la salida? retained correct wording but accents and opening ¿ supplied.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-where-exit"
+      ]
+    },
+    {
+      "id": "v-salida",
+      "spanish": "la salida",
+      "english": "the exit",
+      "status": "used_successfully",
+      "note": "New vocabulary supplied and correctly used in a question and location statement; separate es/está error corrected.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-where-exit",
+        "o-2026-12-02-receipt-location-01a23218-exit-right"
+      ]
+    },
+    {
+      "id": "v-bano",
+      "spanish": "el baño",
+      "english": "the bathroom",
+      "status": "used_with_correction",
+      "note": "Introduced in a question model; learner used bano in two location statements. Ñ supplied; no corrected ñ retry.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-bathroom-left",
+        "o-2026-12-02-receipt-location-01a23218-location-gap"
+      ]
+    },
+    {
+      "id": "v-a-la-izquierda",
+      "spanish": "a la izquierda",
+      "english": "on the left",
+      "status": "used_with_correction",
+      "note": "Correct after introduction in first location statement. Later al al izquierda in focused verb exercise needed three-word a la izquierda.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-bathroom-left",
+        "o-2026-12-02-receipt-location-01a23218-location-gap"
+      ]
+    },
+    {
+      "id": "v-a-la-derecha",
+      "spanish": "a la derecha",
+      "english": "on the right",
+      "status": "used_successfully",
+      "note": "Model supplied; correctly used in exit-location statement, whose separate es/está choice needed correction.",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-exit-right"
+      ]
     }
   ],
   "grammar": [
@@ -3950,10 +4054,11 @@
         "o-l12-but-not-yet",
         "o-l12-ready-but-no-publish",
         "o-2026-11-10-14-learn",
-        "o-2026-11-11-05-want-test"
+        "o-2026-11-11-05-want-test",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice"
       ],
       "nextReview": "Combine with different familiar verbs without a model.",
-      "lastPractised": "2026-11-11",
+      "lastPractised": "2026-12-02",
       "sessionIds": [
         "2026-11-10-01",
         "2026-11-10-03",
@@ -3963,8 +4068,11 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-10-14",
-        "2026-11-11-05"
-      ]
+        "2026-11-11-05",
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "lastSeen": "2026-12-02",
+      "note": "Correct quiero + pagar used for a cash-payment choice; no fresh quiero model."
     },
     {
       "id": "g-porque",
@@ -4108,15 +4216,22 @@
       "pattern": "estar for location",
       "meaning": "Say where someone or something is.",
       "status": "used_with_correction",
-      "explanation": "Use estar for a person's location: Está en Granada. Ser/estar has other uses that have not yet been taught.",
+      "explanation": "Use estar for a person's location: Está en Granada. Ser/estar has other uses that have not yet been taught. Also applies to the location of places or things: El baño está a la izquierda. Es recurred in two full statements; correct focused esta selection is not independent recall.",
       "observationIds": [
-        "o-location"
+        "o-location",
+        "o-2026-12-02-receipt-location-01a23218-where-exit",
+        "o-2026-12-02-receipt-location-01a23218-bathroom-left",
+        "o-2026-12-02-receipt-location-01a23218-exit-right",
+        "o-2026-12-02-receipt-location-01a23218-location-gap"
       ],
-      "nextReview": "Ask for a short location sentence; supply any new forms needed.",
-      "lastPractised": "2026-11-10",
+      "nextReview": "Recall está in a full location statement after intervening material; retain a la izquierda and baño spelling.",
+      "lastPractised": "2026-12-02",
       "sessionIds": [
-        "2026-11-10-01"
-      ]
+        "2026-11-10-01",
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "lastSeen": "2026-12-02",
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success."
     },
     {
       "id": "g-hablar-person",
@@ -5685,7 +5800,8 @@
       "explanation": "Taught as a useful fixed phrase meaning I'd like. Gustaría spelling corrected once; final complete order wording recalled, with accents still supplied.",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
@@ -5693,12 +5809,13 @@
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-please-supplement",
         "o-2026-12-02-cafe-01a23218-order-recall",
-        "o-2026-12-02-cafe-payment-01a23218-order-question"
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-02-receipt-location-01a23218-receipt"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
       "nextReview": "after_a_gap",
-      "note": "Request wording recalled in coffee-with-milk role-play; written accent supplied."
+      "note": "Request wording recalled in coffee-with-milk role-play; written accent supplied. Correct request words transferred to a receipt request with supplied recibo; gustaría accent supplied."
     },
     {
       "id": "g-con-sin",
@@ -5782,16 +5899,19 @@
       "status": "used_successfully",
       "explanation": "Cash expression needs en efectivo, with one f; initial English in and doubled f corrected. Con tarjeta correct; en efectivo recalled after intervening phrase.",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-02-receipt-location-01a23218"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
-        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+        "o-2026-12-02-receipt-location-01a23218-payment-choice"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "nextReview": "after_a_gap",
+      "note": "En efectivo correctly used in full Quiero pagar statement; permission-question recall not tested in this exercise."
     },
     {
       "id": "g-aqui-tiene",
@@ -5804,6 +5924,40 @@
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-handover"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-donde-esta",
+      "pattern": "¿Dónde está + singular place or thing?",
+      "meaning": "Ask where a place or thing is.",
+      "status": "used_with_correction",
+      "explanation": "Question model introduced; wording transferred correctly to la salida. Accents and opening ¿ supplied.",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-where-exit"
+      ],
+      "lastPractised": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "g-directions-left-right",
+      "pattern": "estar + a la izquierda / a la derecha",
+      "meaning": "Locate a place on the left or right.",
+      "status": "used_with_correction",
+      "explanation": "Direction chunks introduced. First left and right phrases correct, but later al al izquierda needed a la izquierda. Es/está assessed separately.",
+      "sessionIds": [
+        "2026-12-02-receipt-location-01a23218"
+      ],
+      "observationIds": [
+        "o-2026-12-02-receipt-location-01a23218-bathroom-left",
+        "o-2026-12-02-receipt-location-01a23218-exit-right",
+        "o-2026-12-02-receipt-location-01a23218-location-gap"
       ],
       "lastPractised": "2026-12-02",
       "lastSeen": "2026-12-02",
@@ -7072,14 +7226,14 @@
       "prompt": "Ask: Can I pay in cash?",
       "modelAnswer": "¿Puedo pagar en efectivo?",
       "feedbackFocus": "Puedo vowel order, Spanish en efectivo with one f, con tarjeta and question punctuation assessed separately.",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Cash expression and puedo corrected in earlier attempts; final cash question wording recalled correctly after intervening handing-over phrase. Opening ¿ supplied.",
+      "lastAttemptVariant": "Cash/card choice answered with valid Quiero pagar en efectivo, por favor. Permission question not tested in this variant.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
+      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
       "nextReview": "after_a_gap"
     },
     {
@@ -7103,6 +7257,80 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-02",
       "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-receipt-request",
+      "title": "Politely request a receipt",
+      "grammarIds": [
+        "g-me-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-recibo",
+        "v-por-favor"
+      ],
+      "prompt": "Say: I'd like a receipt, please.",
+      "modelAnswer": "Me gustaría un recibo, por favor.",
+      "feedbackFocus": "Polite request transfer and gustaría accent.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct request words with recibo supplied; gustaría accent corrected.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-location-question",
+      "title": "Ask where the exit is",
+      "grammarIds": [
+        "g-location",
+        "g-donde-esta"
+      ],
+      "vocabularyIds": [
+        "v-donde-esta",
+        "v-salida"
+      ],
+      "prompt": "Ask: Where is the exit?",
+      "modelAnswer": "¿Dónde está la salida?",
+      "feedbackFocus": "Location question, accents and opening question mark; test later without a fresh model.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Words and verb choice correct after bathroom-question model; accents/opening ¿ supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-location-directions",
+      "title": "Say where a place is",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-bano",
+        "v-salida",
+        "v-a-la-izquierda",
+        "v-a-la-derecha"
+      ],
+      "prompt": "Say: The bathroom is on the left.",
+      "modelAnswer": "El baño está a la izquierda.",
+      "feedbackFocus": "Estar for location; direction chunks and baño ñ assessed separately. Revisit after intervening material.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Two full statements used es. Focused verb-gap response chose esta but wrote al al izquierda; está accent, baño ñ and a la izquierda supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-02",
+      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
       "nextReview": "after_a_gap"
     }
   ]
