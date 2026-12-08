@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-review-wait-01a254ce",
+  "date": "2026-12-08",
+  "source": "Explicit request for a new lesson",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "review-focused",
+  "lessonSelection": {
+    "method": "Math.random() < 0.5 selects review-focused",
+    "randomValue": 0.2844194614269048,
+    "lessonType": "review-focused"
+  },
+  "lessonTheme": "Review ability, knowledge, locations, trust/fear and obligation; introduce espera command",
+  "materialNote": "Original practice sentences, not verified series dialogue. One planned new command; incidental estamos form understood in written context.",
+  "coverage": {
+    "prompts": 8,
+    "learnerResponses": 8,
+    "writtenComprehensionPrompts": 3,
+    "spanishProductionPrompts": 5,
+    "completeComprehensionResponses": 3
+  },
+  "summary": "All three written comprehension meanings complete. No podemos salir todavía correctly produced twice including accent. Trust en and tengo miedo retained; confío accent supported. Police/hostage singular/plural choices correct with accents supplied. New espera command correctly used after model and recalled after three intervening prompts. Final exit de retained after prior-session repair, but obligation que omitted and corrected without retry. Incidental estamos understood in context, production unassessed. Written success does not establish listening or mastery.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-cannot-yet",
+      "promptNumber": 1,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: We can't leave yet.",
+      "learnerText": "No podemos salir todavía",
+      "correctedText": "No podemos salir todavía.",
+      "grammarIds": [
+        "g-podemos-infinitive",
+        "g-readiness-time"
+      ],
+      "vocabularyIds": [
+        "v-podemos",
+        "v-salir",
+        "v-todavia-no"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full negative ability and temporal nuance correctly produced, including todavía accent and valid final placement."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-hostage-location",
+      "promptNumber": 2,
+      "kind": "written_comprehension",
+      "prompt": "Translate: La policía está aquí, pero nadie sabe dónde están los rehenes.",
+      "learnerText": "The police is here, but nobody knows where the hostages are",
+      "correctedText": "The police are here, but nobody knows where the hostages are.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural",
+        "g-pero",
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-aqui",
+        "v-pero",
+        "v-nadie",
+        "v-sabe",
+        "v-rehenes"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood; English police/is agreement not scored as Spanish failure."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-trust-fear",
+      "promptNumber": 3,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: I trust you, but I'm afraid.",
+      "learnerText": "Confio en ti pero tengo miedo",
+      "correctedText": "Confío en ti, pero tengo miedo.",
+      "grammarIds": [
+        "g-confio-en",
+        "g-pero",
+        "g-tener-miedo"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-ti",
+        "v-pero",
+        "v-tengo-miedo",
+        "v-miedo"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "En and singular fear phrase correctly retained; confío accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first",
+      "promptNumber": 4,
+      "kind": "spanish_production",
+      "prompt": "After teaching ¡Espera! (Wait, one person) and ¡Espera aquí! (Wait here), say: Wait! We can't leave yet.",
+      "learnerText": "Espera! No podemos salir todavía",
+      "correctedText": "¡Espera! No podemos salir todavía.",
+      "grammarIds": [
+        "g-regular-imperative-tu",
+        "g-podemos-infinitive",
+        "g-readiness-time"
+      ],
+      "vocabularyIds": [
+        "v-espera-command",
+        "v-podemos",
+        "v-salir",
+        "v-todavia-no"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "New espera command correctly used after model, with complete negative ability and todavía accent; opening exclamation mark supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-money",
+      "promptNumber": 5,
+      "kind": "written_comprehension",
+      "prompt": "Translate: Tenemos que esperar porque todavía no sabemos dónde está el dinero.",
+      "learnerText": "We have to wait because we don't know where the money is yet",
+      "correctedText": "We have to wait because we don't know where the money is yet.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-porque",
+        "g-readiness-time",
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-esperar",
+        "v-todavia-no",
+        "v-sabemos",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning understood, including obligation, reason, location and not yet."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-police-hostages",
+      "promptNumber": 6,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: The police are here, and the hostages are here.",
+      "learnerText": "La policia esta aqui y los rehenes estan aqui",
+      "correctedText": "La policía está aquí y los rehenes están aquí.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural",
+        "g-y-connection"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-aqui",
+        "v-rehenes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Singular police/plural hostage verb choices and noun wording correct; policía/está/aquí/están accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-reassurance-we-here",
+      "promptNumber": 7,
+      "kind": "written_comprehension",
+      "prompt": "Translate: No tengas miedo. Nadie sabe que estamos aquí.",
+      "learnerText": "Don't be afraid. Nobody knows we are here",
+      "correctedText": "Don't be afraid. Nobody knows we are here.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-nadie",
+        "v-sabe",
+        "v-estamos",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both sentences fully understood, including reassurance and first-person plural estamos inferred in context. No estamos production assessed."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-exit-recall",
+      "promptNumber": 8,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: Wait! We have to get out of here.",
+      "learnerText": "Espera! Tenemos salir de aqui!",
+      "correctedText": "¡Espera! ¡Tenemos que salir de aquí!",
+      "grammarIds": [
+        "g-regular-imperative-tu",
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-espera-command",
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Espera correctly recalled after three intervening prompts and de aquí retained after prior-session repair. Que omitted from tenemos que salir and corrected; aquí accent/opening exclamation marks supplied. No subsequent retry yet."
+    }
+  ],
+  "nextSteps": [
+    "Recall complete tenemos que salir de aquí after a gap, checking que and de independently.",
+    "Recall espera after a longer gap, including an aquí phrase.",
+    "Retain successful negative ability and not-yet production.",
+    "Review confío, policía, está, están and aquí accents through brief production.",
+    "Listening and independent estamos production remain unassessed."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Three complete written comprehension responses. Five productions: two complete with accents, trust and location forms needed accent support, final exit also needed que. Espera success is specific to the command, distinct from final sentence error."
+}
