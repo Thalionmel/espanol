@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-core-01a254ce",
+  "date": "2026-12-08",
+  "source": "Learner-selected La casa de papel comprehension goal",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Goal/topic change explicitly requested by learner; no random draw for this lesson. Random review/new mix retained for future lessons.",
+  "lessonTheme": "Heist, police, hostages, starts and we-have vocabulary in original series-related practice sentences",
+  "sourceReferences": [
+    {
+      "url": "https://www.netflix.com/es/title/80192098",
+      "use": "Spanish synopsis/episode descriptions establish thematic vocabulary including atracos, policía and rehenes. All practice sentences were written for this lesson; no dialogue frequency or verbatim-dialogue claim."
+    }
+  ],
+  "summary": "Eight responses: six written comprehension attempts and two Spanish productions. Atraco event/day understood first, with takes place refined to starts; later full heist-starts-Friday translation correct. Police/here and hostages/here meanings correct. First Spanish police sentence used plural estan for singular la policía; later full wording correctly chose esta after intervening material, with accents supplied. Tenemos un problema fully understood as We've got a problem. Tenemos tres rehenes understood without number; tres omission corrected without retry. Written practice only; listening not assessed.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line El atraco empieza mañana. Atraco (heist/robbery) and empieza (starts) introduced.",
+      "learnerText": "The heist takes place tomorrow",
+      "correctedText": "The heist starts tomorrow.",
+      "grammarIds": [
+        "g-empieza-event"
+      ],
+      "vocabularyIds": [
+        "v-atraco",
+        "v-empieza",
+        "v-manana"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Main event/day meaning understood; starts is more precise than takes place. Empieza meaning reinforced."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line La policía está aquí. Policía (police) and aquí (here) introduced.",
+      "learnerText": "The police is here",
+      "correctedText": "The police are here.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood. English model uses are; this is not scored as a Spanish comprehension error. Explained Spanish la policía is grammatically singular and takes está."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Los rehenes están aquí. Rehenes (hostages) introduced.",
+      "learnerText": "The hostages are here",
+      "correctedText": "The hostages are here.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-rehenes",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning correct. Explained plural los rehenes takes están."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-police-first",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: The police are here.",
+      "learnerText": "la policia estan aqui",
+      "correctedText": "La policía está aquí.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Estan corrected to singular está for collective la policía; contrasted with plural los rehenes están. Policía/está/aquí accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tenemos un problema. Tenemos introduced as we have.",
+      "learnerText": "We've got a problem",
+      "correctedText": "We have a problem.",
+      "grammarIds": [
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-problema"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "We've got a problem accepted as a natural complete equivalent."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line El atraco empieza el viernes without fresh vocabulary hints.",
+      "learnerText": "The heist starts on Friday",
+      "correctedText": "The heist starts on Friday.",
+      "grammarIds": [
+        "g-empieza-event",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-atraco",
+        "v-empieza",
+        "v-el-viernes"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct full meaning after intervening material; starts precision retained after earlier takes-place response."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-police-recall",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: The police are here. After problem and heist-Friday practice.",
+      "learnerText": "La policia esta aqui",
+      "correctedText": "La policía está aquí.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct singular esta choice and full wording recalled after intervening material; policía/está/aquí accents supplied. No durable mastery inferred."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-core-01a254ce-have-three",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tenemos tres rehenes.",
+      "learnerText": "We have hostages",
+      "correctedText": "We have three hostages.",
+      "grammarIds": [
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-tres",
+        "v-rehenes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Core tenemos/rehenes meaning understood, but number tres omitted. Full three-hostages translation supplied; no number retry observed."
+    }
+  ],
+  "nextSteps": [
+    "Recall la policía está versus los rehenes están after a gap; separate verb choice from accents.",
+    "Recognise atraco/empieza in a fresh written context, then later assess actual spoken recognition with appropriate material.",
+    "Retain tenemos meaning while attending to quantities such as tres.",
+    "Revisit policía/está/aquí accents in production.",
+    "Continue spoiler-permitted series-related vocabulary while preserving random review/new lesson mix."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight written responses: six meaning checks and two Spanish productions. No audio, pronunciation, actual episode comprehension or corpus-frequency assessment was performed."
+}

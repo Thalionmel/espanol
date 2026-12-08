@@ -2444,14 +2444,15 @@
       "spanish": "problema",
       "english": "problem (masculine noun)",
       "status": "used_successfully",
-      "note": "Esto problema recurred after correction; then correct este choice and two complete este problema instructions. Delayed gender recall untested. Later chose masculine un correctly but changed noun ending to problemo once; corrected to problema, then singular form correctly reused. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
+      "note": "Esto problema recurred after correction; then correct este choice and two complete este problema instructions. Delayed gender recall untested. Later chose masculine un correctly but changed noun ending to problemo once; corrected to problema, then singular form correctly reused. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Series-goal lesson: un problema correctly understood in Tenemos un problema.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-12",
         "2026-11-11-13",
         "2026-11-11-15",
-        "2026-12-01-problem-recall-01a23178"
+        "2026-12-01-problem-recall-01a23178",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-12-self-chosen-image",
@@ -2467,7 +2468,8 @@
         "o-2026-11-11-15-tell-one-file-problem",
         "o-2026-11-11-15-check-no-one-problem",
         "o-2026-11-11-15-singular-instead-plural",
-        "o-2026-12-01-problem-recall-01a23178-check"
+        "o-2026-12-01-problem-recall-01a23178-check",
+        "o-2026-12-08-casa-papel-core-01a254ce-have-problem"
       ]
     },
     {
@@ -3273,15 +3275,16 @@
       "id": "v-tres",
       "spanish": "tres",
       "english": "three",
-      "status": "used_successfully",
-      "note": "Shown in 53 and 253 models; not attempted. On 2 December correctly used tres in Cuesta tres euros after a two-euro model; one immediate transfer. Restaurant lesson: tres correctly used for table/reservation party size in three responses. Review: tres correctly retained in both Friday table questions.",
+      "status": "used_with_correction",
+      "note": "Shown in 53 and 253 models; not attempted. On 2 December correctly used tres in Cuesta tres euros after a two-euro model; one immediate transfer. Restaurant lesson: tres correctly used for table/reservation party size in three responses. Review: tres correctly retained in both Friday table questions. Series-goal lesson: final Tenemos tres rehenes translated without quantity; tres (three) supplied, no number retry. Earlier successful uses preserved.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-18-01",
         "2026-12-02-cafe-01a23218",
         "2026-12-08-restaurant-reservations-01a254ce",
-        "2026-12-08-review-friday-01a254ce"
+        "2026-12-08-review-friday-01a254ce",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-number-models",
@@ -3290,7 +3293,8 @@
         "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
         "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three",
         "o-2026-12-08-review-friday-01a254ce-friday-table-first",
-        "o-2026-12-08-review-friday-01a254ce-friday-table-recall"
+        "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
       ]
     },
     {
@@ -4533,7 +4537,7 @@
       "spanish": "mañana",
       "english": "tomorrow",
       "status": "used_with_correction",
-      "note": "Introduced as tomorrow. Used in meeting proposals and response with correct meaning/placement; consistently typed manana and needed ñ. Review: full mañana response correct in wording; ñ still supplied. Restaurant lesson: a la manana for tomorrow corrected to mañana alone. Final full table question retained mañana without extra preposition; ñ supplied throughout. Review: mañana meaning retained in reservation/responses; ñ still supplied. Negative response word order assessed separately. Review: negative tomorrow response wording correct; mañana ñ supplied.",
+      "note": "Introduced as tomorrow. Used in meeting proposals and response with correct meaning/placement; consistently typed manana and needed ñ. Review: full mañana response correct in wording; ñ still supplied. Restaurant lesson: a la manana for tomorrow corrected to mañana alone. Final full table question retained mañana without extra preposition; ñ supplied throughout. Review: mañana meaning retained in reservation/responses; ñ still supplied. Negative response word order assessed separately. Review: negative tomorrow response wording correct; mañana ñ supplied. Series-goal lesson: tomorrow meaning correctly understood in first heist sentence; verb onset nuance corrected separately.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -4541,7 +4545,8 @@
         "2026-12-08-review-takeaway-01a254ce",
         "2026-12-08-restaurant-reservations-01a254ce",
         "2026-12-08-review-friday-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
@@ -4556,7 +4561,8 @@
         "o-2026-12-08-review-friday-01a254ce-reservation",
         "o-2026-12-08-review-friday-01a254ce-negative-first",
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
-        "o-2026-12-08-review-prices-total-01a254ce-negative"
+        "o-2026-12-08-review-prices-total-01a254ce-negative",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-first"
       ]
     },
     {
@@ -4685,13 +4691,14 @@
       "spanish": "el viernes",
       "english": "on Friday",
       "status": "used_successfully",
-      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice. Review: el viernes correctly recalled without extra en in closing question.",
+      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice. Review: el viernes correctly recalled without extra en in closing question. Series-goal lesson: el viernes correctly understood as on Friday in heist-start sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-review-friday-01a254ce",
         "2026-12-08-review-prices-total-01a254ce",
-        "2026-12-08-review-options-momento-01a254ce"
+        "2026-12-08-review-options-momento-01a254ce",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
@@ -4699,7 +4706,8 @@
         "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
-        "o-2026-12-08-review-options-momento-01a254ce-closing"
+        "o-2026-12-08-review-options-momento-01a254ce-closing",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
       ]
     },
     {
@@ -4749,6 +4757,105 @@
       ],
       "observationIds": [
         "o-2026-12-08-review-options-momento-01a254ce-momento"
+      ]
+    },
+    {
+      "id": "v-atraco",
+      "spanish": "el atraco",
+      "english": "the heist / robbery",
+      "status": "used_successfully",
+      "note": "Meaning understood in both written heist-start sentences; first temporal verb nuance corrected separately. No audio recognition tested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+      ]
+    },
+    {
+      "id": "v-empieza",
+      "spanish": "empieza",
+      "english": "starts",
+      "status": "used_successfully",
+      "note": "Initially translated as takes place in context; starts precision explained. Later complete heist-starts-Friday meaning recalled correctly after intervening material.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+      ]
+    },
+    {
+      "id": "v-policia",
+      "spanish": "la policía",
+      "english": "the police (grammatically singular in Spanish)",
+      "status": "used_with_correction",
+      "note": "Meaning understood. First Spanish production used plural estan; later singular esta correct after intervening material. Policía/está accents supplied.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+      ]
+    },
+    {
+      "id": "v-aqui",
+      "spanish": "aquí",
+      "english": "here",
+      "status": "used_with_correction",
+      "note": "Meaning understood in police/hostage sentences. Spanish production retained aqui but accent supplied both times; no audio recognition tested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+      ]
+    },
+    {
+      "id": "v-rehenes",
+      "spanish": "los rehenes",
+      "english": "the hostages",
+      "status": "used_successfully",
+      "note": "Hostages meaning correctly understood in location sentence and final tenemos sentence; final number tres omitted separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
+      ]
+    },
+    {
+      "id": "v-tenemos",
+      "spanish": "tenemos",
+      "english": "we have / we've got",
+      "status": "used_successfully",
+      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
       ]
     }
   ],
@@ -4955,7 +5062,11 @@
         "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
         "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall",
         "o-2026-12-08-closing-times-01a254ce-location-review",
-        "o-2026-12-08-review-takeaway-01a254ce-location"
+        "o-2026-12-08-review-takeaway-01a254ce-location",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
       ],
       "nextReview": "Recall a full location statement after a longer gap; separately review está accent and baño ñ.",
       "lastPractised": "2026-12-08",
@@ -4964,10 +5075,11 @@
         "2026-12-02-receipt-location-01a23218",
         "2026-12-08-directions-cafe-01a254ce",
         "2026-12-08-closing-times-01a254ce",
-        "2026-12-08-review-takeaway-01a254ce"
+        "2026-12-08-review-takeaway-01a254ce",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "lastSeen": "2026-12-08",
-      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied."
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied. Series-goal lesson: police/hostage location meanings understood; first police production used estan, later singular esta correctly recalled after intervening material with accents supplied."
     },
     {
       "id": "g-hablar-person",
@@ -7028,7 +7140,8 @@
       "sessionIds": [
         "2026-12-08-review-friday-01a254ce",
         "2026-12-08-review-prices-total-01a254ce",
-        "2026-12-08-review-options-momento-01a254ce"
+        "2026-12-08-review-options-momento-01a254ce",
+        "2026-12-08-casa-papel-core-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
@@ -7036,12 +7149,66 @@
         "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
-        "o-2026-12-08-review-options-momento-01a254ce-closing"
+        "o-2026-12-08-review-options-momento-01a254ce-closing",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall el viernes in a fresh context after a gap.",
-      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice. Review: correct el viernes retained in closing question without extra en."
+      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice. Review: correct el viernes retained in closing question without extra en. Series-goal lesson: el viernes correctly understood in heist-start comprehension variant."
+    },
+    {
+      "id": "g-empieza-event",
+      "pattern": "El atraco empieza + time expression",
+      "meaning": "Say when the heist starts.",
+      "status": "used_successfully",
+      "explanation": "Empieza means starts. Initial takes-place response captured gist but lost onset precision; later starts correctly understood.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recognise empieza in a fresh context after a gap; spoken comprehension untested."
+    },
+    {
+      "id": "g-estar-collective-plural",
+      "pattern": "la policía está / los rehenes están",
+      "meaning": "Match estar to a singular collective or plural noun phrase.",
+      "status": "used_with_correction",
+      "explanation": "Spanish la policía is grammatically singular and takes está; plural los rehenes takes están. Meaning checks correct; first police production plural, later singular correctly retained with accents supplied.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-first",
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall police/hostage number agreement after a gap; review written accents separately."
+    },
+    {
+      "id": "g-tenemos-statement",
+      "pattern": "Tenemos + noun phrase",
+      "meaning": "Understand we have / we've got.",
+      "status": "used_successfully",
+      "explanation": "Tenemos un problema means We have/We've got a problem. Final tres rehenes response retained main meaning but omitted quantity.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-core-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recognise complete tenemos statements including numbers; no audio assessment yet."
     }
   ],
   "practiceUnits": [
@@ -8940,6 +9107,82 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-heist-start-comprehension",
+      "title": "Understand when a heist starts",
+      "grammarIds": [
+        "g-empieza-event",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-atraco",
+        "v-empieza",
+        "v-manana",
+        "v-el-viernes"
+      ],
+      "prompt": "Translate: El atraco empieza el viernes.",
+      "modelAnswer": "The heist starts on Friday.",
+      "feedbackFocus": "Assess written meaning, quantities and Spanish form separately. Original practice sentences are not verified series dialogue; do not infer listening ability.",
+      "attemptCount": 2,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "First takes place refined to starts; later full Friday translation correct after intervening material.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-location",
+      "title": "Understand and say where police/hostages are",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-rehenes",
+        "v-aqui"
+      ],
+      "prompt": "Say in Spanish: The police are here.",
+      "modelAnswer": "La policía está aquí.",
+      "feedbackFocus": "Assess written meaning, quantities and Spanish form separately. Original practice sentences are not verified series dialogue; do not infer listening ability.",
+      "attemptCount": 4,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Two meanings correct. First Spanish police production plural estan; later singular esta correct after intervening material, accents supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-tenemos-comprehension",
+      "title": "Understand a we-have statement completely",
+      "grammarIds": [
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-problema",
+        "v-tres",
+        "v-rehenes"
+      ],
+      "prompt": "Translate: Tenemos tres rehenes.",
+      "modelAnswer": "We have three hostages.",
+      "feedbackFocus": "Assess written meaning, quantities and Spanish form separately. Original practice sentences are not verified series dialogue; do not infer listening ability.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Problem sentence fully understood. Final hostage sentence omitted tres; number supplied without retry.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]
