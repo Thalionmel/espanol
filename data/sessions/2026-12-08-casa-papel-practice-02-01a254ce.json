@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-practice-02-01a254ce",
+  "date": "2026-12-08",
+  "source": "Explicit request for another practice session",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "review-focused",
+  "lessonSelection": "Practice explicitly requested; no random draw or new teaching unit.",
+  "lessonTheme": "Fresh combinations of fear/trust, knowledge/location, ability, police/hostages and reassurance",
+  "materialNote": "Original practice sentences; no verified-dialogue/frequency or audio assessment.",
+  "coverage": {
+    "prompts": 8,
+    "learnerResponses": 9,
+    "extraCorrectionRetries": 1,
+    "writtenComprehensionPrompts": 3,
+    "spanishProductionPrompts": 5,
+    "completeComprehensionResponses": 1
+  },
+  "summary": "Eight prompts and one spontaneous spelling retry. Fear/plan production complete; long hostage/police knowledge meaning complete. Nadie correct; sape corrected to sabe and immediately repaired, accents still supported. Statement No tienes miedo versus reassurance No tengas miedo meanings reversed; final reassurance production correct after intervening prompts. Exit production retained que/porque but omitted de and misspelled policía. Trust meaning correct but no podemos salir interpreted as not knowing how; ability/knowledge distinction corrected. Hay tres rehenes wording complete with quantity and noun form; final trust en retained, confío accent supplied. No mastery/listening claim.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-fear-plan",
+      "promptNumber": 1,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: We're afraid, but we have a plan.",
+      "learnerText": "Tenemos miedo pero tenemos un plan",
+      "correctedText": "Tenemos miedo, pero tenemos un plan.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-miedo",
+        "v-pero",
+        "v-plan"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete wording correct, including miedo after prior miedes correction; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-hostage-police",
+      "promptNumber": 2,
+      "kind": "written_comprehension",
+      "prompt": "Translate: Los rehenes están aquí, pero la policía todavía no sabe dónde está el dinero.",
+      "learnerText": "The hostages are here, but the police does not know yet where the money is",
+      "correctedText": "The hostages are here, but the police don't know where the money is yet.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural",
+        "g-pero",
+        "g-readiness-time",
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-rehenes",
+        "v-aqui",
+        "v-pero",
+        "v-policia",
+        "v-todavia-no",
+        "v-sabe",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood including not yet; English police/does agreement not scored as Spanish failure."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-exit-first",
+      "promptNumber": 3,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: Nobody knows where the exit is.",
+      "learnerText": "nadie sape donde esta la salida",
+      "correctedText": "Nadie sabe dónde está la salida.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-salida"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Nadie spelling retained correctly after prior nedie correction. Sape corrected to sabe; dónde/está accents supplied; sentence structure correct."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-exit-retry",
+      "promptNumber": 3,
+      "kind": "spontaneous_correction",
+      "prompt": "Learner spontaneously retried corrected prompt 3 instead of answering pending prompt 4.",
+      "learnerText": "nadie sabe donde esta la salida",
+      "correctedText": "Nadie sabe dónde está la salida.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-salida"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Sabe spelling immediately repaired; dónde/está accents still absent. This is an extra response to prompt 3, not an answer to prompt 4. Prompt 4 was then repeated."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-fear-contrast",
+      "promptNumber": 4,
+      "kind": "written_comprehension",
+      "prompt": "Translate both lines: 1 No tienes miedo. 2 No tengas miedo.",
+      "learnerText": "Don't be afraid\nYou are not afraid",
+      "correctedText": "1. You aren't afraid.\n2. Don't be afraid.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-no-tengas-miedo"
+      ],
+      "vocabularyIds": [
+        "v-miedo",
+        "v-no-tengas-miedo"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Meanings reversed. Re-explained tienes statement versus tengas reassurance. Later final reassurance production recorded separately."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-exit-police",
+      "promptNumber": 5,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: We have to get out of here because the police are here.",
+      "learnerText": "Tenemos que salir aqui porque la plicia esta aqui",
+      "correctedText": "Tenemos que salir de aquí porque la policía está aquí.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui",
+        "g-porque",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui",
+        "v-policia"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Que and porque retained; de omitted in salir de aquí and supplied. Plicia corrected to policía; aquí/está accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-trust-ability",
+      "promptNumber": 6,
+      "kind": "written_comprehension",
+      "prompt": "Translate: Confío en ti, pero todavía no podemos salir.",
+      "learnerText": "I trust you but we don't know yet how to get out",
+      "correctedText": "I trust you, but we can't leave yet.",
+      "grammarIds": [
+        "g-confio-en",
+        "g-pero",
+        "g-readiness-time",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-ti",
+        "v-pero",
+        "v-todavia-no",
+        "v-podemos",
+        "v-salir"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Trust clause correct and not-yet time retained. No podemos salir is inability to leave, not lack of knowing how; no podemos/we can't contrasted with no sabemos/we don't know."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-three-hostages",
+      "promptNumber": 7,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: There are three hostages here.",
+      "learnerText": "Hay tres rehenes aqui",
+      "correctedText": "Hay tres rehenes aquí.",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-hay",
+        "v-tres",
+        "v-rehenes",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording correct, including quantity tres and plural rehenes after earlier omission/noun-form errors; aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-02-01a254ce-reassurance-trust",
+      "promptNumber": 8,
+      "kind": "spanish_production",
+      "prompt": "Final recall in Spanish: Don't be afraid. I trust you.",
+      "learnerText": "No tengas miedo. Confio en ti",
+      "correctedText": "No tengas miedo. Confío en ti.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-confio-en",
+        "v-ti"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct reassurance form after statement/reassurance contrast and three intervening prompts. Trust preposition en retained; confío accent supplied. Within-session use, not durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Contrast No tienes miedo statement and No tengas miedo reassurance in fresh comprehension before production.",
+    "Contrast no podemos (we can't) with no sabemos (we don't know), preserving not-yet nuance.",
+    "Recall salir de aquí with de after a gap.",
+    "Retain repaired miedo/rehenes/nadie forms and correct quantity tres; revisit sabe/policía spelling.",
+    "Review accents in confío, dónde, está and aquí; spoken understanding remains unassessed."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Three comprehension prompts: one complete, one reversed contrast, one correct first clause with inaccurate ability/knowledge clause. Five production prompts plus one spontaneous retry. Written-form and meaning errors distinguished; no aggregate proficiency score."
+}
