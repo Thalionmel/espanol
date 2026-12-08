@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-practice-03-01a254ce",
+  "date": "2026-12-08",
+  "source": "Explicit request for a new practice session",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "review-focused",
+  "lessonSelection": "Practice explicitly requested; no random draw. Mostly familiar material, with plural confiamos inferred in one context.",
+  "lessonTheme": "Exit phrase, ability versus knowledge, fear statement versus reassurance, money location and hostage quantity",
+  "materialNote": "Original practice sentences, not verified series dialogue. Written exercises only.",
+  "coverage": {
+    "prompts": 8,
+    "learnerResponses": 8,
+    "writtenComprehensionPrompts": 4,
+    "spanishProductionPrompts": 4,
+    "completeComprehensionResponses": 4
+  },
+  "summary": "All four written comprehension meanings complete, including no podemos, No tienes miedo and No tengas miedo. Initial exit production again omitted de; final recall after six intervening prompts restored it. Nadie sabe and Hay tres rehenes wording correctly produced; aquí/dónde/está accents still supported. New plural confiamos en ti correctly inferred in context, then glossed; no production assessed. No mastery or listening claim.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-first",
+      "promptNumber": 1,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: We have to get out of here.",
+      "learnerText": "Tenemos que salir aqui",
+      "correctedText": "Tenemos que salir de aquí.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Que retained, but de omitted again; corrected salir de aquí as a phrase. Aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-ability",
+      "promptNumber": 2,
+      "kind": "written_comprehension",
+      "prompt": "Translate: Todavía no podemos salir.",
+      "learnerText": "we cannot leave yet",
+      "correctedText": "We cannot leave yet.",
+      "grammarIds": [
+        "g-readiness-time",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-todavia-no",
+        "v-podemos",
+        "v-salir"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning understood, including ability and not-yet nuance after prior knowledge/ability confusion."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-fear-statement",
+      "promptNumber": 3,
+      "kind": "written_comprehension",
+      "prompt": "Translate: No tienes miedo.",
+      "learnerText": "you are not afraid",
+      "correctedText": "You are not afraid.",
+      "grammarIds": [
+        "g-tener-miedo"
+      ],
+      "vocabularyIds": [
+        "v-miedo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct statement meaning after previous reversal with reassurance."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-money-location",
+      "promptNumber": 4,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: Nobody knows where the money is.",
+      "learnerText": "nadie sabe donde esta el dinero",
+      "correctedText": "Nadie sabe dónde está el dinero.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-dinero"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording correct including nadie/sabe after previous spelling errors; dónde/está accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-reassurance",
+      "promptNumber": 5,
+      "kind": "written_comprehension",
+      "prompt": "Translate: No tengas miedo. Tenemos un plan.",
+      "learnerText": "Don't be afraid. We have a plan",
+      "correctedText": "Don't be afraid. We have a plan.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-tenemos",
+        "v-plan"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both clauses understood, correctly distinguishing reassurance from statement prompt 3."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-three-hostages",
+      "promptNumber": 6,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: There are three hostages here.",
+      "learnerText": "Hay tres rehenes aqui",
+      "correctedText": "Hay tres rehenes aquí.",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-hay",
+        "v-tres",
+        "v-rehenes",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording including quantity and plural noun correct again; aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-knowledge-trust",
+      "promptNumber": 7,
+      "kind": "written_comprehension",
+      "prompt": "Translate: No sabemos la verdad, pero confiamos en ti.",
+      "learnerText": "We don't know the truth, bu we trust in you",
+      "correctedText": "We don't know the truth, but we trust you.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-pero",
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-sabemos",
+        "v-verdad",
+        "v-pero",
+        "v-confiamos-en",
+        "v-ti"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood. New plural confiamos en ti was inferred in written context, then explicitly glossed as we trust you. English typo not scored as Spanish failure; no plural production assessed."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-recall",
+      "promptNumber": 8,
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: We have to get out of here.",
+      "learnerText": "Tenemos que salir de aqui",
+      "correctedText": "Tenemos que salir de aquí.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "De correctly recalled after six intervening prompts following correction on prompt 1; aquí accent supplied. Within-session repair, not durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Recall salir de aquí after a longer gap to test retention beyond within-session repair.",
+    "Retain correct ability/knowledge and statement/reassurance distinctions in fresh contexts.",
+    "Review accents aquí, dónde, está and confío through brief production.",
+    "Recall familiar singular trust phrase before requesting production of plural confiamos en ti.",
+    "Listening remains unassessed; written success alone does not establish spoken comprehension."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Four comprehension responses conveyed complete Spanish meaning. Four production responses needed written accent support; initial exit phrase also needed de, later restored within session. No aggregate proficiency score."
+}
