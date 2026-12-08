@@ -83,6 +83,18 @@
       "requestedOn": "2026-11-18",
       "context": "Include numbers in ordinary conversations, including prices",
       "source": "Learner explicitly requested numbers because they regularly arise in conversations."
+    },
+    "lessonMix": {
+      "enabled": true,
+      "updatedOn": "2026-12-08",
+      "source": "Explicit learner request in this conversation",
+      "selection": "Choose randomly between review-focused and new-content-focused lessons, rather than a fixed alternation.",
+      "lessonTypes": {
+        "reviewFocused": "Mainly revisit previously learned material, with a small amount of new content.",
+        "newContentFocused": "Mainly introduce new material, with a small amount of recall from earlier lessons."
+      },
+      "delivery": "During interactive conversations; no reminders, schedules or background lessons implied.",
+      "scope": "Lessons on request and suitable conversational teaching; honor explicit requests for a particular lesson type."
     }
   },
   "progression": [
