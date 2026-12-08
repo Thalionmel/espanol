@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-closing-times-01a254ce",
+  "date": "2026-12-08",
+  "source": "Interactive lesson following learner request for mixed review/new-content lesson types",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Chosen explicitly by tutor as new-content-focused for this lesson; random selection was not performed. Future lesson-type preference remains random.",
+  "lessonTheme": "Closing times, follow-up questions and closed status, with opening-time and location review",
+  "summary": "Eight attempts. Cierre corrected to cierra, then cierra retained. A las ocho y media correct. Follow-up opening question retained a qué hora and abre with accents/punctuation supplied. Combined hours used correct verbs/times; i needed y. Location wording correct with está accent supplied. Café status first used feminine cerrada; final cerrado correct after intervening time practice. A las una needed a la una. Accents remain supplied; within-session improvement is not mastery.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-closing-question",
+      "kind": "prompted_transfer",
+      "prompt": "What time does the café close? Cierra introduced as closes in El café cierra a las seis.",
+      "learnerText": "A que hora cierre el cafe?",
+      "correctedText": "¿A qué hora cierra el café?",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-cierra",
+        "v-cafe-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full a qué hora structure retained; cierre corrected to cierra. Qué/café accents and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-half-past",
+      "kind": "prompted_transfer",
+      "prompt": "The café closes at 8:30.",
+      "learnerText": "el cafe cierra a las ocho y media",
+      "correctedText": "El café cierra a las ocho y media.",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-cierra",
+        "v-a-las",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Cierra and a las ocho y media correct; café accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-followup",
+      "kind": "prompted_transfer",
+      "prompt": "And what time does it open? ¿Y la tienda? introduced as And the shop?",
+      "learnerText": "y a que hora abre la tienda?",
+      "correctedText": "¿Y a qué hora abre la tienda?",
+      "grammarIds": [
+        "g-opening-time-question",
+        "g-y-connection"
+      ],
+      "vocabularyIds": [
+        "v-y",
+        "v-a-que-hora",
+        "v-abre",
+        "v-tienda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Grammatical response explicitly named la tienda. Y, a qué hora and abre correct; qué accent and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-combined-hours",
+      "kind": "prompted_combination",
+      "prompt": "The shop opens at nine and closes at six.",
+      "learnerText": "La tienda abre a las nueve i cierra a las seis",
+      "correctedText": "La tienda abre a las nueve y cierra a las seis.",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-y-connection"
+      ],
+      "vocabularyIds": [
+        "v-tienda",
+        "v-abre",
+        "v-a-las",
+        "v-nueve",
+        "v-y",
+        "v-cierra",
+        "v-seis"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Both verbs and time expressions correct; conjunction i corrected to Spanish y."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-location-review",
+      "kind": "prompted_recall",
+      "prompt": "The shop is on the left. No fresh Spanish location model supplied.",
+      "learnerText": "La tienda esta a la izquierda",
+      "correctedText": "La tienda está a la izquierda.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-tienda",
+        "v-a-la-izquierda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full location wording, esta verb choice and izquierda spelling recalled; está accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-closed-first",
+      "kind": "prompted_transfer",
+      "prompt": "The café is closed. La tienda está cerrada model supplied; cerrado for masculine nouns and cerrada for feminine explained.",
+      "learnerText": "el cafe esta cerrada",
+      "correctedText": "El café está cerrado.",
+      "grammarIds": [
+        "g-estar-closed-agreement"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-cerrada",
+        "v-cerrado"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Estar choice correct; feminine cerrada for masculine el café corrected to cerrado. Café/está accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-one-oclock",
+      "kind": "prompted_recall",
+      "prompt": "The café closes at one. Switch back from status to closing time.",
+      "learnerText": "el cafe cierra a las una",
+      "correctedText": "El café cierra a la una.",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-cierra",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Cierra correct; a las una corrected to singular a la una. Café accent supplied. Longer-gap singular time recall remains open."
+    },
+    {
+      "id": "o-2026-12-08-closing-times-01a254ce-closed-recall",
+      "kind": "within_session_recall",
+      "prompt": "The café is closed. After intervening closing-time practice, no fresh status model.",
+      "learnerText": "el cafe esta cerrado",
+      "correctedText": "El café está cerrado.",
+      "grammarIds": [
+        "g-estar-closed-agreement"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-cerrado"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct estar choice and masculine cerrado retained after intervening time practice; café/está accents supplied. Within-session use does not establish durable retention."
+    }
+  ],
+  "nextSteps": [
+    "Recall ¿A qué hora cierra el café? after a gap, retaining cierra and complete a qué hora.",
+    "Revisit a la una; a las una recurred despite earlier correct transfer.",
+    "Recall El café está cerrado and La tienda está cerrada after a gap, assessing gender separately from estar choice.",
+    "Retain correct a las ocho y media and location a la izquierda; revisit accents.",
+    "Check y in combined sentences after i spelling error."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. No random lesson-type draw was made for this lesson; standing random mixed-lesson preference is preserved. Full wording and diacritics are assessed separately."
+}

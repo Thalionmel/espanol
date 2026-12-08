@@ -2607,7 +2607,7 @@
       "spanish": "abre",
       "english": "open (affirmative tú command)",
       "status": "used_successfully",
-      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2026-11-30, abre el video was recalled correctly without a fresh model; abre and el were correct in this transfer. On 8 December introduced declarative abre (opens) in opening-time questions/answers, distinct from earlier command use. Initial apre corrected; subsequent abre retained.",
+      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2026-11-30, abre el video was recalled correctly without a fresh model; abre and el were correct in this transfer. On 8 December introduced declarative abre (opens) in opening-time questions/answers, distinct from earlier command use. Initial apre corrected; subsequent abre retained. Correctly retained in follow-up opening question and combined-hours sentence.",
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -2617,7 +2617,8 @@
         "2026-11-16-04",
         "2026-11-17-01",
         "2026-11-30-open-video-01a22c78",
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-13-5",
@@ -2632,7 +2633,9 @@
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
         "o-2026-12-08-opening-times-01a254ce-question-recall",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-followup",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
       ]
     },
     {
@@ -3161,14 +3164,15 @@
       "spanish": "ocho",
       "english": "eight",
       "status": "used_successfully",
-      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested. On 8 December correctly used ocho in eight-o’clock transfer and eight-thirty sentence after earlier introduction; separate medio error corrected.",
+      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested. On 8 December correctly used ocho in eight-o’clock transfer and eight-thirty sentence after earlier introduction; separate medio error corrected. Correct in full a las ocho y media closing-time sentence.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-18-01",
         "2026-11-18-03",
         "2026-11-18-04",
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-258",
@@ -3178,7 +3182,8 @@
         "o-2026-11-18-03-568",
         "o-2026-11-18-04-958",
         "o-2026-12-08-opening-times-01a254ce-eight",
-        "o-2026-12-08-opening-times-01a254ce-half-eight"
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-closing-times-01a254ce-half-past"
       ]
     },
     {
@@ -3749,14 +3754,15 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied. Closing-time and status responses on 8 December retained café wording; accent consistently supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
         "2026-12-08-directions-cafe-01a254ce",
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-without-milk",
@@ -3768,7 +3774,12 @@
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
         "o-2026-12-08-opening-times-01a254ce-question-recall",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-closing-question",
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-closing-times-01a254ce-closed-first",
+        "o-2026-12-08-closing-times-01a254ce-one-oclock",
+        "o-2026-12-08-closing-times-01a254ce-closed-recall"
       ]
     },
     {
@@ -4040,18 +4051,20 @@
       "spanish": "a la izquierda",
       "english": "on the left",
       "status": "used_successfully",
-      "note": "Correct after introduction in first location statement. Later al al izquierda in focused verb exercise needed three-word a la izquierda. On 8 December iscierda corrected to izquierda; full a la izquierda correctly recalled after café practice.",
+      "note": "Correct after introduction in first location statement. Later al al izquierda in focused verb exercise needed three-word a la izquierda. On 8 December iscierda corrected to izquierda; full a la izquierda correctly recalled after café practice. Full location a la izquierda correctly recalled for la tienda without a fresh location model.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-receipt-location-01a23218",
-        "2026-12-08-directions-cafe-01a254ce"
+        "2026-12-08-directions-cafe-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
         "o-2026-12-02-receipt-location-01a23218-location-gap",
         "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
-        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall",
+        "o-2026-12-08-closing-times-01a254ce-location-review"
       ]
     },
     {
@@ -4092,15 +4105,18 @@
       "spanish": "¿A qué hora…?",
       "english": "At what time…?",
       "status": "used_with_correction",
-      "note": "Initial transfer retained a qué hora; later recall omitted initial a. Qué accent supplied.",
+      "note": "Initial transfer retained a qué hora; later recall omitted initial a. Qué accent supplied. Closing question and later follow-up retained complete a qué hora; qué accent supplied.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-question-first",
-        "o-2026-12-08-opening-times-01a254ce-question-recall"
+        "o-2026-12-08-opening-times-01a254ce-question-recall",
+        "o-2026-12-08-closing-times-01a254ce-closing-question",
+        "o-2026-12-08-closing-times-01a254ce-followup"
       ]
     },
     {
@@ -4108,32 +4124,37 @@
       "spanish": "a las…",
       "english": "at … o’clock (hours other than one)",
       "status": "used_successfully",
-      "note": "Initially correct at eight, later al needed a las, then a las retained at eight and final nine-thirty.",
+      "note": "Initially correct at eight, later al needed a las, then a las retained at eight and final nine-thirty. Correct in half-past and combined-hours responses; later overgeneralized as a las una and needed a la una.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-eight",
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
       ]
     },
     {
       "id": "v-a-la-una",
       "spanish": "a la una",
       "english": "at one o’clock",
-      "status": "used_successfully",
-      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested.",
+      "status": "used_with_correction",
+      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested. A las una recurred in closing-time recall; corrected to a la una. Earlier model-supported success retained as historical evidence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-08-opening-times-01a254ce-one"
+        "o-2026-12-08-opening-times-01a254ce-one",
+        "o-2026-12-08-closing-times-01a254ce-one-oclock"
       ]
     },
     {
@@ -4141,16 +4162,18 @@
       "spanish": "y media",
       "english": "half past (time)",
       "status": "used_successfully",
-      "note": "Initially correct, then medio needed media; final y media correct after question practice. Explained with media hora.",
+      "note": "Initially correct, then medio needed media; final y media correct after question practice. Explained with media hora. Correctly recalled in closing-time transfer at 8:30 without a fresh half-past model.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-half-past"
       ]
     },
     {
@@ -4158,15 +4181,114 @@
       "spanish": "nueve",
       "english": "nine",
       "status": "used_successfully",
-      "note": "Introduced in Abre a las nueve model. Correct in first nine-thirty attempt and later recall.",
+      "note": "Introduced in Abre a las nueve model. Correct in first nine-thirty attempt and later recall. Correct in combined-hours sentence a las nueve.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
+      ]
+    },
+    {
+      "id": "v-cierra",
+      "spanish": "cierra",
+      "english": "closes",
+      "status": "used_successfully",
+      "note": "Introduced in closing-time model. Initial cierre corrected to cierra; subsequently cierra correct in half-past, combined-hours and one-o’clock responses.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-closing-question",
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours",
+        "o-2026-12-08-closing-times-01a254ce-one-oclock"
+      ]
+    },
+    {
+      "id": "v-cerrado",
+      "spanish": "cerrado",
+      "english": "closed (masculine singular)",
+      "status": "used_successfully",
+      "note": "Cerrada for masculine el café corrected to cerrado. Correct cerrado recalled after intervening time practice; accents separately supplied.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-closed-first",
+        "o-2026-12-08-closing-times-01a254ce-closed-recall"
+      ]
+    },
+    {
+      "id": "v-cerrada",
+      "spanish": "cerrada",
+      "english": "closed (feminine singular)",
+      "status": "used_with_correction",
+      "note": "Modelled correctly with la tienda; learner applied cerrada to masculine el café and needed cerrado. Correct feminine learner use not tested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-closed-first"
+      ]
+    },
+    {
+      "id": "v-tienda",
+      "spanish": "la tienda",
+      "english": "the shop",
+      "status": "used_successfully",
+      "note": "Previously introduced in opening-time model; now used correctly in spontaneous explicit-subject follow-up, combined-hours sentence and location review. No earlier independent use is inferred.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-followup",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours",
+        "o-2026-12-08-closing-times-01a254ce-location-review"
+      ]
+    },
+    {
+      "id": "v-seis",
+      "spanish": "seis",
+      "english": "six",
+      "status": "used_successfully",
+      "note": "Introduced in closing-time model a las seis; later correctly used in combined opening/closing sentence.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
+      ]
+    },
+    {
+      "id": "v-y",
+      "spanish": "y",
+      "english": "and",
+      "status": "used_with_correction",
+      "note": "Introduced for ¿Y…? follow-up. Correct in follow-up, then conjunction i needed y in combined hours; no corrected conjunction retry observed.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-followup",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
       ]
     }
   ],
@@ -4367,17 +4489,19 @@
         "o-2026-12-08-directions-cafe-01a254ce-exit-first",
         "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
         "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
-        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall",
+        "o-2026-12-08-closing-times-01a254ce-location-review"
       ],
       "nextReview": "Recall a full location statement after a longer gap; separately review está accent and baño ñ.",
       "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-01",
         "2026-12-02-receipt-location-01a23218",
-        "2026-12-08-directions-cafe-01a254ce"
+        "2026-12-08-directions-cafe-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "lastSeen": "2026-12-08",
-      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery."
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied."
     },
     {
       "id": "g-hablar-person",
@@ -6112,7 +6236,8 @@
       "explanation": "Direction chunks introduced. First left and right phrases correct, but later al al izquierda needed a la izquierda. Es/está assessed separately.",
       "sessionIds": [
         "2026-12-02-receipt-location-01a23218",
-        "2026-12-08-directions-cafe-01a254ce"
+        "2026-12-08-directions-cafe-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
@@ -6121,49 +6246,59 @@
         "o-2026-12-08-directions-cafe-01a254ce-exit-first",
         "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
         "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
-        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall",
+        "o-2026-12-08-closing-times-01a254ce-location-review"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
-      "note": "On 8 December right chunk retained. Iscierda corrected to izquierda; full left chunk correctly recalled after intervening café practice."
+      "note": "On 8 December right chunk retained. Iscierda corrected to izquierda; full left chunk correctly recalled after intervening café practice. On 8 December a la izquierda correctly recalled for la tienda without a fresh model."
     },
     {
       "id": "g-opening-time-question",
-      "pattern": "¿A qué hora abre + place?",
-      "meaning": "Ask what time a place opens.",
+      "pattern": "¿A qué hora abre / cierra + place?",
+      "meaning": "Ask what time a place opens or closes.",
       "status": "used_with_correction",
       "explanation": "¿A qué hora…? means at what time. First apre corrected to abre; later abre retained but a omitted. Written accents/punctuation supplied.",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-question-first",
-        "o-2026-12-08-opening-times-01a254ce-question-recall"
+        "o-2026-12-08-opening-times-01a254ce-question-recall",
+        "o-2026-12-08-closing-times-01a254ce-closing-question",
+        "o-2026-12-08-closing-times-01a254ce-followup"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall complete a qué hora question after a gap."
+      "nextReview": "Recall complete a qué hora question after a gap.",
+      "note": "On 8 December extended question to closing time. Complete a qué hora retained; cierre needed cierra. Follow-up opening question retained a qué hora and abre with accents/punctuation supplied."
     },
     {
       "id": "g-opening-time-answer",
-      "pattern": "abre a las + hour / abre a la una",
-      "meaning": "State opening times.",
-      "status": "used_successfully",
+      "pattern": "abre / cierra a las + hour / a la una",
+      "meaning": "State opening or closing times.",
+      "status": "used_with_correction",
       "explanation": "Use a las for most hours and a la una for one o’clock. Initial al error corrected; final a las nueve y media wording correct.",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-eight",
         "o-2026-12-08-opening-times-01a254ce-one",
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours",
+        "o-2026-12-08-closing-times-01a254ce-one-oclock"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Contrast a la una with a las ocho and a las nueve after a gap."
+      "nextReview": "Contrast a la una with a las ocho and a las nueve after a gap.",
+      "note": "On 8 December correct closing half-past and combined hours. A las una recurred for one o’clock and required a la una; no corrected singular-time retry observed."
     },
     {
       "id": "g-half-past",
@@ -6172,16 +6307,53 @@
       "status": "used_successfully",
       "explanation": "Y media refers to media hora. Medio corrected to media; final nine-thirty wording retained after intervening question.",
       "sessionIds": [
-        "2026-12-08-opening-times-01a254ce"
+        "2026-12-08-opening-times-01a254ce",
+        "2026-12-08-closing-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
-        "o-2026-12-08-opening-times-01a254ce-half-recall"
+        "o-2026-12-08-opening-times-01a254ce-half-recall",
+        "o-2026-12-08-closing-times-01a254ce-half-past"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall y media after a gap; retain a las."
+      "nextReview": "Recall y media after a gap; retain a las.",
+      "note": "On 8 December a las ocho y media correctly transferred to closing time without a fresh half-past model."
+    },
+    {
+      "id": "g-estar-closed-agreement",
+      "pattern": "el café está cerrado / la tienda está cerrada",
+      "meaning": "Describe a place as closed and match adjective gender.",
+      "status": "used_successfully",
+      "explanation": "Use estar for current closed status. El café takes masculine cerrado; la tienda takes feminine cerrada. First café attempt used cerrada; final cerrado correct after time practice. Accents still supplied.",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-closed-first",
+        "o-2026-12-08-closing-times-01a254ce-closed-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall masculine and feminine status sentences after a gap; separate agreement from written accents."
+    },
+    {
+      "id": "g-y-connection",
+      "pattern": "¿Y…? follow-up / clause + y + clause",
+      "meaning": "Add a follow-up question or join related statements.",
+      "status": "used_with_correction",
+      "explanation": "¿Y…? adds And…? in a follow-up. Spanish conjunction is y; learner used correct y in follow-up but i in combined hours.",
+      "sessionIds": [
+        "2026-12-08-closing-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-closing-times-01a254ce-followup",
+        "o-2026-12-08-closing-times-01a254ce-combined-hours"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall y spelling in a combined sentence after a gap."
     }
   ],
   "practiceUnits": [
@@ -7543,14 +7715,14 @@
       "prompt": "Say: The bathroom is on the left.",
       "modelAnswer": "El baño está a la izquierda.",
       "feedbackFocus": "Estar for location; direction chunks and baño ñ assessed separately. Revisit after intervening material.",
-      "attemptCount": 7,
+      "attemptCount": 8,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Initial two full statements used es; focused esta correct; final bathroom-location wording recalled after café practice. Initial iscierda corrected; final izquierda correct. Ñ/está accent still supplied.",
+      "lastAttemptVariant": "Shop-location wording and esta choice recalled correctly without a fresh model; está accent supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-directions-cafe-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -7629,6 +7801,137 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-opening-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-closing-time-question",
+      "title": "Ask when a place closes",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-cierra",
+        "v-cafe-drink"
+      ],
+      "prompt": "Ask: What time does the café close?",
+      "modelAnswer": "¿A qué hora cierra el café?",
+      "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Initial cierre needed cierra; accents/opening punctuation supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-closing-time-answer",
+      "title": "State a closing time",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-cierra",
+        "v-cafe-drink",
+        "v-a-la-una",
+        "v-a-las",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "prompt": "Say: The café closes at one.",
+      "modelAnswer": "El café cierra a la una.",
+      "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct half-past closing sentence; later a las una needed a la una.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-followup-hours",
+      "title": "Ask a follow-up about opening time",
+      "grammarIds": [
+        "g-opening-time-question",
+        "g-y-connection"
+      ],
+      "vocabularyIds": [
+        "v-y",
+        "v-a-que-hora",
+        "v-abre",
+        "v-tienda"
+      ],
+      "prompt": "Ask: And what time does the shop open?",
+      "modelAnswer": "¿Y a qué hora abre la tienda?",
+      "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct wording and explicit subject, with qué accent/opening punctuation supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-combined-hours",
+      "title": "Combine opening and closing times",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-y-connection"
+      ],
+      "vocabularyIds": [
+        "v-tienda",
+        "v-abre",
+        "v-a-las",
+        "v-nueve",
+        "v-y",
+        "v-cierra",
+        "v-seis"
+      ],
+      "prompt": "Say: The shop opens at nine and closes at six.",
+      "modelAnswer": "La tienda abre a las nueve y cierra a las seis.",
+      "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Both verbs and times correct; i corrected to conjunction y.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-closed-status",
+      "title": "Say a place is closed",
+      "grammarIds": [
+        "g-estar-closed-agreement"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-tienda",
+        "v-cerrado",
+        "v-cerrada"
+      ],
+      "prompt": "Say: The café is closed.",
+      "modelAnswer": "El café está cerrado.",
+      "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Cerrada first corrected to cerrado; later cerrado recalled after time practice. Café/está accents supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

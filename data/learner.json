@@ -158,10 +158,16 @@
     "g-directions-left-right",
     "g-opening-time-question",
     "g-opening-time-answer",
-    "g-half-past"
+    "g-half-past",
+    "g-estar-closed-agreement",
+    "g-y-connection"
   ],
   "nextUnitIds": [
+    "u-closing-time-answer",
+    "u-closed-status",
+    "u-closing-time-question",
     "u-opening-time-question",
+    "u-combined-hours",
     "u-opening-time-answer",
     "u-half-past",
     "u-location-directions",
@@ -229,7 +235,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-opening-times-01a254ce",
+  "latestSessionId": "2026-12-08-closing-times-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
