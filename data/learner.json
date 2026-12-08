@@ -165,19 +165,20 @@
     "g-me-viene-bien"
   ],
   "nextUnitIds": [
+    "u-closed-status",
+    "u-cafe-takeaway",
+    "u-cafe-order",
     "u-meeting-response",
+    "u-cafe-payment",
     "u-meeting-suggestion",
     "u-half-past",
     "u-meeting-counterproposal",
     "u-closing-time-answer",
-    "u-closed-status",
     "u-closing-time-question",
     "u-opening-time-question",
     "u-combined-hours",
     "u-opening-time-answer",
     "u-location-directions",
-    "u-cafe-payment",
-    "u-cafe-order",
     "u-location-question",
     "u-receipt-request",
     "u-cafe-handover",
@@ -240,7 +241,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-meeting-plans-01a254ce",
+  "latestSessionId": "2026-12-08-review-takeaway-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

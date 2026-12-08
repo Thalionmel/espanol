@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-review-takeaway-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "review-focused",
+  "lessonSelection": "Actual random draw chose review-focused; para llevar was the small new-content element.",
+  "lessonTheme": "Review meeting responses/times, café orders, location, payment and closed-state agreement; new takeaway phrase",
+  "summary": "Eight attempts. Correct full me viene bien recalled, including me, with mañana ñ supplied. Complete café/one-thirty meeting proposal correct in wording. Initial without-milk prompt answered with con leche; after correction and location practice, sin leche retained in tea takeaway and later coffee takeaway requests. Location esta choice and a la derecha correct. Payment puedo recalled correctly. Shop status used cerrado and needed feminine cerrada, without retry. New para llevar correctly used twice, second after payment/status practice. Diacritics/opening ¿ still supplied; no mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-response",
+      "kind": "prompted_recall",
+      "prompt": "Tomorrow works for me.",
+      "learnerText": "Manana me viene bien",
+      "correctedText": "Mañana me viene bien.",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete me viene bien recalled with me; mañana ñ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-meeting",
+      "kind": "prompted_recall",
+      "prompt": "Shall we meet at the café at 1:30?",
+      "learnerText": "Quedamos en el cafe a la una y media?",
+      "correctedText": "¿Quedamos en el café a la una y media?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-en",
+        "v-cafe-drink",
+        "v-a-la-una",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full wording correct from memory, including a la una y media; café accent/opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-order-first",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a tea without milk, please.",
+      "learnerText": "Me gustaria un té con leche por favor",
+      "correctedText": "Me gustaría un té sin leche, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-con",
+        "v-sin",
+        "v-leche",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Grammatical with-milk request differed from without-milk prompt: con corrected to sin. Gustaría accent/punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-location",
+      "kind": "prompted_recall",
+      "prompt": "The exit is on the right.",
+      "learnerText": "La salida esta a la derecha.",
+      "correctedText": "La salida está a la derecha.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-salida",
+        "v-a-la-derecha"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct full location wording and esta choice from memory; está accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-takeaway-first",
+      "kind": "prompted_combination",
+      "prompt": "I'd like a tea without milk to go, please. Para llevar introduced with Un café para llevar.",
+      "learnerText": "Me gustaria un té sin leche para llevar, por favor.",
+      "correctedText": "Me gustaría un té sin leche para llevar, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-te-drink",
+        "v-sin",
+        "v-leche",
+        "v-para-llevar",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Sin leche recalled after location practice; new para llevar correctly combined after model. Gustaría accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-payment",
+      "kind": "prompted_recall",
+      "prompt": "Can I pay by card?",
+      "learnerText": "Puedo pagar con tarjeta?",
+      "correctedText": "¿Puedo pagar con tarjeta?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-con-tarjeta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Puedo and full payment-question wording recalled correctly without a fresh model; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-closed",
+      "kind": "prompted_recall",
+      "prompt": "The shop is closed.",
+      "learnerText": "La tienda esta cerrado",
+      "correctedText": "La tienda está cerrada.",
+      "grammarIds": [
+        "g-estar-closed-agreement"
+      ],
+      "vocabularyIds": [
+        "v-tienda",
+        "v-cerrado",
+        "v-cerrada"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Estar choice correct; masculine cerrado for feminine la tienda corrected to cerrada. Está accent supplied; no feminine retry observed."
+    },
+    {
+      "id": "o-2026-12-08-review-takeaway-01a254ce-takeaway-recall",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a coffee without milk to go, please. After payment/status practice, no fresh takeaway model.",
+      "learnerText": "Me gustaria un cafe sin leche, para llevar, por favor",
+      "correctedText": "Me gustaría un café sin leche para llevar, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-cafe-drink",
+        "v-sin",
+        "v-leche",
+        "v-para-llevar",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete request wording with sin leche and para llevar retained after intervening practice. Gustaría/café accents supplied; commas streamlined without a meaning correction."
+    }
+  ],
+  "nextSteps": [
+    "Recall feminine La tienda está cerrada after a gap; cerrado misapplied and no feminine retry observed.",
+    "Retain sin leche for without milk, contrasting con leche for with milk.",
+    "Recall para llevar after a longer gap; two within-session uses recorded.",
+    "Retain successful full me viene bien, puedo and a la una y media in later reviews.",
+    "Revisit mañana ñ, café/gustaría/está accents and opening ¿."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. Most wording was correct while written marks needed support. Initial con/sin mismatch, feminine agreement error and later correct uses remain distinct."
+}
