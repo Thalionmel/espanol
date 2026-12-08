@@ -1641,7 +1641,7 @@
       "id": "v-todavia-no",
       "spanish": "todavía no",
       "english": "not yet",
-      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested. Urgency lesson: todavía no podemos salir translated as now we cannot leave; refined to can't leave yet. No corrected temporal-meaning retry. Knowledge lesson: not-yet nuance correctly understood without a fresh model after earlier now-cannot correction.",
+      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested. Urgency lesson: todavía no podemos salir translated as now we cannot leave; refined to can't leave yet. No corrected temporal-meaning retry. Knowledge lesson: not-yet nuance correctly understood without a fresh model after earlier now-cannot correction. Practice: complete not-yet meaning recalled without fresh hint.",
       "observationIds": [
         "o-l9-not-yet",
         "o-l10-not-yet-omitted",
@@ -1653,7 +1653,8 @@
         "o-l13-publish-this-yet",
         "o-l13-publish-it-yet",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet"
       ],
       "status": "used_successfully",
       "firstSeen": "2026-11-10",
@@ -1665,7 +1666,8 @@
         "2026-11-10-12",
         "2026-11-10-13",
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ]
     },
     {
@@ -1710,13 +1712,14 @@
       "spanish": "pero",
       "english": "but",
       "status": "used_successfully",
-      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested. Urgency lesson: but meaning correctly retained in money/leave exchange. Fear/trust lesson: one because substitution corrected to but; later Spanish pero and English but correctly retained within session.",
+      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested. Urgency lesson: but meaning correctly retained in money/leave exchange. Fear/trust lesson: one because substitution corrected to but; later Spanish pero and English but correctly retained within session. Practice: pero correctly recalled for but in Spanish production.",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-10-12",
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
@@ -1725,7 +1728,8 @@
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ]
     },
     {
@@ -4711,14 +4715,15 @@
       "spanish": "el viernes",
       "english": "on Friday",
       "status": "used_successfully",
-      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice. Review: el viernes correctly recalled without extra en in closing question. Series-goal lesson: el viernes correctly understood as on Friday in heist-start sentence.",
+      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice. Review: el viernes correctly recalled without extra en in closing question. Series-goal lesson: el viernes correctly understood as on Friday in heist-start sentence. Practice: on-Friday meaning correctly recalled.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-review-friday-01a254ce",
         "2026-12-08-review-prices-total-01a254ce",
         "2026-12-08-review-options-momento-01a254ce",
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
@@ -4727,7 +4732,8 @@
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
         "o-2026-12-08-review-options-momento-01a254ce-closing",
-        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ]
     },
     {
@@ -4784,15 +4790,17 @@
       "spanish": "el atraco",
       "english": "the heist / robbery",
       "status": "used_successfully",
-      "note": "Meaning understood in both written heist-start sentences; first temporal verb nuance corrected separately. No audio recognition tested.",
+      "note": "Meaning understood in both written heist-start sentences; first temporal verb nuance corrected separately. No audio recognition tested. Practice: heist meaning correctly recalled.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ]
     },
     {
@@ -4800,15 +4808,17 @@
       "spanish": "empieza",
       "english": "starts",
       "status": "used_successfully",
-      "note": "Initially translated as takes place in context; starts precision explained. Later complete heist-starts-Friday meaning recalled correctly after intervening material.",
+      "note": "Initially translated as takes place in context; starts precision explained. Later complete heist-starts-Friday meaning recalled correctly after intervening material. Practice: starts meaning correctly recalled in complete heist sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ]
     },
     {
@@ -4816,16 +4826,18 @@
       "spanish": "la policía",
       "english": "the police (grammatically singular in Spanish)",
       "status": "used_with_correction",
-      "note": "Meaning understood. First Spanish production used plural estan; later singular esta correct after intervening material. Policía/está accents supplied.",
+      "note": "Meaning understood. First Spanish production used plural estan; later singular esta correct after intervening material. Policía/está accents supplied. Practice: correct singular esta choice retained; policía/está accents supplied.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-police-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-locations"
       ]
     },
     {
@@ -4833,12 +4845,13 @@
       "spanish": "aquí",
       "english": "here",
       "status": "used_with_correction",
-      "note": "Meaning understood in police/hostage sentences. Spanish production retained aqui but accent supplied both times; no audio recognition tested. Urgency lesson: here meaning understood; retained aqui in three productions, with accent supplied. Final salir de aquí wording complete.",
+      "note": "Meaning understood in police/hostage sentences. Spanish production retained aqui but accent supplied both times; no audio recognition tested. Urgency lesson: here meaning understood; retained aqui in three productions, with accent supplied. Final salir de aquí wording complete. Practice: here meaning/word retained across comprehension and production; accent supplied in productions.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-core-01a254ce",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
@@ -4849,23 +4862,28 @@
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
         "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-locations",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ]
     },
     {
       "id": "v-rehenes",
       "spanish": "los rehenes",
       "english": "the hostages",
-      "status": "used_successfully",
-      "note": "Hostages meaning correctly understood in location sentence and final tenemos sentence; final number tres omitted separately.",
+      "status": "used_with_correction",
+      "note": "Hostages meaning correctly understood in location sentence and final tenemos sentence; final number tres omitted separately. Practice: rehenas needed rehenes; plural verb choice correct. Intended hostage gender not assessed.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
-        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three",
+        "o-2026-12-08-casa-papel-practice-01a254ce-locations"
       ]
     },
     {
@@ -4873,13 +4891,14 @@
       "spanish": "tenemos",
       "english": "we have / we've got",
       "status": "used_successfully",
-      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately. Urgency lesson: plain possession statement/question about money understood; distinguished from tenemos que obligation in meaning. Fear/trust lesson: plural fear expression and We have a plan meanings/productions correct.",
+      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately. Urgency lesson: plain possession statement/question about money understood; distinguished from tenemos que obligation in meaning. Fear/trust lesson: plural fear expression and We have a plan meanings/productions correct. Practice: tenemos correctly retained in plural fear expression; miedo form corrected separately.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-core-01a254ce",
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
@@ -4889,7 +4908,8 @@
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ]
     },
     {
@@ -4897,12 +4917,13 @@
       "spanish": "tenemos que…",
       "english": "we have to…",
       "status": "used_successfully",
-      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately. Fear/trust lesson: complete Tenemos miedo pero tenemos que esperar correctly understood and produced.",
+      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately. Fear/trust lesson: complete Tenemos miedo pero tenemos que esperar correctly understood and produced. Practice: obligation meaning correct and Spanish que retained in full fear/wait sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
@@ -4911,7 +4932,9 @@
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ]
     },
     {
@@ -4919,12 +4942,13 @@
       "spanish": "salir",
       "english": "to leave / get out",
       "status": "used_successfully",
-      "note": "Meaning understood and verb retained in productions. First salir de aquí production omitted de; final full exit phrase retained it after intervening material. Fear/trust lesson: leave meaning understood in negative-ability sentence.",
+      "note": "Meaning understood and verb retained in productions. First salir de aquí production omitted de; final full exit phrase retained it after intervening material. Fear/trust lesson: leave meaning understood in negative-ability sentence. Practice: exit/get-out meaning correctly retained.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
@@ -4932,7 +4956,8 @@
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ]
     },
     {
@@ -4940,12 +4965,13 @@
       "spanish": "el dinero",
       "english": "the money",
       "status": "used_successfully",
-      "note": "Money meaning understood in statement and later question; no Spanish money-production test. Knowledge lesson: money meaning correctly retained in questions/statements and Spanish knowledge-location production.",
+      "note": "Money meaning understood in statement and later question; no Spanish money-production test. Knowledge lesson: money meaning correctly retained in questions/statements and Spanish knowledge-location production. Practice: money meaning retained; correct noun used in Spanish knowledge/location production.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-money",
@@ -4953,7 +4979,9 @@
         "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-nobody"
       ]
     },
     {
@@ -4961,19 +4989,21 @@
       "spanish": "esperar",
       "english": "to wait",
       "status": "used_successfully",
-      "note": "Meaning understood in obligation exchange and plan statement. Spanish production eperar needed missing s; no corrected spelling retry observed. Fear/trust lesson: esperar correctly understood and spelled in full obligation production after earlier eperar correction.",
+      "note": "Meaning understood in obligation exchange and plan statement. Spanish production eperar needed missing s; no corrected spelling retry observed. Fear/trust lesson: esperar correctly understood and spelled in full obligation production after earlier eperar correction. Practice: esperar spelling correctly retained in full Spanish obligation sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ]
     },
     {
@@ -4981,18 +5011,20 @@
       "spanish": "el plan",
       "english": "the plan",
       "status": "used_successfully",
-      "note": "Correctly understood in El plan es esperar aquí; one model-supported recognition, no production or audio test. Fear/trust lesson: plan meaning retained in trust and possession sentences; Tenemos un plan correctly produced.",
+      "note": "Correctly understood in El plan es esperar aquí; one model-supported recognition, no production or audio test. Fear/trust lesson: plan meaning retained in trust and possession sentences; Tenemos un plan correctly produced. Practice: plan meaning correctly retained in negative trust/cause sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause"
       ]
     },
     {
@@ -5016,32 +5048,37 @@
       "spanish": "sabemos",
       "english": "we know",
       "status": "used_successfully",
-      "note": "Meaning understood in negative location statements, including todavía no. Complete No sabemos… wording later produced; embedded dónde/está accents supplied separately.",
+      "note": "Meaning understood in negative location statements, including todavía no. Complete No sabemos… wording later produced; embedded dónde/está accents supplied separately. Practice: negative knowledge meaning understood in two comprehension lines.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause"
       ]
     },
     {
       "id": "v-nadie",
       "spanish": "nadie",
       "english": "nobody / no one",
-      "status": "used_successfully",
-      "note": "Meaning understood; later correctly produced in novel Nadie sabe la verdad combination.",
+      "status": "used_with_correction",
+      "note": "Meaning understood; later correctly produced in novel Nadie sabe la verdad combination. Practice: nedie spelling corrected to nadie in otherwise correctly structured knowledge/location production.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-nobody"
       ]
     },
     {
@@ -5049,15 +5086,17 @@
       "spanish": "sabe",
       "english": "knows",
       "status": "used_successfully",
-      "note": "Meaning understood with nadie; correctly produced in later truth sentence.",
+      "note": "Meaning understood with nadie; correctly produced in later truth sentence. Practice: sabe correctly retained after attempted nadie in Spanish production.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-nobody"
       ]
     },
     {
@@ -5080,27 +5119,30 @@
       "spanish": "la verdad",
       "english": "the truth",
       "status": "used_successfully",
-      "note": "Meaning understood after introduction; later correctly combined with nadie sabe in Spanish production.",
+      "note": "Meaning understood after introduction; later correctly combined with nadie sabe in Spanish production. Practice: truth meaning correctly retained in cause/knowledge sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause"
       ]
     },
     {
       "id": "v-miedo",
       "spanish": "miedo",
       "english": "fear",
-      "status": "used_successfully",
-      "note": "Meaning understood in tener-miedo expressions; fear word retained in production. Statement versus reassurance form assessed separately.",
+      "status": "used_with_correction",
+      "note": "Meaning understood in tener-miedo expressions; fear word retained in production. Statement versus reassurance form assessed separately. Practice: reassurance word retained, but plural fear statement used miedes; corrected to miedo in expression.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
@@ -5110,7 +5152,10 @@
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ]
     },
     {
@@ -5135,16 +5180,20 @@
       "spanish": "confío en…",
       "english": "I trust…",
       "status": "used_with_correction",
-      "note": "Negative plan-trust and trust-you meanings correct. Confio en ti production wording retained with confío accent supplied.",
+      "note": "Negative plan-trust and trust-you meanings correct. Confio en ti production wording retained with confío accent supplied. Practice: initial Confio de ti corrected to Confío en ti; final en restored after six intervening prompts, accent still supplied.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ]
     },
     {
@@ -5152,15 +5201,18 @@
       "spanish": "ti",
       "english": "you (after en in practised phrase)",
       "status": "used_successfully",
-      "note": "Correct meaning in Confío en ti, and ti correctly produced after intervening material. No broader pronoun skill inferred.",
+      "note": "Correct meaning in Confío en ti, and ti correctly produced after intervening material. No broader pronoun skill inferred. Practice: ti retained correctly in both trust productions; preposition assessed separately.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ]
     },
     {
@@ -5168,16 +5220,19 @@
       "spanish": "No tengas miedo.",
       "english": "Don't be afraid.",
       "status": "used_successfully",
-      "note": "Meaning understood. First production used No tienes miedo statement; contrast explained. Correct No tengas miedo retained after one intervening Tengo miedo recall; longer-gap recall untested.",
+      "note": "Meaning understood. First production used No tienes miedo statement; contrast explained. Correct No tengas miedo retained after one intervening Tengo miedo recall; longer-gap recall untested. Practice: reassurance correctly recalled in prompts 1 and 8 without statement/command confusion.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ]
     }
   ],
@@ -5253,10 +5308,11 @@
         "o-2026-11-11-01-understand-reason",
         "o-2026-11-11-07-feature-negative-reason",
         "o-2026-11-11-07-logo-negative-reason",
-        "o-2026-11-11-07-logo-positive-reason"
+        "o-2026-11-11-07-logo-positive-reason",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause"
       ],
       "nextReview": "Use a new work-related reason, then revisit after a gap.",
-      "lastPractised": "2026-11-11",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-01",
         "2026-11-10-03",
@@ -5269,8 +5325,11 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-11-01",
-        "2026-11-11-07"
-      ]
+        "2026-11-11-07",
+        "2026-12-08-casa-papel-practice-01a254ce"
+      ],
+      "note": "Practice: complete cause relation correctly understood as because.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-querer-person",
@@ -5395,7 +5454,10 @@
         "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-locations",
+        "o-2026-12-08-casa-papel-practice-01a254ce-nobody"
       ],
       "nextReview": "Recall a full location statement after a longer gap; separately review está accent and baño ñ.",
       "lastPractised": "2026-12-08",
@@ -5406,10 +5468,11 @@
         "2026-12-08-closing-times-01a254ce",
         "2026-12-08-review-takeaway-01a254ce",
         "2026-12-08-casa-papel-core-01a254ce",
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "lastSeen": "2026-12-08",
-      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied. Series-goal lesson: police/hostage location meanings understood; first police production used estan, later singular esta correctly recalled after intervening material with accents supplied. Knowledge lesson: all where-money/where-exit meanings understood; complete knowledge/location wording produced with dónde/está accents supplied."
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied. Series-goal lesson: police/hostage location meanings understood; first police production used estan, later singular esta correctly recalled after intervening material with accents supplied. Knowledge lesson: all where-money/where-exit meanings understood; complete knowledge/location wording produced with dónde/está accents supplied. Practice: singular police/plural hostages verb choices correct. Knowledge/location wording correct with written-form support."
     },
     {
       "id": "g-hablar-person",
@@ -6173,7 +6236,8 @@
         "o-l13-publish-this-yet",
         "o-l13-publish-it-yet",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet"
       ],
       "nextReview": "Correct not-yet meaning with sentence-final todavía, then valid initial Todavía no... transformation. Recheck after a gap alongside readiness agreement.",
       "lastPractised": "2026-12-08",
@@ -6184,9 +6248,10 @@
         "2026-11-10-12",
         "2026-11-10-13",
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
-      "note": "Urgency lesson: todavía no in ability statement rendered as now cannot; not yet meaning supplied without retry. Knowledge lesson: todavía no correctly understood as not yet in a fresh knowledge context, after earlier correction.",
+      "note": "Urgency lesson: todavía no in ability statement rendered as now cannot; not yet meaning supplied without retry. Knowledge lesson: todavía no correctly understood as not yet in a fresh knowledge context, after earlier correction. Practice: todavía no correctly understood as not yet without fresh hint.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -6198,7 +6263,8 @@
       "sessionIds": [
         "2026-11-10-12",
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
@@ -6207,11 +6273,12 @@
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ],
       "nextReview": "Recheck one contrasting work sentence after intervening material.",
       "lastPractised": "2026-12-08",
-      "note": "Urgency lesson: but relation correctly understood in money/negative-ability exchange. Fear/trust lesson: pero once rendered because, corrected to but with porque contrast; later full Spanish production and meaning correct.",
+      "note": "Urgency lesson: but relation correctly understood in money/negative-ability exchange. Fear/trust lesson: pero once rendered because, corrected to but with porque contrast; later full Spanish production and meaning correct. Practice: pero correctly produced for but in full fear/wait sentence.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -7493,7 +7560,8 @@
         "2026-12-08-review-friday-01a254ce",
         "2026-12-08-review-prices-total-01a254ce",
         "2026-12-08-review-options-momento-01a254ce",
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
@@ -7502,12 +7570,13 @@
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
         "o-2026-12-08-review-options-momento-01a254ce-closing",
-        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall el viernes in a fresh context after a gap.",
-      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice. Review: correct el viernes retained in closing question without extra en. Series-goal lesson: el viernes correctly understood in heist-start comprehension variant."
+      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice. Review: correct el viernes retained in closing question without extra en. Series-goal lesson: el viernes correctly understood in heist-start comprehension variant. Practice: el viernes meaning correctly recalled."
     },
     {
       "id": "g-empieza-event",
@@ -7516,15 +7585,18 @@
       "status": "used_successfully",
       "explanation": "Empieza means starts. Initial takes-place response captured gist but lost onset precision; later starts correctly understood.",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-starts-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday"
+        "o-2026-12-08-casa-papel-core-01a254ce-starts-friday",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recognise empieza in a fresh context after a gap; spoken comprehension untested."
+      "nextReview": "Recognise empieza in a fresh context after a gap; spoken comprehension untested.",
+      "note": "Practice: full heist-start-Friday meaning correctly recalled."
     },
     {
       "id": "g-estar-collective-plural",
@@ -7533,17 +7605,20 @@
       "status": "used_with_correction",
       "explanation": "Spanish la policía is grammatically singular and takes está; plural los rehenes takes están. Meaning checks correct; first police production plural, later singular correctly retained with accents supplied.",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-police-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-locations"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall police/hostage number agreement after a gap; review written accents separately."
+      "nextReview": "Recall police/hostage number agreement after a gap; review written accents separately.",
+      "note": "Practice: correct singular police and plural hostages verb choices. Rehenes noun form/accents assessed separately."
     },
     {
       "id": "g-tenemos-statement",
@@ -7577,7 +7652,8 @@
       "explanation": "Tenemos que adds obligation, unlike plain tenemos possession. Que initially omitted in Spanish production, then retained in wait and exit lines after intervening material.",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
@@ -7586,12 +7662,14 @@
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall obligation phrase after a gap, preserving que.",
-      "note": "Fear/trust lesson: full obligation clause correctly understood/produced without missing que."
+      "note": "Fear/trust lesson: full obligation clause correctly understood/produced without missing que. Practice: obligation understood and que correctly retained in Spanish fear/wait production."
     },
     {
       "id": "g-salir-de-aqui",
@@ -7600,16 +7678,19 @@
       "status": "used_successfully",
       "explanation": "Keep salir de aquí as a chunk. Initial Spanish production omitted de; final full exit line retained de after intervening practice, aquí accent supplied.",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-heist"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall complete exit phrase after a gap; review aquí accent separately."
+      "nextReview": "Recall complete exit phrase after a gap; review aquí accent separately.",
+      "note": "Practice: full obligation/exit phrase correctly understood."
     },
     {
       "id": "g-saber-forms",
@@ -7618,7 +7699,8 @@
       "status": "used_successfully",
       "explanation": "Selected forms taught in fixed/contextual lines: No lo sé (I don't know), sabemos (we know), sabe (knows), saber (to know). Meaning checks complete, and No lo sé, No sabemos… and Nadie sabe la verdad produced. No full conjugation or listening skill inferred.",
       "sessionIds": [
-        "2026-12-08-casa-papel-knowledge-01a254ce"
+        "2026-12-08-casa-papel-knowledge-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
@@ -7628,20 +7710,25 @@
         "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
-        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause",
+        "o-2026-12-08-casa-papel-practice-01a254ce-nobody"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall selected forms in fresh contexts after a gap; review embedded dónde/está accents separately."
+      "nextReview": "Recall selected forms in fresh contexts after a gap; review embedded dónde/está accents separately.",
+      "note": "Practice: all knowledge meanings understood; Spanish nadie sentence structure/sabe correct with nadie/está spelling and dónde accent corrections."
     },
     {
       "id": "g-tener-miedo",
       "pattern": "Tengo miedo / tenemos miedo",
       "meaning": "Say I am / we are afraid using tener.",
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "explanation": "Spanish uses tener miedo, literally have fear. Tengo miedo and Tenemos miedo correctly understood and produced. No tienes miedo later explained as statement You aren't afraid, distinct from reassurance.",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
@@ -7649,11 +7736,13 @@
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short",
+        "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall singular/plural fear statements after a gap."
+      "nextReview": "Recall singular/plural fear statements after a gap.",
+      "note": "Practice: plural fear production used miedes; corrected to miedo. Reassurance word retained."
     },
     {
       "id": "g-confio-en",
@@ -7662,16 +7751,21 @@
       "status": "used_with_correction",
       "explanation": "Confío en means I trust; ti refers to you after en. Complete meanings understood and confio en ti wording recalled, with accent supplied.",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-cause",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall trust phrase and confío accent after a gap."
+      "nextReview": "Recall trust phrase and confío accent after a gap.",
+      "note": "Practice: de initially substituted for en; final en restored after six intervening prompts. Negative-trust comprehension correct; confío accent supplied."
     },
     {
       "id": "g-no-tengas-miedo",
@@ -7680,16 +7774,20 @@
       "status": "used_successfully",
       "explanation": "Learnt as a fixed reassurance. Initial No tienes miedo is an indicative statement You aren't afraid; corrected to No tengas miedo. Final correct phrase retained after contrast and one intervening response, not durable mastery.",
       "sessionIds": [
-        "2026-12-08-casa-papel-fear-trust-01a254ce"
+        "2026-12-08-casa-papel-fear-trust-01a254ce",
+        "2026-12-08-casa-papel-practice-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
         "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
-        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+        "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall reassurance after a longer gap, preserving tengas rather than tienes."
+      "nextReview": "Recall reassurance after a longer gap, preserving tengas rather than tienes.",
+      "note": "Practice: reassurance correctly recalled in both initial/final prompts after prior lesson contrast."
     }
   ],
   "practiceUnits": [
@@ -9606,14 +9704,14 @@
       "prompt": "Translate: El atraco empieza el viernes.",
       "modelAnswer": "The heist starts on Friday.",
       "feedbackFocus": "Assess written meaning, quantities and Spanish form separately. Original practice sentences are not verified series dialogue; do not infer listening ability.",
-      "attemptCount": 2,
+      "attemptCount": 3,
       "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "First takes place refined to starts; later full Friday translation correct after intervening material.",
+      "lastAttemptVariant": "Full heist-start-Friday and obligation/exit sentences understood.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -9631,14 +9729,14 @@
       "prompt": "Say in Spanish: The police are here.",
       "modelAnswer": "La policía está aquí.",
       "feedbackFocus": "Assess written meaning, quantities and Spanish form separately. Original practice sentences are not verified series dialogue; do not infer listening ability.",
-      "attemptCount": 4,
+      "attemptCount": 5,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Two meanings correct. First Spanish police production plural estan; later singular esta correct after intervening material, accents supplied.",
+      "lastAttemptVariant": "Correct singular police/plural-hostage verbs; rehenas → rehenes and accents supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -9786,14 +9884,14 @@
       "prompt": "Say in Spanish: We don't know where the money is.",
       "modelAnswer": "No sabemos dónde está el dinero.",
       "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
-      "attemptCount": 3,
-      "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Exit and not-yet money meanings correct; complete production wording correct with dónde/está accents supplied.",
+      "attemptCount": 4,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Complete todavía-no knowledge/location meaning understood.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -9811,14 +9909,14 @@
       "prompt": "Say in Spanish: Nobody knows the truth.",
       "modelAnswer": "Nadie sabe la verdad.",
       "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
-      "attemptCount": 2,
-      "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Location meaning understood; novel truth sentence correctly produced.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct sentence structure/sabe; nedie → nadie, eta → está and dónde accent supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -9866,14 +9964,14 @@
       "prompt": "Say in Spanish: We're afraid, but we have to wait.",
       "modelAnswer": "Tenemos miedo, pero tenemos que esperar.",
       "feedbackFocus": "Separate fear statement from reassurance, trust meaning and written accents. Original practice is not verified dialogue; listening untested.",
-      "attemptCount": 4,
-      "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Meanings mostly correct except one pero/because error; full plural production and later Tengo miedo correctly recalled.",
+      "attemptCount": 5,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Miedes → miedo; remaining structure, que and esperar correct, aquí accent supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -9894,14 +9992,14 @@
       "prompt": "Say in Spanish: I trust you.",
       "modelAnswer": "Confío en ti.",
       "feedbackFocus": "Separate fear statement from reassurance, trust meaning and written accents. Original practice is not verified dialogue; listening untested.",
-      "attemptCount": 3,
+      "attemptCount": 6,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Both trust meanings correct; complete Confio en ti wording produced with accent supplied.",
+      "lastAttemptVariant": "Initial de → en correction, complete negative-trust/cause comprehension, final en restored after intervening prompts; confío accent supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-practice-01a254ce",
       "nextReview": "after_a_gap"
     },
     {

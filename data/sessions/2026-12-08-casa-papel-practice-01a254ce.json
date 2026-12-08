@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-practice-01a254ce",
+  "date": "2026-12-08",
+  "source": "Explicit learner request for a practice session",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "review-focused",
+  "lessonSelection": "Practice explicitly requested; no random draw or new teaching unit. Eight recall prompts delivered one at a time.",
+  "lessonTheme": "Mixed series-vocabulary recall, comprehension and Spanish production",
+  "materialNote": "Original practice sentences; no verified-dialogue/frequency or audio assessment.",
+  "coverage": {
+    "prompts": 8,
+    "writtenComprehension": 3,
+    "spanishProduction": 5,
+    "completeComprehensionResponses": 3
+  },
+  "summary": "Eight prompts completed. All three comprehension answers complete, including not yet, because, starts, Friday and obligation/exit meaning. Spanish reassurance No tengas miedo retained. Trust preposition first de → en; final en correctly restored after intervening prompts, confío accent still supplied. Police/hostage singular/plural verbs correct; rehenas needed rehenes. Fear expression miedes needed miedo, while que/esperar retained. Knowledge/location structure correct; nedie/eta needed nadie/está with accents. No mastery/listening claim.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-trust-first",
+      "kind": "spanish_production",
+      "prompt": "1/8 Say in Spanish from memory: Don't be afraid. I trust you.",
+      "learnerText": "No tengas miedo. Confio de ti",
+      "correctedText": "No tengas miedo. Confío en ti.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-confio-en",
+        "v-ti"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Reassurance correctly recalled after lesson boundary. Trust preposition de corrected to en; confío accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-not-yet",
+      "kind": "written_comprehension",
+      "prompt": "2/8 Translate: Todavía no sabemos dónde está el dinero.",
+      "learnerText": "We don't know yet, where the money is",
+      "correctedText": "We don't know where the money is yet.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location",
+        "g-readiness-time"
+      ],
+      "vocabularyIds": [
+        "v-todavia-no",
+        "v-sabemos",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning correct including not yet; English comma not scored as Spanish failure."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-locations",
+      "kind": "spanish_production",
+      "prompt": "3/8 Say in Spanish: The police are here. The hostages are here.",
+      "learnerText": "La policia esta aqui. Las rehenas estan aqui",
+      "correctedText": "La policía está aquí. Los rehenes están aquí.",
+      "grammarIds": [
+        "g-location",
+        "g-estar-collective-plural"
+      ],
+      "vocabularyIds": [
+        "v-policia",
+        "v-rehenes",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Both singular police and plural-hostage verb choices correct. Rehenas corrected to rehenes; model used generic los rehenes, with no assessment of intended hostage gender. Policía/está/están/aquí accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-heist",
+      "kind": "written_comprehension",
+      "prompt": "4/8 Translate: El atraco empieza el viernes. Tenemos que salir de aquí.",
+      "learnerText": "The heist starts on Friday. We have to get out of here",
+      "correctedText": "The heist starts on Friday. We have to get out of here.",
+      "grammarIds": [
+        "g-empieza-event",
+        "g-friday-expression",
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-atraco",
+        "v-empieza",
+        "v-el-viernes",
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both sentences completely understood, including starts, Friday and obligation/exit phrase."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-fear-wait",
+      "kind": "spanish_production",
+      "prompt": "5/8 Say in Spanish: We're afraid, but we have to wait here.",
+      "learnerText": "Tenemos miedes pero tenemos que esperar aqui",
+      "correctedText": "Tenemos miedo, pero tenemos que esperar aquí.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-miedo",
+        "v-tenemos",
+        "v-pero",
+        "v-tenemos-que",
+        "v-esperar",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Miedes corrected to singular miedo in tener-miedo expression. Remaining structure, que and esperar spelling correct; aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-cause",
+      "kind": "written_comprehension",
+      "prompt": "6/8 Translate: No confío en el plan porque no sabemos la verdad.",
+      "learnerText": "I don't trust the plan because we don't know the truth",
+      "correctedText": "I don't trust the plan because we don't know the truth.",
+      "grammarIds": [
+        "g-confio-en",
+        "g-porque",
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-plan",
+        "v-sabemos",
+        "v-verdad"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning correct, including because rather than but."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-nobody",
+      "kind": "spanish_production",
+      "prompt": "7/8 Say in Spanish: Nobody knows where the money is.",
+      "learnerText": "nedie sabe donde eta el dinero",
+      "correctedText": "Nadie sabe dónde está el dinero.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-dinero"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Sentence structure and sabe correct. Nedie corrected to nadie; eta corrected to está; dónde accent supplied. These written-form errors do not establish lack of intended meaning."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-practice-01a254ce-trust-recall",
+      "kind": "spanish_production",
+      "prompt": "8/8 Final recall in Spanish: Don't be afraid. I trust you.",
+      "learnerText": "No tengas miedo. Confio en ti",
+      "correctedText": "No tengas miedo. Confío en ti.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-confio-en",
+        "v-ti"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Reassurance and trust wording correct; en restored after six intervening prompts. Confío accent still supplied. Within-session repair is not durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Recall confío en ti after a gap, preserving en and confío accent.",
+    "Revisit noun/forms miedo, rehenes and nadie in fresh sentences.",
+    "Retain correct la policía está / los rehenes están verb agreement; review written accents separately.",
+    "Retain complete meaning of todavía no, porque, heist-start and obligation/exit phrases.",
+    "Continue mixed comprehension/production without treating written success as listening proof."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "All 3/3 written comprehension answers complete. Five productions had corrections of preposition, noun/word spelling and/or accents; verb/sentence structure was often correct. No aggregate proficiency score or mastery inference."
+}
