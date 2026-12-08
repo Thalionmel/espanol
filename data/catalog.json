@@ -2698,9 +2698,9 @@
       "spanish": "comprueba",
       "english": "check / verify (affirmative tú command)",
       "status": "used_successfully",
-      "note": "Correctly used after a readiness model, then with ability clause and two sequences. Longer-gap recall untested. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
+      "note": "Correctly used after a readiness model, then with ability clause and two sequences. Longer-gap recall untested. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Review: comprueba si correctly recalled initially and in final complete request after intervening material.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-14",
         "2026-11-11-15",
@@ -2711,7 +2711,8 @@
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
-        "2026-12-01-problem-recall-01a23178"
+        "2026-12-01-problem-recall-01a23178",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -2728,7 +2729,9 @@
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
-        "o-2026-12-01-problem-recall-01a23178-check"
+        "o-2026-12-01-problem-recall-01a23178-check",
+        "o-2026-12-08-review-options-momento-01a254ce-options-first",
+        "o-2026-12-08-review-options-momento-01a254ce-options-final"
       ]
     },
     {
@@ -2736,9 +2739,9 @@
       "spanish": "hay",
       "english": "there is / there are",
       "status": "used_successfully",
-      "note": "Correct singular existence requests and a negative check after models. Plural target first answered with singular, then son used for existential are; corrected. Hay problemas correct in focused retry. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery.",
+      "note": "Correct singular existence requests and a negative check after models. Plural target first answered with singular, then son used for existential are; corrected. Hay problemas correct in focused retry. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Review: hay initially omitted after comprueba si; final full request correctly included hay after intervening material.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-15",
         "2026-11-12-01",
@@ -2748,7 +2751,8 @@
         "2026-11-27-recall-01a21c0d",
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
-        "2026-12-01-problem-recall-01a23178"
+        "2026-12-01-problem-recall-01a23178",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-one-problem",
@@ -2764,7 +2768,10 @@
         "o-2026-11-27-recall-01a21c0d-check",
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
-        "o-2026-12-01-problem-recall-01a23178-check"
+        "o-2026-12-01-problem-recall-01a23178-check",
+        "o-2026-12-08-review-options-momento-01a254ce-options-first",
+        "o-2026-12-08-review-options-momento-01a254ce-no-problems",
+        "o-2026-12-08-review-options-momento-01a254ce-options-final"
       ]
     },
     {
@@ -2772,15 +2779,19 @@
       "spanish": "no hay",
       "english": "there isn't / there aren't",
       "status": "used_with_correction",
-      "note": "Correct in a model-supported negative singular check, but later standalone negative plural report used son. No hay problemas supplied; delayed recall untested.",
+      "note": "Correct in a model-supported negative singular check, but later standalone negative plural report used son. No hay problemas supplied; delayed recall untested. Review: hay no corrected to no hay; correct negative chunk then retained in no-options and de-momento sentences.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-11-11-15"
+        "2026-11-11-15",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-no-one-problem",
-        "o-2026-11-11-15-negative-existence-son"
+        "o-2026-11-11-15-negative-existence-son",
+        "o-2026-12-08-review-options-momento-01a254ce-no-problems",
+        "o-2026-12-08-review-options-momento-01a254ce-no-options",
+        "o-2026-12-08-review-options-momento-01a254ce-momento"
       ]
     },
     {
@@ -2788,16 +2799,17 @@
       "spanish": "problemas",
       "english": "problems",
       "status": "used_successfully",
-      "note": "Plural form modelled by adding -s and omitting un for general problems. Correct noun plural in No son problemas and Hay problemas; verb-choice issue assessed separately. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed.",
+      "note": "Plural form modelled by adding -s and omitting un for general problems. Correct noun plural in No son problemas and Hay problemas; verb-choice issue assessed separately. On 24 November, si hay and plural problemas were recalled correctly; comprueby needed comprueba and mas needed más. Corrected model supplied; no corrected retry observed. Later same-day recall: comprueba si hay más problemas had correct command and clause; only más needed an accent. On 26 November, recalled comprueba si hay and plural problemas after a two-day gap. Más still needed its accent; no corrected retry observed. Review: problemas correctly selected in first negative attempt, whose hay no order needed correction. Later de-momento prompt asked for problemas but got otras opciones.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-15",
         "2026-11-12-01",
         "2026-11-24-check-01a20876",
         "2026-11-24-recall-01a20dba",
         "2026-11-26-recall-01a21887",
-        "2026-11-27-recall-01a21c0d"
+        "2026-11-27-recall-01a21c0d",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-15-singular-instead-plural",
@@ -2807,7 +2819,9 @@
         "o-2026-11-24-check-01a20876-recall",
         "o-2026-11-24-recall-01a20dba-check",
         "o-2026-11-26-recall-01a21887-check",
-        "o-2026-11-27-recall-01a21c0d-check"
+        "o-2026-11-27-recall-01a21c0d-check",
+        "o-2026-12-08-review-options-momento-01a254ce-no-problems",
+        "o-2026-12-08-review-options-momento-01a254ce-momento"
       ]
     },
     {
@@ -3066,7 +3080,7 @@
       "spanish": "euros",
       "english": "euros",
       "status": "used_successfully",
-      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December. Euros retained in both price statements on 2 December. Correctly used in Cuesta tres euros on 2 December. Price review: euros correctly retained in all price/total responses.",
+      "note": "Correct plural currency form in price sentences. Euros correct in all four price attempts during 1–2 December. Euros retained in both price statements on 2 December. Correctly used in Cuesta tres euros on 2 December. Price review: euros correctly retained in all price/total responses. Review: euros correctly recalled in total-price sentence.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3079,7 +3093,8 @@
         "2026-12-01-prices-01a23218",
         "2026-12-02-offer-01a23218",
         "2026-12-02-cafe-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-digits",
@@ -3117,7 +3132,8 @@
         "o-2026-12-02-cafe-01a23218-price-three",
         "o-2026-12-08-review-prices-total-01a254ce-price-250",
         "o-2026-12-08-review-prices-total-01a254ce-price-750",
-        "o-2026-12-08-review-prices-total-01a254ce-total"
+        "o-2026-12-08-review-prices-total-01a254ce-total",
+        "o-2026-12-08-review-options-momento-01a254ce-total"
       ]
     },
     {
@@ -3149,7 +3165,7 @@
       "spanish": "cincuenta",
       "english": "fifty",
       "status": "used_with_correction",
-      "note": "Correct in 250 and 258 immediately after models; delayed recall untested. Later cinquenta needed spelling correction; correctly retained cincuenta in two following sentences for 650 and 550. Later cinuenta omitted c; corrected cincuenta retained in following 850 and 1650. Recurring spelling target, despite successful uses. Correctly recalled cincuenta for 50% on 19 November without a fresh number model; surrounding grammar needed correction. Cincuanta in a merged number needed cincuenta; complete seiscientos cincuenta correctly recalled on 2 December after intervening material. On 2 December cincuenta correct in initial 750 sentence; later combined offer had cincenta, corrected with no retry. Price review: correct in 250, then cinuenta in 750 corrected; full cincuenta correctly recalled after intervening negative-response practice.",
+      "note": "Correct in 250 and 258 immediately after models; delayed recall untested. Later cinquenta needed spelling correction; correctly retained cincuenta in two following sentences for 650 and 550. Later cinuenta omitted c; corrected cincuenta retained in following 850 and 1650. Recurring spelling target, despite successful uses. Correctly recalled cincuenta for 50% on 19 November without a fresh number model; surrounding grammar needed correction. Cincuanta in a merged number needed cincuenta; complete seiscientos cincuenta correctly recalled on 2 December after intervening material. On 2 December cincuenta correct in initial 750 sentence; later combined offer had cincenta, corrected with no retry. Price review: correct in 250, then cinuenta in 750 corrected; full cincuenta correctly recalled after intervening negative-response practice. Review: cincuenta correctly recalled in total-price sentence without fresh model.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3161,7 +3177,8 @@
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
         "2026-12-02-offer-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-250",
@@ -3184,7 +3201,8 @@
         "o-2026-12-02-offer-01a23218-combined-offer",
         "o-2026-12-08-review-prices-total-01a254ce-price-250",
         "o-2026-12-08-review-prices-total-01a254ce-price-750",
-        "o-2026-12-08-review-prices-total-01a254ce-total"
+        "o-2026-12-08-review-prices-total-01a254ce-total",
+        "o-2026-12-08-review-options-momento-01a254ce-total"
       ]
     },
     {
@@ -3224,8 +3242,8 @@
       "id": "v-treinta",
       "spanish": "treinta",
       "english": "thirty",
-      "status": "used_with_correction",
-      "note": "Shown in vocabulary and 230 model; not attempted. Later trecento for 30 needed treinta; focused retry and full treinta por ciento then correct. Long-term spelling recall pending. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November initial requested 30% was answered with valid 50%; final treinte needed treinta. No corrected treinta retry observed. On 1 December treinta was spelled correctly in both 30% attempts, including the first recall without a fresh model. Review: trenta needed treinta in thirty-percent response; no corrected retry.",
+      "status": "used_successfully",
+      "note": "Shown in vocabulary and 230 model; not attempted. Later trecento for 30 needed treinta; focused retry and full treinta por ciento then correct. Long-term spelling recall pending. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November initial requested 30% was answered with valid 50%; final treinte needed treinta. No corrected treinta retry observed. On 1 December treinta was spelled correctly in both 30% attempts, including the first recall without a fresh model. Review: trenta needed treinta in thirty-percent response; no corrected retry. Review: treinta correctly recalled in full del treinta por ciento after previous trenta error.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3234,7 +3252,8 @@
         "2026-11-23-01",
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-number-models",
@@ -3246,7 +3265,8 @@
         "o-2026-11-27-numbers-01a21ca0-discount-30-final",
         "o-2026-12-01-prices-01a23218-discount-first",
         "o-2026-12-01-prices-01a23218-discount-recall",
-        "o-2026-12-08-review-prices-total-01a254ce-discount-30"
+        "o-2026-12-08-review-prices-total-01a254ce-discount-30",
+        "o-2026-12-08-review-options-momento-01a254ce-discount"
       ]
     },
     {
@@ -3561,7 +3581,7 @@
       "spanish": "descuento",
       "english": "discount",
       "status": "used_successfully",
-      "note": "Initially copied correctly, then discuento recurred twice. Corrected with des-cuen-to breakdown; final two-sentence offer spelled descuento correctly. Correct spelling recalled on 19 November; sentence still needed de → del. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November descuente recurred in two attempts; descuento was correct in three others, including the last two discount attempts. Revisit final o after a gap. On 1 December dscuento needed descuento; full descuento correctly recalled after two price attempts. Descuento correct in 20% sentence on 2 December and its exact repeated submission. Review: descuento correctly recalled in twenty- and thirty-percent sentences.",
+      "note": "Initially copied correctly, then discuento recurred twice. Corrected with des-cuen-to breakdown; final two-sentence offer spelled descuento correctly. Correct spelling recalled on 19 November; sentence still needed de → del. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. On 27 November descuente recurred in two attempts; descuento was correct in three others, including the last two discount attempts. Revisit final o after a gap. On 1 December dscuento needed descuento; full descuento correctly recalled after two price attempts. Descuento correct in 20% sentence on 2 December and its exact repeated submission. Review: descuento correctly recalled in twenty- and thirty-percent sentences. Review: correctly recalled in complete thirty-percent sentence.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3571,7 +3591,8 @@
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
         "2026-12-02-offer-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -3590,7 +3611,8 @@
         "o-2026-12-02-offer-01a23218-discount-20",
         "o-2026-12-02-offer-01a23218-discount-repeat",
         "o-2026-12-08-review-prices-total-01a254ce-discount-20",
-        "o-2026-12-08-review-prices-total-01a254ce-discount-30"
+        "o-2026-12-08-review-prices-total-01a254ce-discount-30",
+        "o-2026-12-08-review-options-momento-01a254ce-discount"
       ]
     },
     {
@@ -3637,7 +3659,7 @@
       "spanish": "por ciento",
       "english": "percent",
       "status": "used_successfully",
-      "note": "Learner asked about the percentage expression. Explained por ciento = percent and separate number slot; final 20% phrase correct. Correctly used por ciento on 19 November; de → del corrected separately. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. Por ciento correct in both 30% attempts on 1 December. Por ciento correct in 20% sentence and unchanged repetition on 2 December. Review: por ciento correctly retained for twenty and thirty; del/thirty spelling assessed separately.",
+      "note": "Learner asked about the percentage expression. Explained por ciento = percent and separate number slot; final 20% phrase correct. Correctly used por ciento on 19 November; de → del corrected separately. On 23 November, recalled descuento, treinta and por ciento correctly in a full 30% sentence. De again needed del, despite a reminder in the prompt. Corrected model supplied; no corrected retry observed. Por ciento correct in both 30% attempts on 1 December. Por ciento correct in 20% sentence and unchanged repetition on 2 December. Review: por ciento correctly retained for twenty and thirty; del/thirty spelling assessed separately. Review: complete del treinta por ciento correctly recalled.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3647,7 +3669,8 @@
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
         "2026-12-02-offer-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -3666,7 +3689,8 @@
         "o-2026-12-02-offer-01a23218-discount-20",
         "o-2026-12-02-offer-01a23218-discount-repeat",
         "o-2026-12-08-review-prices-total-01a254ce-discount-20",
-        "o-2026-12-08-review-prices-total-01a254ce-discount-30"
+        "o-2026-12-08-review-prices-total-01a254ce-discount-30",
+        "o-2026-12-08-review-options-momento-01a254ce-discount"
       ]
     },
     {
@@ -3749,14 +3773,19 @@
       "spanish": "otras opciones",
       "english": "other options",
       "status": "used_successfully",
-      "note": "Learner chose grammatical plural for a singular-target prompt; command clause was supplied as a cue. No mastery or independent command recall inferred.",
+      "note": "Learner chose grammatical plural for a singular-target prompt; command clause was supplied as a cue. No mastery or independent command recall inferred. Review: otras opciones wording retained throughout. In de momento exercise this noun phrase changed requested no-problems meaning and was explained.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-other-options-01a235c9"
+        "2026-12-02-other-options-01a235c9",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-02-other-options-01a235c9-check"
+        "o-2026-12-02-other-options-01a235c9-check",
+        "o-2026-12-08-review-options-momento-01a254ce-options-first",
+        "o-2026-12-08-review-options-momento-01a254ce-no-options",
+        "o-2026-12-08-review-options-momento-01a254ce-momento",
+        "o-2026-12-08-review-options-momento-01a254ce-options-final"
       ]
     },
     {
@@ -3816,7 +3845,7 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied. Closing-time and status responses on 8 December retained café wording; accent consistently supplied. Meeting proposals correctly retained café noun; written café accent supplied. Review: noun retained correctly in meeting and final takeaway request; café accent supplied. Review: café noun retained in takeaway order; accent supplied. Review: café subject retained in closing questions; written accent supplied.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied. Closing-time and status responses on 8 December retained café wording; accent consistently supplied. Meeting proposals correctly retained café noun; written café accent supplied. Review: noun retained correctly in meeting and final takeaway request; café accent supplied. Review: café noun retained in takeaway order; accent supplied. Review: café subject retained in closing questions; written accent supplied. Review: café subject retained in closing question; accent supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3828,7 +3857,8 @@
         "2026-12-08-meeting-plans-01a254ce",
         "2026-12-08-review-takeaway-01a254ce",
         "2026-12-08-review-friday-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-without-milk",
@@ -3852,7 +3882,8 @@
         "o-2026-12-08-review-takeaway-01a254ce-takeaway-recall",
         "o-2026-12-08-review-friday-01a254ce-takeaway",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
-        "o-2026-12-08-review-prices-total-01a254ce-closing-recall"
+        "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ]
     },
     {
@@ -3946,20 +3977,22 @@
       "spanish": "cuesta",
       "english": "costs / does it cost",
       "status": "used_successfully",
-      "note": "Correctly used in a question with a starting-phrase cue, then in Cuesta tres euros after a two-euro model. Cuesta retained in price question added to café order. Review/new total phrase: Cuesta cincuenta euros en total correct after model.",
+      "note": "Correctly used in a question with a starting-phrase cue, then in Cuesta tres euros after a two-euro model. Cuesta retained in price question added to café order. Review/new total phrase: Cuesta cincuenta euros en total correct after model. Review: full total-price phrase recalled correctly.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-question",
         "o-2026-12-02-cafe-01a23218-price-question-repeat",
         "o-2026-12-02-cafe-01a23218-price-three",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
-        "o-2026-12-08-review-prices-total-01a254ce-total"
+        "o-2026-12-08-review-prices-total-01a254ce-total",
+        "o-2026-12-08-review-options-momento-01a254ce-total"
       ]
     },
     {
@@ -4210,13 +4243,14 @@
       "spanish": "¿A qué hora…?",
       "english": "At what time…?",
       "status": "used_with_correction",
-      "note": "Initial transfer retained a qué hora; later recall omitted initial a. Qué accent supplied. Closing question and later follow-up retained complete a qué hora; qué accent supplied. Review: complete opening initially retained, then a omitted on delayed closing-question retry; short opening-question transfer restored a after feedback. Qué accent supplied.",
+      "note": "Initial transfer retained a qué hora; later recall omitted initial a. Qué accent supplied. Closing question and later follow-up retained complete a qué hora; qué accent supplied. Review: complete opening initially retained, then a omitted on delayed closing-question retry; short opening-question transfer restored a after feedback. Qué accent supplied. Review: complete a qué hora recalled in closing question; accents/opening ¿ supplied.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
         "2026-12-08-closing-times-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-question-first",
@@ -4225,7 +4259,8 @@
         "o-2026-12-08-closing-times-01a254ce-followup",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
-        "o-2026-12-08-review-prices-total-01a254ce-opening-transfer"
+        "o-2026-12-08-review-prices-total-01a254ce-opening-transfer",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ]
     },
     {
@@ -4335,13 +4370,14 @@
       "id": "v-cierra",
       "spanish": "cierra",
       "english": "closes",
-      "status": "used_successfully",
-      "note": "Introduced in closing-time model. Initial cierre corrected to cierra; subsequently cierra correct in half-past, combined-hours and one-o’clock responses. Review: cerrar infinitive initially substituted; corrected to cierra, then cierra retained after intervening discount practice.",
+      "status": "used_with_correction",
+      "note": "Introduced in closing-time model. Initial cierre corrected to cierra; subsequently cierra correct in half-past, combined-hours and one-o’clock responses. Review: cerrar infinitive initially substituted; corrected to cierra, then cierra retained after intervening discount practice. Review: closing question again needed cerrar → cierra; no correct finite-form retry this lesson. Earlier successful uses remain historical.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-closing-times-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-closing-times-01a254ce-closing-question",
@@ -4349,7 +4385,8 @@
         "o-2026-12-08-closing-times-01a254ce-combined-hours",
         "o-2026-12-08-closing-times-01a254ce-one-oclock",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
-        "o-2026-12-08-review-prices-total-01a254ce-closing-recall"
+        "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ]
     },
     {
@@ -4648,19 +4685,21 @@
       "spanish": "el viernes",
       "english": "on Friday",
       "status": "used_successfully",
-      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice.",
+      "note": "Introduced as a fixed day expression. Correct in meeting question; el later omitted in table question and restored after correction/intervening payment. Longer-gap recall untested. Review: en el viernes initially corrected to el viernes; later closing-question retry retained el viernes after intervening practice. Review: el viernes correctly recalled without extra en in closing question.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-review-friday-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
         "o-2026-12-08-review-friday-01a254ce-friday-table-first",
         "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
-        "o-2026-12-08-review-prices-total-01a254ce-closing-recall"
+        "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ]
     },
     {
@@ -4668,14 +4707,16 @@
       "spanish": "en total",
       "english": "in total / altogether",
       "status": "used_successfully",
-      "note": "Introduced in total-price model. Correctly transferred to Cuesta cincuenta euros en total. One model-supported use; longer-gap recall untested.",
+      "note": "Introduced in total-price model. Correctly transferred to Cuesta cincuenta euros en total. One model-supported use; longer-gap recall untested. Review: full Cuesta cincuenta euros en total correctly recalled after prior model-supported use.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-08-review-prices-total-01a254ce-total"
+        "o-2026-12-08-review-prices-total-01a254ce-total",
+        "o-2026-12-08-review-options-momento-01a254ce-total"
       ]
     },
     {
@@ -4683,14 +4724,31 @@
       "spanish": "cerrar",
       "english": "to close",
       "status": "used_with_correction",
-      "note": "Learner substituted infinitive cerrar for finite cierra in a closing-time question. Meaning to close explained; appropriate infinitive use not tested.",
+      "note": "Learner substituted infinitive cerrar for finite cierra in a closing-time question. Meaning to close explained; appropriate infinitive use not tested. Review: infinitive cerrar again substituted for cierra in closing question; corrected with meaning reminder, no retry.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-08-review-prices-total-01a254ce-closing-first"
+        "o-2026-12-08-review-prices-total-01a254ce-closing-first",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
+      ]
+    },
+    {
+      "id": "v-de-momento",
+      "spanish": "de momento",
+      "english": "for now",
+      "status": "used_successfully",
+      "note": "Introduced in no-other-options model. Learner reused de momento correctly in a grammatical sentence, but retained other options instead of requested problems. Meaning mismatch recorded separately; no fresh-context recall yet.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-review-options-momento-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-review-options-momento-01a254ce-momento"
       ]
     }
   ],
@@ -6158,7 +6216,8 @@
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
         "2026-12-01-problem-recall-01a23178",
-        "2026-12-01-check-option-4e8d2b"
+        "2026-12-01-check-option-4e8d2b",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -6176,18 +6235,20 @@
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
         "o-2026-12-01-problem-recall-01a23178-check",
-        "o-2026-12-01-check-option-4e8d2b-check"
+        "o-2026-12-01-check-option-4e8d2b-check",
+        "o-2026-12-08-review-options-momento-01a254ce-options-first",
+        "o-2026-12-08-review-options-momento-01a254ce-options-final"
       ],
-      "lastPractised": "2026-11-26",
+      "lastPractised": "2026-12-08",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
-      "lastSeen": "2026-12-01",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed."
+      "lastSeen": "2026-12-08",
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed. Review: command frame correct initially, but clause omitted hay; final full request including hay recalled after intervening total-price/closing practice."
     },
     {
       "id": "g-hay-existential",
       "pattern": "hay / no hay + singular or plural noun phrase",
       "meaning": "Say whether something exists: there is/are; there isn't/aren't.",
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "explanation": "Introduced Hay un problema. Learner correctly used hay un problema in check/report requests, then no hay un problema after model. Tutor introduced hay problemas/no hay problemas and unchanged hay across number; learner first retained singular for a plural target, then used son for existential are. Corrected to hay; final Hay problemas was a supported retry. This is present existential haber only, not a full conjugation lesson.",
       "sessionIds": [
         "2026-11-11-15",
@@ -6199,7 +6260,8 @@
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
         "2026-12-01-problem-recall-01a23178",
-        "2026-12-01-check-option-4e8d2b"
+        "2026-12-01-check-option-4e8d2b",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-15-check-one-problem",
@@ -6216,12 +6278,17 @@
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
         "o-2026-12-01-problem-recall-01a23178-check",
-        "o-2026-12-01-check-option-4e8d2b-check"
+        "o-2026-12-01-check-option-4e8d2b-check",
+        "o-2026-12-08-review-options-momento-01a254ce-options-first",
+        "o-2026-12-08-review-options-momento-01a254ce-no-problems",
+        "o-2026-12-08-review-options-momento-01a254ce-no-options",
+        "o-2026-12-08-review-options-momento-01a254ce-momento",
+        "o-2026-12-08-review-options-momento-01a254ce-options-final"
       ],
-      "lastPractised": "2026-11-26",
+      "lastPractised": "2026-12-08",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
-      "lastSeen": "2026-12-01",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed."
+      "lastSeen": "2026-12-08",
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed. Review: hay omitted in check-options request; hay no needed no hay. Subsequent negative options sentence correct, and final positive hay correctly restored in full request after intervening material."
     },
     {
       "id": "g-para-recipient",
@@ -6440,7 +6507,8 @@
         "2026-11-27-numbers-01a21ca0",
         "2026-12-01-prices-01a23218",
         "2026-12-02-offer-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-06-discount-first",
@@ -6459,12 +6527,13 @@
         "o-2026-12-02-offer-01a23218-discount-20",
         "o-2026-12-02-offer-01a23218-discount-repeat",
         "o-2026-12-08-review-prices-total-01a254ce-discount-20",
-        "o-2026-12-08-review-prices-total-01a254ce-discount-30"
+        "o-2026-12-08-review-prices-total-01a254ce-discount-30",
+        "o-2026-12-08-review-options-momento-01a254ce-discount"
       ],
       "lastPractised": "2026-12-08",
       "nextReview": "Recall del in a complete percentage sentence after intervening material.",
       "lastSeen": "2026-12-08",
-      "note": "On 27 November initial de needed del, then del retained in all four later percentage attempts, including after price practice. Full 50% sentence correct; other attempts retained separate vocabulary errors. On 1 December de needed del; complete 30% sentence recalled correctly after two intervening price attempts. Complete del veinte por ciento sentence correct on 2 December and repeated unchanged; repetition is not independent recall. Review: twenty-percent sentence fully correct including del. Thirty-percent response had eel → del and trenta → treinta; no corrected thirty retry."
+      "note": "On 27 November initial de needed del, then del retained in all four later percentage attempts, including after price practice. Full 50% sentence correct; other attempts retained separate vocabulary errors. On 1 December de needed del; complete 30% sentence recalled correctly after two intervening price attempts. Complete del veinte por ciento sentence correct on 2 December and repeated unchanged; repetition is not independent recall. Review: twenty-percent sentence fully correct including del. Thirty-percent response had eel → del and trenta → treinta; no corrected thirty retry. Review: full El descuento es del treinta por ciento correctly recalled after previous eel/trenta corrections."
     },
     {
       "id": "g-otro-without-un",
@@ -6573,16 +6642,18 @@
       "explanation": "Cuesta dos euros model supplied; learner correctly transferred Cuesta tres euros. One successful immediate transfer.",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-price-three",
-        "o-2026-12-08-review-prices-total-01a254ce-total"
+        "o-2026-12-08-review-prices-total-01a254ce-total",
+        "o-2026-12-08-review-options-momento-01a254ce-total"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
-      "note": "Review: Cuesta cincuenta euros en total correctly transferred after model; number spelling repaired after intervening material."
+      "note": "Review: Cuesta cincuenta euros en total correctly transferred after model; number spelling repaired after intervening material. Review: full Cuesta cincuenta euros en total correctly recalled without fresh model."
     },
     {
       "id": "g-puedo-infinitive",
@@ -6705,7 +6776,8 @@
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
         "2026-12-08-closing-times-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-question-first",
@@ -6714,12 +6786,13 @@
         "o-2026-12-08-closing-times-01a254ce-followup",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
         "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
-        "o-2026-12-08-review-prices-total-01a254ce-opening-transfer"
+        "o-2026-12-08-review-prices-total-01a254ce-opening-transfer",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall complete a qué hora question after a gap.",
-      "note": "On 8 December extended question to closing time. Complete a qué hora retained; cierre needed cierra. Follow-up opening question retained a qué hora and abre with accents/punctuation supplied. Review: initial closing question substituted cerrar and en el viernes; corrected to cierra/el viernes. Later retained both, but omitted initial a. Short shop-opening transfer then restored a qué hora; accents/question marks supplied."
+      "note": "On 8 December extended question to closing time. Complete a qué hora retained; cierre needed cierra. Follow-up opening question retained a qué hora and abre with accents/punctuation supplied. Review: initial closing question substituted cerrar and en el viernes; corrected to cierra/el viernes. Later retained both, but omitted initial a. Short shop-opening transfer then restored a qué hora; accents/question marks supplied. Review: full a qué hora and el viernes retained, but infinitive cerrar recurred for finite cierra. Corrected without retry; accents/opening ¿ supplied."
     },
     {
       "id": "g-opening-time-answer",
@@ -6954,19 +7027,21 @@
       "explanation": "Use the complete chunk el viernes. Correct meeting transfer, then el omitted in table question; final complete table question retained it after payment practice.",
       "sessionIds": [
         "2026-12-08-review-friday-01a254ce",
-        "2026-12-08-review-prices-total-01a254ce"
+        "2026-12-08-review-prices-total-01a254ce",
+        "2026-12-08-review-options-momento-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-review-friday-01a254ce-friday-meeting",
         "o-2026-12-08-review-friday-01a254ce-friday-table-first",
         "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
         "o-2026-12-08-review-prices-total-01a254ce-closing-first",
-        "o-2026-12-08-review-prices-total-01a254ce-closing-recall"
+        "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
+        "o-2026-12-08-review-options-momento-01a254ce-closing"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall el viernes in a fresh context after a gap.",
-      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice."
+      "note": "Review: en el viernes initially needed el viernes; later closing-question retry retained correct chunk after discount practice. Review: correct el viernes retained in closing question without extra en."
     }
   ],
   "practiceUnits": [
@@ -7929,10 +8004,10 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 7,
-      "lastAttempt": "2026-11-12",
-      "lastAttemptSessionId": "2026-11-12-01",
-      "lastAttemptVariant": "Complete plural hay check recalled; esta archivo agreement corrected.",
+      "attemptCount": 9,
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
+      "lastAttemptVariant": "Hay no problemas corrected to No hay problemas; then No hay otras opciones correct after feedback.",
       "lastOutcome": "used_with_correction",
       "nextReview": "after_a_gap"
     },
@@ -8136,11 +8211,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 16,
+      "attemptCount": 17,
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-review-prices-total-01a254ce",
-      "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "20% fully correct. 30% needed eel → del and trenta → treinta, without retry.",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Full del treinta por ciento correctly recalled after previous corrections.",
       "nextReview": "after_a_gap"
     },
     {
@@ -8430,14 +8505,14 @@
       "prompt": "Ask: What time does the café close?",
       "modelAnswer": "¿A qué hora cierra el café?",
       "feedbackFocus": "Assess verb/adjective form, time expression and written accents separately; keep models out of recall prompts.",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Initial cerrar/en el viernes corrected; later cierra/el viernes retained but initial a omitted. Written marks supplied.",
+      "lastAttemptVariant": "A qué hora and el viernes retained, but cerrar again needed cierra; no finite retry, accents/opening ¿ supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-review-prices-total-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -8807,14 +8882,64 @@
       "prompt": "Say: It costs fifty euros altogether.",
       "modelAnswer": "Cuesta cincuenta euros en total.",
       "feedbackFocus": "Retain en total and correct number spelling; keep a fresh answer model out of recall.",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Full fifty-euro total correctly transferred after model; cincuenta spelling repaired after intervening material.",
+      "lastAttemptVariant": "Full Cuesta cincuenta euros en total correctly recalled without fresh model.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-review-prices-total-01a254ce",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-check-other-options",
+      "title": "Check whether other options exist",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-hay",
+        "v-otras-opciones"
+      ],
+      "prompt": "Say: Check whether there are other options.",
+      "modelAnswer": "Comprueba si hay otras opciones.",
+      "feedbackFocus": "Retain hay/no hay and requested noun meaning; distinguish a grammatical alternative from the exact target meaning.",
+      "attemptCount": 2,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Hay omitted first; full request including hay correctly recalled after intervening material.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-for-now-existence",
+      "title": "Report what exists for now",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-de-momento",
+        "v-no-hay",
+        "v-problemas",
+        "v-otras-opciones"
+      ],
+      "prompt": "Say: For now, there are no problems.",
+      "modelAnswer": "De momento no hay problemas.",
+      "feedbackFocus": "Retain hay/no hay and requested noun meaning; distinguish a grammatical alternative from the exact target meaning.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Grammatical De momento no hay otras opciones changed requested no-problems meaning; distinction explained without noun retry.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-review-options-momento-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

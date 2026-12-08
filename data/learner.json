@@ -170,9 +170,12 @@
   ],
   "nextUnitIds": [
     "u-closing-time-question",
-    "u-opening-time-question",
+    "u-hay-existence",
+    "u-check-other-options",
+    "u-for-now-existence",
     "u-discount-percentage",
     "u-price-total",
+    "u-opening-time-question",
     "u-price-hundreds-recall",
     "u-meeting-response",
     "u-friday-table",
@@ -204,7 +207,6 @@
     "u-price-hundreds-tens",
     "u-regular-imperative-tu",
     "u-open-profile",
-    "u-hay-existence",
     "u-problema-instruction",
     "u-image-instruction",
     "u-explain-why",
@@ -251,7 +253,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-review-prices-total-01a254ce",
+  "latestSessionId": "2026-12-08-review-options-momento-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

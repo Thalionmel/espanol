@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-review-options-momento-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "review-focused",
+  "lessonSelection": "Actual random draw chose review-focused; de momento was the small new-content element.",
+  "lessonTheme": "Percentages, checking for options, hay/no hay, total price and closing questions; for-now phrase",
+  "summary": "Eight responses. Full del treinta por ciento correctly recalled after previous errors. Check-options request initially omitted hay; final complete Comprueba si hay otras opciones recalled after intervening material. Hay no corrected to no hay, then negative options sentence correct. De momento correctly used in a grammatical no-other-options sentence, but prompt asked for no problems; distinction explained without noun retry. Full Cuesta cincuenta euros en total correctly recalled. Closing question retained a qué hora/el viernes but again used cerrar instead of cierra; no finite-form retry. Diacritics/opening ¿ supplied. No mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-discount",
+      "kind": "prompted_recall",
+      "prompt": "The discount is thirty percent.",
+      "learnerText": "el descuento es del treinta por ciento",
+      "correctedText": "El descuento es del treinta por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-treinta",
+        "v-por-ciento"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full percentage wording, del and treinta spelling correctly recalled after earlier corrections."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-options-first",
+      "kind": "prompted_recall",
+      "prompt": "Check whether there are other options.",
+      "learnerText": "Comprueba si otras opciones",
+      "correctedText": "Comprueba si hay otras opciones.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-hay",
+        "v-otras-opciones"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Comprueba si and otras opciones correctly recalled; required hay omitted and supplied, meaning there is/are."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-no-problems",
+      "kind": "prompted_recall",
+      "prompt": "There are no problems.",
+      "learnerText": "Hay no problemas",
+      "correctedText": "No hay problemas.",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-hay",
+        "v-no-hay",
+        "v-problemas"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Hay no word order corrected to no hay; problemas correctly selected."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-no-options",
+      "kind": "prompted_recall",
+      "prompt": "There are no other options.",
+      "learnerText": "no hay otras opciones",
+      "correctedText": "No hay otras opciones.",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-no-hay",
+        "v-otras-opciones"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct negative no hay and other-options wording after focused correction."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-momento",
+      "kind": "valid_alternative_with_meaning_mismatch",
+      "prompt": "For now, there are no problems. De momento introduced with De momento no hay otras opciones.",
+      "learnerText": "de momento no hay otras opciones",
+      "correctedText": "De momento no hay problemas.",
+      "grammarIds": [
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-de-momento",
+        "v-no-hay",
+        "v-otras-opciones",
+        "v-problemas"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Learner sentence grammatical and correctly used de momento/no hay, but meant no other options rather than requested no problems. Difference explained and requested problemas model supplied; no requested-noun retry observed."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-total",
+      "kind": "prompted_recall",
+      "prompt": "It costs fifty euros altogether.",
+      "learnerText": "Cuesta cincuenta euros en total",
+      "correctedText": "Cuesta cincuenta euros en total.",
+      "grammarIds": [
+        "g-cuesta-price"
+      ],
+      "vocabularyIds": [
+        "v-cuesta",
+        "v-cincuenta",
+        "v-euros",
+        "v-en-total"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete total-price phrase correctly recalled without fresh model, including repaired cincuenta spelling."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-closing",
+      "kind": "prompted_recall",
+      "prompt": "What time does the café close on Friday?",
+      "learnerText": "a que hora cerrar el cafe el viernes?",
+      "correctedText": "¿A qué hora cierra el café el viernes?",
+      "grammarIds": [
+        "g-opening-time-question",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-cerrar",
+        "v-cierra",
+        "v-cafe-drink",
+        "v-el-viernes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "A qué hora and el viernes correctly recalled. Infinitive cerrar again substituted for cierra and corrected; no finite-form retry this lesson. Qué/café accents/opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-options-momento-01a254ce-options-final",
+      "kind": "prompted_recall",
+      "prompt": "Check whether there are other options. After total-price and closing-question practice, no fresh command/existence model.",
+      "learnerText": "comprueba si hay otras opciones",
+      "correctedText": "Comprueba si hay otras opciones.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-hay-existential"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-hay",
+        "v-otras-opciones"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full request correctly recalled, including previously omitted hay, after intervening material; punctuation supplied."
+    }
+  ],
+  "nextSteps": [
+    "Recall finite cierra in ¿A qué hora cierra…? after a gap; cerrar substitution recurred and no retry observed.",
+    "Recall hay/no hay in fresh positive/negative sentences, retaining hay after comprueba si and no-before-hay order.",
+    "Retain successful full thirty-percent and total-price recalls in later reviews.",
+    "Recall de momento in a fresh sentence; learner's first use was grammatical but changed requested noun meaning.",
+    "Revisit qué/café accents and opening question mark."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. Grammatical alternatives with changed meaning, correction-supported negative transfer and later independent command recall are distinguished."
+}
