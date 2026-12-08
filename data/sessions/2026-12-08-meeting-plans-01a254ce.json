@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-meeting-plans-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Actual random draw chose new-content-focused; lesson also reviewed earlier time expressions.",
+  "lessonTheme": "Suggesting a meeting, accepting/counterproposing, tomorrow and place/time combinations",
+  "summary": "Eight attempts. Quedamaos corrected to quedamos, then form retained. A la una correctly recalled in three meeting contexts; plural a las and times also correct. Me viene bien accepted naturally without sí; No me viene bien correct with counterproposal. Later Mañana viene bien omitted required me, corrected without retry. Medio recurred at one-thirty; final full tomorrow/café/eight-thirty proposal retained y media after intervening response practice. Mañana ñ, café accent and opening ¿ still supplied. No mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-one",
+      "kind": "prompted_transfer",
+      "prompt": "Shall we meet at one? ¿Quedamos a las ocho? model supplied.",
+      "learnerText": "quedamaos a la una?",
+      "correctedText": "¿Quedamos a la una?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Quedamaos corrected to quedamos; a la una recalled correctly without a fresh singular-time model. Opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+      "kind": "prompted_transfer",
+      "prompt": "Shall we meet at 8:30?",
+      "learnerText": "Quedamos a las ocho y media?",
+      "correctedText": "¿Quedamos a las ocho y media?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-a-las",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Quedamos and complete a las ocho y media correct; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-place-time",
+      "kind": "prompted_combination",
+      "prompt": "Shall we meet at the café at one? ¿Quedamos en el café? model supplied.",
+      "learnerText": "Quedamos en el cafe a la una?",
+      "correctedText": "¿Quedamos en el café a la una?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-en",
+        "v-cafe-drink",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Day-independent place/time combination correct; café accent and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-accept",
+      "kind": "prompted_response",
+      "prompt": "Yes, that works for me. Me viene bien introduced as That works for me.",
+      "learnerText": "Me viene bien",
+      "correctedText": "Me viene bien.",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-me-viene-bien"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Natural acceptance without sí accepted; complete me viene bien retained after model. Punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+      "kind": "prompted_combination",
+      "prompt": "That doesn't work for me. Shall we meet at nine? No me viene bien model supplied.",
+      "learnerText": "No me viene bien. Quedamos a las nueve?",
+      "correctedText": "No me viene bien. ¿Quedamos a las nueve?",
+      "grammarIds": [
+        "g-me-viene-bien",
+        "g-quedamos-plans",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-me-viene-bien",
+        "v-quedamos",
+        "v-a-las",
+        "v-nueve"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Negated response and meeting proposal wording correct; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+      "kind": "prompted_combination",
+      "prompt": "Shall we meet tomorrow at 1:30? Mañana introduced with ¿Quedamos mañana?",
+      "learnerText": "Quedamos manana a la una y medio?",
+      "correctedText": "¿Quedamos mañana a la una y media?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-manana",
+        "v-a-la-una",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "A la una correct; medio recurred and needed media. Mañana ñ and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-tomorrow-response",
+      "kind": "prompted_transfer",
+      "prompt": "Tomorrow works for me.",
+      "learnerText": "Manana viene bien.",
+      "correctedText": "Mañana me viene bien.",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Missing me supplied to identify for me; mañana ñ supplied. Complete phrase explained again. No corrected response retry observed."
+    },
+    {
+      "id": "o-2026-12-08-meeting-plans-01a254ce-full-recall",
+      "kind": "within_session_recall",
+      "prompt": "Shall we meet tomorrow at the café at 8:30? After intervening me viene bien practice; no fresh meeting/time model.",
+      "learnerText": "Quedamos manana en el cafe a las ocho y media?",
+      "correctedText": "¿Quedamos mañana en el café a las ocho y media?",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-manana",
+        "v-en",
+        "v-cafe-drink",
+        "v-a-las",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct full day/place/time wording, quedamos and y media retained after intervening material; mañana ñ, café accent and opening ¿ supplied. Within-session success is not durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Recall ¿Quedamos…? after a gap with day, place and time.",
+    "Revisit Mañana me viene bien, retaining me; later omission qualified earlier correct model-supported use.",
+    "Recall y media after a gap; medio recurred before final correct use.",
+    "Retain correct a la una versus a las, and en el café.",
+    "Revisit mañana ñ, café accent and opening question mark."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. Random new-content selection recorded; old time expressions were the review element. Immediate transfers, later omission and within-session recall are kept separate."
+}

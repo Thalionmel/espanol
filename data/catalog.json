@@ -2883,16 +2883,19 @@
       "id": "v-en",
       "spanish": "en",
       "english": "in / at (location)",
-      "status": "used_with_correction",
-      "note": "Used en before a mixed-language phrase; later English in was corrected to en. No corrected retry observed.",
+      "status": "used_successfully",
+      "note": "Used en before a mixed-language phrase; later English in was corrected to en. No corrected retry observed. On 8 December correctly used en el café for meeting place after a model and in later full combination.",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-11-16-02"
+        "2026-11-16-02",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-16-02-create-game",
-        "o-2026-11-16-02-location"
+        "o-2026-11-16-02-location",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     },
     {
@@ -3164,7 +3167,7 @@
       "spanish": "ocho",
       "english": "eight",
       "status": "used_successfully",
-      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested. On 8 December correctly used ocho in eight-o’clock transfer and eight-thirty sentence after earlier introduction; separate medio error corrected. Correct in full a las ocho y media closing-time sentence.",
+      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested. On 8 December correctly used ocho in eight-o’clock transfer and eight-thirty sentence after earlier introduction; separate medio error corrected. Correct in full a las ocho y media closing-time sentence. Correct in both eight-thirty meeting proposals.",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3172,7 +3175,8 @@
         "2026-11-18-03",
         "2026-11-18-04",
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-258",
@@ -3183,7 +3187,9 @@
         "o-2026-11-18-04-958",
         "o-2026-12-08-opening-times-01a254ce-eight",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
-        "o-2026-12-08-closing-times-01a254ce-half-past"
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     },
     {
@@ -3754,7 +3760,7 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied. Closing-time and status responses on 8 December retained café wording; accent consistently supplied.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied. Closing-time and status responses on 8 December retained café wording; accent consistently supplied. Meeting proposals correctly retained café noun; written café accent supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -3762,7 +3768,8 @@
         "2026-12-02-cafe-payment-01a23218",
         "2026-12-08-directions-cafe-01a254ce",
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-without-milk",
@@ -3779,7 +3786,9 @@
         "o-2026-12-08-closing-times-01a254ce-half-past",
         "o-2026-12-08-closing-times-01a254ce-closed-first",
         "o-2026-12-08-closing-times-01a254ce-one-oclock",
-        "o-2026-12-08-closing-times-01a254ce-closed-recall"
+        "o-2026-12-08-closing-times-01a254ce-closed-recall",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     },
     {
@@ -4124,12 +4133,13 @@
       "spanish": "a las…",
       "english": "at … o’clock (hours other than one)",
       "status": "used_successfully",
-      "note": "Initially correct at eight, later al needed a las, then a las retained at eight and final nine-thirty. Correct in half-past and combined-hours responses; later overgeneralized as a las una and needed a la una.",
+      "note": "Initially correct at eight, later al needed a las, then a las retained at eight and final nine-thirty. Correct in half-past and combined-hours responses; later overgeneralized as a las una and needed a la una. Correct a las ocho y media and a las nueve in meeting proposals.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-eight",
@@ -4137,24 +4147,31 @@
         "o-2026-12-08-opening-times-01a254ce-half-eight",
         "o-2026-12-08-opening-times-01a254ce-half-recall",
         "o-2026-12-08-closing-times-01a254ce-half-past",
-        "o-2026-12-08-closing-times-01a254ce-combined-hours"
+        "o-2026-12-08-closing-times-01a254ce-combined-hours",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     },
     {
       "id": "v-a-la-una",
       "spanish": "a la una",
       "english": "at one o’clock",
-      "status": "used_with_correction",
-      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested. A las una recurred in closing-time recall; corrected to a la una. Earlier model-supported success retained as historical evidence.",
+      "status": "used_successfully",
+      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested. A las una recurred in closing-time recall; corrected to a la una. Earlier model-supported success retained as historical evidence. Correctly recalled a la una in initial meeting transfer, café/one combination and tomorrow/one-thirty proposal. Previous a las una error remains historical; longer-gap recall untested.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-one",
-        "o-2026-12-08-closing-times-01a254ce-one-oclock"
+        "o-2026-12-08-closing-times-01a254ce-one-oclock",
+        "o-2026-12-08-meeting-plans-01a254ce-one",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half"
       ]
     },
     {
@@ -4162,18 +4179,22 @@
       "spanish": "y media",
       "english": "half past (time)",
       "status": "used_successfully",
-      "note": "Initially correct, then medio needed media; final y media correct after question practice. Explained with media hora. Correctly recalled in closing-time transfer at 8:30 without a fresh half-past model.",
+      "note": "Initially correct, then medio needed media; final y media correct after question practice. Explained with media hora. Correctly recalled in closing-time transfer at 8:30 without a fresh half-past model. Initially correct at eight-thirty, then medio recurred at one-thirty; final y media retained after intervening response practice. Revisit after a gap.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
         "o-2026-12-08-opening-times-01a254ce-half-recall",
-        "o-2026-12-08-closing-times-01a254ce-half-past"
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     },
     {
@@ -4181,17 +4202,19 @@
       "spanish": "nueve",
       "english": "nine",
       "status": "used_successfully",
-      "note": "Introduced in Abre a las nueve model. Correct in first nine-thirty attempt and later recall. Correct in combined-hours sentence a las nueve.",
+      "note": "Introduced in Abre a las nueve model. Correct in first nine-thirty attempt and later recall. Correct in combined-hours sentence a las nueve. Correct in a las nueve counterproposal.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-recall",
-        "o-2026-12-08-closing-times-01a254ce-combined-hours"
+        "o-2026-12-08-closing-times-01a254ce-combined-hours",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal"
       ]
     },
     {
@@ -4289,6 +4312,60 @@
       "observationIds": [
         "o-2026-12-08-closing-times-01a254ce-followup",
         "o-2026-12-08-closing-times-01a254ce-combined-hours"
+      ]
+    },
+    {
+      "id": "v-quedamos",
+      "spanish": "quedamos",
+      "english": "we meet / shall we meet (in a question)",
+      "status": "used_successfully",
+      "note": "Introduced in ¿Quedamos a las ocho? Initial quedamaos corrected; then quedamos correctly retained through the final full proposal.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-meeting-plans-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-meeting-plans-01a254ce-one",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
+      ]
+    },
+    {
+      "id": "v-me-viene-bien",
+      "spanish": "me viene bien",
+      "english": "that works for me",
+      "status": "used_with_correction",
+      "note": "Initial Me viene bien accepted without sí, and No me viene bien correct. Later Mañana viene bien omitted me; corrected to Mañana me viene bien with no retry.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-meeting-plans-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-meeting-plans-01a254ce-accept",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-response"
+      ]
+    },
+    {
+      "id": "v-manana",
+      "spanish": "mañana",
+      "english": "tomorrow",
+      "status": "used_with_correction",
+      "note": "Introduced as tomorrow. Used in meeting proposals and response with correct meaning/placement; consistently typed manana and needed ñ.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-meeting-plans-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-response",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ]
     }
   ],
@@ -6277,13 +6354,14 @@
     },
     {
       "id": "g-opening-time-answer",
-      "pattern": "abre / cierra a las + hour / a la una",
-      "meaning": "State opening or closing times.",
+      "pattern": "verb + a las + hour / a la una",
+      "meaning": "Give a scheduled time, including opening, closing and meeting times.",
       "status": "used_with_correction",
-      "explanation": "Use a las for most hours and a la una for one o’clock. Initial al error corrected; final a las nueve y media wording correct.",
+      "explanation": "Use a las for most hours and a la una for one o’clock. Initial al error corrected; final a las nueve y media wording correct. The same time prepositions also apply to quedamos meeting proposals.",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-eight",
@@ -6293,12 +6371,18 @@
         "o-2026-12-08-opening-times-01a254ce-half-recall",
         "o-2026-12-08-closing-times-01a254ce-half-past",
         "o-2026-12-08-closing-times-01a254ce-combined-hours",
-        "o-2026-12-08-closing-times-01a254ce-one-oclock"
+        "o-2026-12-08-closing-times-01a254ce-one-oclock",
+        "o-2026-12-08-meeting-plans-01a254ce-one",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Contrast a la una with a las ocho and a las nueve after a gap.",
-      "note": "On 8 December correct closing half-past and combined hours. A las una recurred for one o’clock and required a la una; no corrected singular-time retry observed."
+      "note": "On 8 December correct closing half-past and combined hours. A las una recurred for one o’clock and required a la una; no corrected singular-time retry observed. On 8 December transferred clock-time expressions to meeting proposals. Singular a la una retained in three prompts; plural a las also correct. No longer-gap retention assessed."
     },
     {
       "id": "g-half-past",
@@ -6308,18 +6392,22 @@
       "explanation": "Y media refers to media hora. Medio corrected to media; final nine-thirty wording retained after intervening question.",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
-        "2026-12-08-closing-times-01a254ce"
+        "2026-12-08-closing-times-01a254ce",
+        "2026-12-08-meeting-plans-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-half-first",
         "o-2026-12-08-opening-times-01a254ce-half-eight",
         "o-2026-12-08-opening-times-01a254ce-half-recall",
-        "o-2026-12-08-closing-times-01a254ce-half-past"
+        "o-2026-12-08-closing-times-01a254ce-half-past",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall y media after a gap; retain a las.",
-      "note": "On 8 December a las ocho y media correctly transferred to closing time without a fresh half-past model."
+      "note": "On 8 December a las ocho y media correctly transferred to closing time without a fresh half-past model. On 8 December initial eight-thirty correct, then medio recurred for one-thirty; final eight-thirty y media correct after intervening response practice."
     },
     {
       "id": "g-estar-closed-agreement",
@@ -6354,6 +6442,45 @@
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall y spelling in a combined sentence after a gap."
+    },
+    {
+      "id": "g-quedamos-plans",
+      "pattern": "¿Quedamos (+ mañana) (+ en + place) (+ a la(s) + time)?",
+      "meaning": "Suggest meeting, optionally specifying day, place and time.",
+      "status": "used_with_correction",
+      "explanation": "¿Quedamos…? suggests meeting up. Initial quedamaos corrected; later complete proposals retained correct verb, time and place. Mañana ñ/café accent/opening ¿ supplied.",
+      "sessionIds": [
+        "2026-12-08-meeting-plans-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-meeting-plans-01a254ce-one",
+        "o-2026-12-08-meeting-plans-01a254ce-half-eight",
+        "o-2026-12-08-meeting-plans-01a254ce-place-time",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
+        "o-2026-12-08-meeting-plans-01a254ce-full-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall a full meeting proposal after a gap, keeping time prepositions and written marks."
+    },
+    {
+      "id": "g-me-viene-bien",
+      "pattern": "(Mañana) me viene bien / no me viene bien",
+      "meaning": "Accept a suggestion or say it does not work for me.",
+      "status": "used_with_correction",
+      "explanation": "Me viene bien is a natural acceptance; sí optional. Negation precedes me. Later mañana response omitted me; keep me to identify for me. No corrected retry observed.",
+      "sessionIds": [
+        "2026-12-08-meeting-plans-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-meeting-plans-01a254ce-accept",
+        "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
+        "o-2026-12-08-meeting-plans-01a254ce-tomorrow-response"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall Mañana me viene bien and a negative counterproposal after a gap."
     }
   ],
   "practiceUnits": [
@@ -7932,6 +8059,87 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-closing-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-meeting-suggestion",
+      "title": "Suggest meeting at a day, place or time",
+      "grammarIds": [
+        "g-quedamos-plans",
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-quedamos",
+        "v-manana",
+        "v-en",
+        "v-cafe-drink",
+        "v-a-las",
+        "v-a-la-una",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "prompt": "Ask: Shall we meet tomorrow at the café at 8:30?",
+      "modelAnswer": "¿Quedamos mañana en el café a las ocho y media?",
+      "feedbackFocus": "Assess complete phrase, time expression and written accents/ñ/punctuation separately; keep models out of recall prompts.",
+      "attemptCount": 5,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Final full day/place/time wording recalled; ñ, café accent and opening ¿ supplied. Earlier quedamaos and medio corrected.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-meeting-plans-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-meeting-response",
+      "title": "Say a suggestion works for me",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien"
+      ],
+      "prompt": "Say: Tomorrow works for me.",
+      "modelAnswer": "Mañana me viene bien.",
+      "feedbackFocus": "Assess complete phrase, time expression and written accents/ñ/punctuation separately; keep models out of recall prompts.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Initial Me viene bien correct after model; later tomorrow response omitted me. Mañana ñ supplied; no corrected retry.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-meeting-plans-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-meeting-counterproposal",
+      "title": "Decline and suggest another time",
+      "grammarIds": [
+        "g-me-viene-bien",
+        "g-quedamos-plans",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-me-viene-bien",
+        "v-quedamos",
+        "v-a-las",
+        "v-nueve"
+      ],
+      "prompt": "Say: That does not work for me. Shall we meet at nine?",
+      "modelAnswer": "No me viene bien. ¿Quedamos a las nueve?",
+      "feedbackFocus": "Assess complete phrase, time expression and written accents/ñ/punctuation separately; keep models out of recall prompts.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Correct negated response and counterproposal wording; opening ¿ supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-meeting-plans-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]
