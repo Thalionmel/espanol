@@ -1439,7 +1439,7 @@
       "spanish": "podemos",
       "english": "we can",
       "status": "used_successfully",
-      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar.",
+      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar. Urgency lesson: can-we-leave question and negative ability understood; todavía-no temporal nuance corrected separately.",
       "observationIds": [
         "o-l7-can-no-object",
         "o-l7-can-positive",
@@ -1454,10 +1454,12 @@
         "o-2026-11-11-08-tell-publish",
         "o-2026-11-11-08-tell-can-test",
         "o-2026-11-11-10-explain-cannot-publish",
-        "o-2026-11-11-14-check-can-publish"
+        "o-2026-11-11-14-check-can-publish",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-10-07",
         "2026-11-10-08",
@@ -1466,7 +1468,8 @@
         "2026-11-10-13",
         "2026-11-11-08",
         "2026-11-11-10",
-        "2026-11-11-14"
+        "2026-11-11-14",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ]
     },
     {
@@ -1634,7 +1637,7 @@
       "id": "v-todavia-no",
       "spanish": "todavía no",
       "english": "not yet",
-      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested.",
+      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested. Urgency lesson: todavía no podemos salir translated as now we cannot leave; refined to can't leave yet. No corrected temporal-meaning retry.",
       "observationIds": [
         "o-l9-not-yet",
         "o-l10-not-yet-omitted",
@@ -1644,17 +1647,19 @@
         "o-l12-feature-retry",
         "o-l12-but-not-yet",
         "o-l13-publish-this-yet",
-        "o-l13-publish-it-yet"
+        "o-l13-publish-it-yet",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-10-09",
         "2026-11-10-10",
         "2026-11-10-11",
         "2026-11-10-12",
-        "2026-11-10-13"
+        "2026-11-10-13",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ]
     },
     {
@@ -1699,15 +1704,17 @@
       "spanish": "pero",
       "english": "but",
       "status": "used_successfully",
-      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested.",
+      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested. Urgency lesson: but meaning correctly retained in money/leave exchange.",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-11-10-12"
+        "2026-11-10-12",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
-        "o-l12-ready-but-no-publish"
+        "o-l12-ready-but-no-publish",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ]
     },
     {
@@ -4813,17 +4820,23 @@
       "spanish": "aquí",
       "english": "here",
       "status": "used_with_correction",
-      "note": "Meaning understood in police/hostage sentences. Spanish production retained aqui but accent supplied both times; no audio recognition tested.",
+      "note": "Meaning understood in police/hostage sentences. Spanish production retained aqui but accent supplied both times; no audio recognition tested. Urgency lesson: here meaning understood; retained aqui in three productions, with accent supplied. Final salir de aquí wording complete.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-police-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
       ]
     },
     {
@@ -4847,15 +4860,104 @@
       "spanish": "tenemos",
       "english": "we have / we've got",
       "status": "used_successfully",
-      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately.",
+      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately. Urgency lesson: plain possession statement/question about money understood; distinguished from tenemos que obligation in meaning.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
-        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+      ]
+    },
+    {
+      "id": "v-tenemos-que",
+      "spanish": "tenemos que…",
+      "english": "we have to…",
+      "status": "used_successfully",
+      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+      ]
+    },
+    {
+      "id": "v-salir",
+      "spanish": "salir",
+      "english": "to leave / get out",
+      "status": "used_successfully",
+      "note": "Meaning understood and verb retained in productions. First salir de aquí production omitted de; final full exit phrase retained it after intervening material.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+      ]
+    },
+    {
+      "id": "v-dinero",
+      "spanish": "el dinero",
+      "english": "the money",
+      "status": "used_successfully",
+      "note": "Money meaning understood in statement and later question; no Spanish money-production test.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+      ]
+    },
+    {
+      "id": "v-esperar",
+      "spanish": "esperar",
+      "english": "to wait",
+      "status": "used_with_correction",
+      "note": "Meaning understood in obligation exchange and plan statement. Spanish production eperar needed missing s; no corrected spelling retry observed.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production"
+      ]
+    },
+    {
+      "id": "v-plan",
+      "spanish": "el plan",
+      "english": "the plan",
+      "status": "used_successfully",
+      "note": "Correctly understood in El plan es esperar aquí; one model-supported recognition, no production or audio test.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-plan"
       ]
     }
   ],
@@ -5656,10 +5758,12 @@
         "o-2026-11-11-08-tell-publish",
         "o-2026-11-11-08-tell-can-test",
         "o-2026-11-11-10-explain-cannot-publish",
-        "o-2026-11-11-14-check-can-publish"
+        "o-2026-11-11-14-check-can-publish",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
       "nextReview": "Publicamos was grammatical but did not express requested can publish. After podemos-publicar model, correctly transferred Dime si podemos probarlo. Recheck ability meaning after a gap.",
-      "lastPractised": "2026-11-11",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-07",
         "2026-11-10-08",
@@ -5669,8 +5773,11 @@
         "2026-11-10-13",
         "2026-11-11-08",
         "2026-11-11-10",
-        "2026-11-11-14"
-      ]
+        "2026-11-11-14",
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-estar-readiness",
@@ -5818,7 +5925,7 @@
       "id": "g-readiness-time",
       "pattern": "todavía no / ya with readiness or ability",
       "meaning": "Not yet versus already/now in the practised contexts.",
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "explanation": "El logo todavía no está listo = The logo isn't ready yet. La función ya está lista = The feature is ready now. Podemos usarla ya and Ya podemos usarla are both natural here; this is not a universal rule for all adverb positions.",
       "observationIds": [
         "o-l9-not-yet",
@@ -5834,17 +5941,21 @@
         "o-l12-feature-retry",
         "o-l12-but-not-yet",
         "o-l13-publish-this-yet",
-        "o-l13-publish-it-yet"
+        "o-l13-publish-it-yet",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
       "nextReview": "Correct not-yet meaning with sentence-final todavía, then valid initial Todavía no... transformation. Recheck after a gap alongside readiness agreement.",
-      "lastPractised": "2026-11-10",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-09",
         "2026-11-10-10",
         "2026-11-10-11",
         "2026-11-10-12",
-        "2026-11-10-13"
-      ]
+        "2026-11-10-13",
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "note": "Urgency lesson: todavía no in ability statement rendered as now cannot; not yet meaning supplied without retry.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-pero",
@@ -5853,14 +5964,18 @@
       "status": "used_successfully",
       "explanation": "Pero = but. Learner correctly produced Queremos usarla, pero todavía no está lista and Está lista, pero no queremos publicarla after introduction.",
       "sessionIds": [
-        "2026-11-10-12"
+        "2026-11-10-12",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
-        "o-l12-ready-but-no-publish"
+        "o-l12-ready-but-no-publish",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
       "nextReview": "Recheck one contrasting work sentence after intervening material.",
-      "lastPractised": "2026-11-10"
+      "lastPractised": "2026-12-08",
+      "note": "Urgency lesson: but relation correctly understood in money/negative-ability exchange.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-esto-esta",
@@ -7200,15 +7315,57 @@
       "status": "used_successfully",
       "explanation": "Tenemos un problema means We have/We've got a problem. Final tres rehenes response retained main meaning but omitted quantity.",
       "sessionIds": [
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-urgency-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
-        "o-2026-12-08-casa-papel-core-01a254ce-have-three"
+        "o-2026-12-08-casa-papel-core-01a254ce-have-three",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recognise complete tenemos statements including numbers; no audio assessment yet."
+      "nextReview": "Recognise complete tenemos statements including numbers; no audio assessment yet.",
+      "note": "Urgency lesson: plain Tenemos el dinero and its question correctly understood, distinguished from obligation phrase."
+    },
+    {
+      "id": "g-tenemos-que",
+      "pattern": "tenemos que + infinitive",
+      "meaning": "Express we have to do something.",
+      "status": "used_successfully",
+      "explanation": "Tenemos que adds obligation, unlike plain tenemos possession. Que initially omitted in Spanish production, then retained in wait and exit lines after intervening material.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall obligation phrase after a gap, preserving que."
+    },
+    {
+      "id": "g-salir-de-aqui",
+      "pattern": "salir de aquí",
+      "meaning": "Get out of here / leave this place.",
+      "status": "used_successfully",
+      "explanation": "Keep salir de aquí as a chunk. Initial Spanish production omitted de; final full exit line retained de after intervening practice, aquí accent supplied.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-urgency-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall complete exit phrase after a gap; review aquí accent separately."
     }
   ],
   "practiceUnits": [
@@ -9183,6 +9340,86 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-casa-papel-core-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-obligation",
+      "title": "Understand and use we-have-to lines",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-esperar",
+        "v-aqui",
+        "v-podemos"
+      ],
+      "prompt": "Say in Spanish: We have to get out of here.",
+      "modelAnswer": "Tenemos que salir de aquí.",
+      "feedbackFocus": "Assess complete written meaning, obligation markers and temporal nuance separately. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 5,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Initial meanings correct. First exit production omitted que/de; wait production retained que but needed esperar spelling; final exit wording retained both, aquí accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-urgency-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-money-exchange",
+      "title": "Understand possession and a delayed departure",
+      "grammarIds": [
+        "g-tenemos-statement",
+        "g-podemos-infinitive",
+        "g-readiness-time",
+        "g-pero"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-dinero",
+        "v-pero",
+        "v-todavia-no",
+        "v-podemos",
+        "v-salir"
+      ],
+      "prompt": "Translate: ¿Tenemos el dinero? / Sí, pero todavía no podemos salir.",
+      "modelAnswer": "Do we have the money? / Yes, but we can't leave yet.",
+      "feedbackFocus": "Assess complete written meaning, obligation markers and temporal nuance separately. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Plain possession meanings correct; later todavía no nuance refined from now cannot to cannot yet, without retry.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-urgency-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-plan-wait",
+      "title": "Understand a simple plan",
+      "grammarIds": [],
+      "vocabularyIds": [
+        "v-plan",
+        "v-esperar",
+        "v-aqui"
+      ],
+      "prompt": "Translate: El plan es esperar aquí.",
+      "modelAnswer": "The plan is to wait here.",
+      "feedbackFocus": "Assess complete written meaning, obligation markers and temporal nuance separately. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 1,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Complete meaning understood after plan introduction.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-urgency-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

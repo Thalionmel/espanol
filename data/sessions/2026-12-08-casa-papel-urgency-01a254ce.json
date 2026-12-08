@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-urgency-01a254ce",
+  "date": "2026-12-08",
+  "source": "La casa de papel comprehension goal",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Actual random draw chose new-content-focused; prior podemos, pero, todavía no and plain tenemos were the review element.",
+  "lessonTheme": "Obligation, leaving/waiting, money and plan vocabulary in original scene-style exchanges",
+  "sourceReferences": [
+    {
+      "url": "https://www.netflix.com/es/title/80192098",
+      "use": "Official Spanish description supports money/plan themes. All practice sentences/exchanges are original; no verbatim dialogue or frequency claim."
+    }
+  ],
+  "summary": "Eight responses: five written comprehension checks and three Spanish productions. Tenemos que salir de aquí understood, and plain Tenemos el dinero distinguished. Leave/wait exchange fully understood. First exit production omitted que/de; later wait production retained que but needed eperar → esperar. Final exit wording retained que/de after intervening practice, aquí accent supplied. Plan/wait/here meaning understood. Money question understood; todavía no response captured negative ability but used now, refined to not yet without retry. Listening unassessed; no mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tenemos que salir de aquí. Tenemos que (we have to) and salir (leave/get out) introduced.",
+      "learnerText": "Weve to get out of here",
+      "correctedText": "We have to get out of here.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood; English model uses We have to. No English contraction error scored as Spanish failure."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-money",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tenemos el dinero. Dinero introduced as money.",
+      "learnerText": "We have the money",
+      "correctedText": "We have the money.",
+      "grammarIds": [
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Plain tenemos possession meaning correctly distinguished from tenemos que obligation."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
+      "kind": "written_comprehension",
+      "prompt": "Translate original exchange ¿Podemos salir? / No, tenemos que esperar. Esperar introduced as to wait.",
+      "learnerText": "Can we leave\nNo we have to wait",
+      "correctedText": "Can we leave?\nNo, we have to wait.",
+      "grammarIds": [
+        "g-podemos-infinitive",
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-podemos",
+        "v-salir",
+        "v-tenemos-que",
+        "v-esperar"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both question and answer correctly understood."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: We have to get out of here.",
+      "learnerText": "Tenemos salir aqui",
+      "correctedText": "Tenemos que salir de aquí.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Missing que after tenemos and de before aquí supplied. Explained two chunks tenemos que and salir de aquí; aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line El plan es esperar aquí. Plan introduced as the plan.",
+      "learnerText": "The plan is to wait here",
+      "correctedText": "The plan is to wait here.",
+      "grammarIds": [],
+      "vocabularyIds": [
+        "v-plan",
+        "v-esperar",
+        "v-aqui"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete plan/wait/here meaning correctly understood."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+      "kind": "written_comprehension",
+      "prompt": "Translate original exchange ¿Tenemos el dinero? / Sí, pero todavía no podemos salir.",
+      "learnerText": "Do we have the money?\n\nYes but now we cannot leave",
+      "correctedText": "Do we have the money?\nYes, but we can't leave yet.",
+      "grammarIds": [
+        "g-tenemos-statement",
+        "g-podemos-infinitive",
+        "g-readiness-time",
+        "g-pero"
+      ],
+      "vocabularyIds": [
+        "v-tenemos",
+        "v-dinero",
+        "v-pero",
+        "v-todavia-no",
+        "v-podemos",
+        "v-salir"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Money question complete. Negative-ability gist understood; now refined to not yet for todavía no. No subsequent todavía-no retry."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: We have to wait here.",
+      "learnerText": "Tenemos que eperar aqui",
+      "correctedText": "Tenemos que esperar aquí.",
+      "grammarIds": [
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-esperar",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Required que correctly retained after intervening material; eperar corrected to esperar with missing s, aquí accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: We have to get out of here. After plan/exchange/wait practice, no fresh exit-line model.",
+      "learnerText": "Tenemos que salir de aqui",
+      "correctedText": "Tenemos que salir de aquí.",
+      "grammarIds": [
+        "g-tenemos-que",
+        "g-salir-de-aqui"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-salir",
+        "v-aqui"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full wording correctly retained including que and de after intervening material; aquí accent supplied. Within-session use, not durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Recall tenemos que + infinitive and salir de aquí after a gap, keeping que/de.",
+    "Revisit esperar spelling; eperar needed missing s with no corrected spelling retry.",
+    "Recall todavía no as not yet in a fresh exchange, rather than only now cannot.",
+    "Retain money/plain-tenemos versus tenemos-que distinction and plan/wait meaning.",
+    "Review aquí accent in production; assess actual spoken recognition separately when suitable material is available."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight written responses: five comprehension checks (two contain two-line exchanges) and three Spanish productions. No audio/listening test or dialogue-frequency analysis."
+}
