@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-opening-times-01a254ce",
+  "date": "2026-12-08",
+  "source": "Learner requested new Spanish material after directions/café lesson",
+  "lessonTheme": "Opening times: a qué hora, a las / a la una, y media",
+  "summary": "Seven attempts. First opening question retained a qué hora but needed apre → abre and accents. Eight-o’clock and one-o’clock wording correct after models. Half-past attempts needed al → a las then medio → media. Later question recalled abre but omitted initial a. Final a las nueve y media fully correct in wording after intervening question practice; café accent supplied. New patterns were introduced here; no mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-question-first",
+      "kind": "prompted_transfer",
+      "prompt": "What time does the café open? After model ¿A qué hora abre la tienda?",
+      "learnerText": "A que hora apre el cafe?",
+      "correctedText": "¿A qué hora abre el café?",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-abre",
+        "v-cafe-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Question structure retained from model. Apre corrected to abre; qué/café accents and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-eight",
+      "kind": "prompted_transfer",
+      "prompt": "It opens at eight. Abre a las nueve model and ocho meaning supplied.",
+      "learnerText": "Abre a las ocho",
+      "correctedText": "Abre a las ocho.",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-a-las",
+        "v-abre",
+        "v-ocho"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct a las ocho after the model; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-one",
+      "kind": "prompted_transfer",
+      "prompt": "The café opens at one. Abre a la una model supplied.",
+      "learnerText": "El cafe abre a la una",
+      "correctedText": "El café abre a la una.",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-abre",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct singular a la una and sentence wording; café accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-half-first",
+      "kind": "prompted_transfer",
+      "prompt": "The café opens at 9:30. Abre a las ocho y media model supplied; nueve previously introduced.",
+      "learnerText": "El cafe abre al nueve  y media",
+      "correctedText": "El café abre a las nueve y media.",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-abre",
+        "v-a-las",
+        "v-nueve",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Al corrected to a las; nueve and y media correct. Café accent supplied. A la una exception contrasted with a las for other hours."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-half-eight",
+      "kind": "prompted_transfer",
+      "prompt": "The café opens at 8:30. After a las correction.",
+      "learnerText": "el cafe abre a las ocho y medio",
+      "correctedText": "El café abre a las ocho y media.",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-abre",
+        "v-a-las",
+        "v-ocho",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "A las ocho retained; medio corrected to media, explained with media hora. Café accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-question-recall",
+      "kind": "within_session_recall",
+      "prompt": "What time does the café open? After time-answer practice, no fresh question model.",
+      "learnerText": "que hora abre el cafe?",
+      "correctedText": "¿A qué hora abre el café?",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-abre",
+        "v-cafe-drink"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Abre spelling recalled correctly; missing initial a supplied. Qué/café accents and opening ¿ supplied. Explained keeping a qué hora together."
+    },
+    {
+      "id": "o-2026-12-08-opening-times-01a254ce-half-recall",
+      "kind": "within_session_recall",
+      "prompt": "The café opens at 9:30. After intervening question practice; no fresh time-answer model.",
+      "learnerText": "El cafe abre a las nueve y media",
+      "correctedText": "El café abre a las nueve y media.",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-cafe-drink",
+        "v-abre",
+        "v-a-las",
+        "v-nueve",
+        "v-y-media"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full a las nueve y media wording correct after intervening material; café accent supplied. Within-session success does not establish long-term retention."
+    }
+  ],
+  "nextSteps": [
+    "Recall ¿A qué hora abre el café? after a gap, retaining initial a and abre spelling.",
+    "Contrast a la una with a las ocho / nueve.",
+    "Recall y media after a gap, avoiding medio.",
+    "Retain final correct a las nueve y media; revisit qué and café accents."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Seven real attempts; model-supported transfers and within-session recall are distinguished. No independent longer-gap retention assessed."
+}

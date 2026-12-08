@@ -143,9 +143,15 @@
     "g-aqui-tiene",
     "g-location",
     "g-donde-esta",
-    "g-directions-left-right"
+    "g-directions-left-right",
+    "g-opening-time-question",
+    "g-opening-time-answer",
+    "g-half-past"
   ],
   "nextUnitIds": [
+    "u-opening-time-question",
+    "u-opening-time-answer",
+    "u-half-past",
     "u-location-directions",
     "u-cafe-payment",
     "u-cafe-order",
@@ -211,7 +217,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-directions-cafe-01a254ce",
+  "latestSessionId": "2026-12-08-opening-times-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

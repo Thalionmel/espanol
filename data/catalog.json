@@ -2607,16 +2607,17 @@
       "spanish": "abre",
       "english": "open (affirmative tú command)",
       "status": "used_successfully",
-      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2026-11-30, abre el video was recalled correctly without a fresh model; abre and el were correct in this transfer.",
+      "note": "Delayed command recall was correct in Abre il perfil, por favor, without a fresh verb model. The article il was corrected separately to el; no retry or durable mastery inferred. Correctly recalled in abre este archivo on 2026-11-16 without a fresh model; por favor spelling was corrected separately. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2026-11-30, abre el video was recalled correctly without a fresh model; abre and el were correct in this transfer. On 8 December introduced declarative abre (opens) in opening-time questions/answers, distinct from earlier command use. Initial apre corrected; subsequent abre retained.",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-13",
         "2026-11-12-02",
         "2026-11-16-01",
         "2026-11-16-04",
         "2026-11-17-01",
-        "2026-11-30-open-video-01a22c78"
+        "2026-11-30-open-video-01a22c78",
+        "2026-12-08-opening-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-13-5",
@@ -2624,7 +2625,14 @@
         "o-2026-11-16-01-open-profile",
         "o-2026-11-16-04-open-file",
         "o-2026-11-17-01-open-file",
-        "o-2026-11-30-open-video-01a22c78-recall"
+        "o-2026-11-30-open-video-01a22c78-recall",
+        "o-2026-12-08-opening-times-01a254ce-question-first",
+        "o-2026-12-08-opening-times-01a254ce-eight",
+        "o-2026-12-08-opening-times-01a254ce-one",
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-question-recall",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
       ]
     },
     {
@@ -3153,13 +3161,14 @@
       "spanish": "ocho",
       "english": "eight",
       "status": "used_successfully",
-      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested.",
+      "note": "Correct in 258 with ocho supplied as a hint; independent recall untested. On 8 December correctly used ocho in eight-o’clock transfer and eight-thirty sentence after earlier introduction; separate medio error corrected.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-18-01",
         "2026-11-18-03",
-        "2026-11-18-04"
+        "2026-11-18-04",
+        "2026-12-08-opening-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-price-258",
@@ -3167,7 +3176,9 @@
         "o-2026-11-18-03-268",
         "o-2026-11-18-03-478",
         "o-2026-11-18-03-568",
-        "o-2026-11-18-04-958"
+        "o-2026-11-18-04-958",
+        "o-2026-12-08-opening-times-01a254ce-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-eight"
       ]
     },
     {
@@ -3738,19 +3749,26 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied. On 8 December café noun correctly selected throughout opening-time practice; café accent consistently supplied.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-08-directions-cafe-01a254ce"
+        "2026-12-08-directions-cafe-01a254ce",
+        "2026-12-08-opening-times-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
         "o-2026-12-02-cafe-payment-01a23218-decline",
-        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order",
+        "o-2026-12-08-opening-times-01a254ce-question-first",
+        "o-2026-12-08-opening-times-01a254ce-one",
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-question-recall",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
       ]
     },
     {
@@ -4067,6 +4085,88 @@
       ],
       "observationIds": [
         "o-2026-12-08-directions-cafe-01a254ce-italian-question"
+      ]
+    },
+    {
+      "id": "v-a-que-hora",
+      "spanish": "¿A qué hora…?",
+      "english": "At what time…?",
+      "status": "used_with_correction",
+      "note": "Initial transfer retained a qué hora; later recall omitted initial a. Qué accent supplied.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-question-first",
+        "o-2026-12-08-opening-times-01a254ce-question-recall"
+      ]
+    },
+    {
+      "id": "v-a-las",
+      "spanish": "a las…",
+      "english": "at … o’clock (hours other than one)",
+      "status": "used_successfully",
+      "note": "Initially correct at eight, later al needed a las, then a las retained at eight and final nine-thirty.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
+      ]
+    },
+    {
+      "id": "v-a-la-una",
+      "spanish": "a la una",
+      "english": "at one o’clock",
+      "status": "used_successfully",
+      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-one"
+      ]
+    },
+    {
+      "id": "v-y-media",
+      "spanish": "y media",
+      "english": "half past (time)",
+      "status": "used_successfully",
+      "note": "Initially correct, then medio needed media; final y media correct after question practice. Explained with media hora.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
+      ]
+    },
+    {
+      "id": "v-nueve",
+      "spanish": "nueve",
+      "english": "nine",
+      "status": "used_successfully",
+      "note": "Introduced in Abre a las nueve model. Correct in first nine-thirty attempt and later recall.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
       ]
     }
   ],
@@ -6027,6 +6127,61 @@
       "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
       "note": "On 8 December right chunk retained. Iscierda corrected to izquierda; full left chunk correctly recalled after intervening café practice."
+    },
+    {
+      "id": "g-opening-time-question",
+      "pattern": "¿A qué hora abre + place?",
+      "meaning": "Ask what time a place opens.",
+      "status": "used_with_correction",
+      "explanation": "¿A qué hora…? means at what time. First apre corrected to abre; later abre retained but a omitted. Written accents/punctuation supplied.",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-question-first",
+        "o-2026-12-08-opening-times-01a254ce-question-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall complete a qué hora question after a gap."
+    },
+    {
+      "id": "g-opening-time-answer",
+      "pattern": "abre a las + hour / abre a la una",
+      "meaning": "State opening times.",
+      "status": "used_successfully",
+      "explanation": "Use a las for most hours and a la una for one o’clock. Initial al error corrected; final a las nueve y media wording correct.",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-eight",
+        "o-2026-12-08-opening-times-01a254ce-one",
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Contrast a la una with a las ocho and a las nueve after a gap."
+    },
+    {
+      "id": "g-half-past",
+      "pattern": "a las + hour + y media",
+      "meaning": "State a half-past time.",
+      "status": "used_successfully",
+      "explanation": "Y media refers to media hora. Medio corrected to media; final nine-thirty wording retained after intervening question.",
+      "sessionIds": [
+        "2026-12-08-opening-times-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-opening-times-01a254ce-half-first",
+        "o-2026-12-08-opening-times-01a254ce-half-eight",
+        "o-2026-12-08-opening-times-01a254ce-half-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall y media after a gap; retain a las."
     }
   ],
   "practiceUnits": [
@@ -7396,6 +7551,84 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-directions-cafe-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-opening-time-question",
+      "title": "Ask when a place opens",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-abre",
+        "v-cafe-drink"
+      ],
+      "prompt": "Ask: What time does the café open?",
+      "modelAnswer": "¿A qué hora abre el café?",
+      "feedbackFocus": "Assess wording, a la/a las, media ending and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "First apre corrected; later abre retained but initial a omitted. Accents/punctuation supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-opening-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-opening-time-answer",
+      "title": "State opening times",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-abre",
+        "v-cafe-drink",
+        "v-a-las",
+        "v-a-la-una",
+        "v-ocho",
+        "v-nueve"
+      ],
+      "prompt": "Say: The café opens at one.",
+      "modelAnswer": "El café abre a la una.",
+      "feedbackFocus": "Assess wording, a la/a las, media ending and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 2,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Eight-o’clock wording correct after model; one-o’clock wording correct with café accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-opening-times-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-half-past",
+      "title": "State a half-past opening time",
+      "grammarIds": [
+        "g-opening-time-answer",
+        "g-half-past"
+      ],
+      "vocabularyIds": [
+        "v-abre",
+        "v-cafe-drink",
+        "v-a-las",
+        "v-nueve",
+        "v-y-media"
+      ],
+      "prompt": "Say: The café opens at 9:30.",
+      "modelAnswer": "El café abre a las nueve y media.",
+      "feedbackFocus": "Assess wording, a la/a las, media ending and written accents separately; keep models out of recall prompts.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Al → a las and medio → media corrected; final a las nueve y media recalled correctly after question practice, café accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-opening-times-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]
