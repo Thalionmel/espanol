@@ -194,13 +194,18 @@
     "g-estar-collective-plural",
     "g-tenemos-statement",
     "g-tenemos-que",
-    "g-salir-de-aqui"
+    "g-salir-de-aqui",
+    "g-saber-forms"
   ],
   "nextUnitIds": [
-    "u-series-money-exchange",
+    "u-series-dont-know",
+    "u-series-we-dont-know",
+    "u-series-nobody-knows",
+    "u-series-want-truth",
     "u-series-obligation",
-    "u-series-plan-wait",
     "u-series-location",
+    "u-series-money-exchange",
+    "u-series-plan-wait",
     "u-tenemos-comprehension",
     "u-heist-start-comprehension",
     "u-closing-time-question",
@@ -287,7 +292,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-casa-papel-urgency-01a254ce",
+  "latestSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
@@ -316,8 +321,8 @@
       "requestedOn": "2026-12-08",
       "goal": "Understand and watch La casa de papel in Spanish",
       "source": "Explicit learner request",
-      "assessment": "Second goal-focused written lesson: obligation/possession meanings understood, missing que/de repaired within session; todavía-no nuance and esperar spelling need revisit. Listening remains unassessed.",
-      "latestSessionId": "2026-12-08-casa-papel-urgency-01a254ce"
+      "assessment": "Third goal-focused written lesson: all intended meanings understood; knowledge forms produced, with embedded dónde/está accents supported. Todavía no nuance correctly recalled. Listening remains unassessed.",
+      "latestSessionId": "2026-12-08-casa-papel-knowledge-01a254ce"
     }
   ]
 }

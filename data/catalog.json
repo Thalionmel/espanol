@@ -27,7 +27,7 @@
       "spanish": "queremos",
       "english": "we want",
       "status": "used_successfully",
-      "note": "Quieremos has recurred in longer sentences despite earlier correct uses; then Queremos leer was correct after an immediate correction. Longer-gap recall remains a priority. Restaurant lesson: Queremos reservar una mesa para dos correctly used as a grammatical We want alternative to an I'd like prompt; difference explicitly explained.",
+      "note": "Quieremos has recurred in longer sentences despite earlier correct uses; then Queremos leer was correct after an immediate correction. Longer-gap recall remains a priority. Restaurant lesson: Queremos reservar una mesa para dos correctly used as a grammatical We want alternative to an I'd like prompt; difference explicitly explained. Knowledge lesson: correctly understood as We want in Queremos saber la verdad.",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -40,7 +40,8 @@
         "2026-11-10-12",
         "2026-11-10-14",
         "2026-11-11-05",
-        "2026-12-08-restaurant-reservations-01a254ce"
+        "2026-12-08-restaurant-reservations-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
       "observationIds": [
         "o-work-transfer",
@@ -62,7 +63,8 @@
         "o-l12-ready-but-no-publish",
         "o-2026-11-10-14-learn",
         "o-2026-11-11-05-want-test",
-        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we"
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning"
       ]
     },
     {
@@ -1637,7 +1639,7 @@
       "id": "v-todavia-no",
       "spanish": "todavía no",
       "english": "not yet",
-      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested. Urgency lesson: todavía no podemos salir translated as now we cannot leave; refined to can't leave yet. No corrected temporal-meaning retry.",
+      "note": "After earlier errors, correctly recalled La función todavía no está lista in session12 after intervening exchanges; reused in a contrasting sentence. Delayed retention untested. Urgency lesson: todavía no podemos salir translated as now we cannot leave; refined to can't leave yet. No corrected temporal-meaning retry. Knowledge lesson: not-yet nuance correctly understood without a fresh model after earlier now-cannot correction.",
       "observationIds": [
         "o-l9-not-yet",
         "o-l10-not-yet-omitted",
@@ -1648,9 +1650,10 @@
         "o-l12-but-not-yet",
         "o-l13-publish-this-yet",
         "o-l13-publish-it-yet",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet"
       ],
-      "status": "used_with_correction",
+      "status": "used_successfully",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-08",
       "sessionIds": [
@@ -1659,7 +1662,8 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-10-13",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ]
     },
     {
@@ -4158,20 +4162,22 @@
       "spanish": "la salida",
       "english": "the exit",
       "status": "used_successfully",
-      "note": "New vocabulary supplied and correctly used in a question and location statement; separate es/está error corrected. On 8 December initially substituted Italian uscita; later salida correct in focused sentence. Revisit after a gap. Review: la salida correctly recalled in full exit-location sentence.",
+      "note": "New vocabulary supplied and correctly used in a question and location statement; separate es/está error corrected. On 8 December initially substituted Italian uscita; later salida correct in focused sentence. Revisit after a gap. Review: la salida correctly recalled in full exit-location sentence. Knowledge lesson: exit meaning correctly understood in no-sabemos location line.",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-receipt-location-01a23218",
         "2026-12-08-directions-cafe-01a254ce",
-        "2026-12-08-review-takeaway-01a254ce"
+        "2026-12-08-review-takeaway-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-where-exit",
         "o-2026-12-02-receipt-location-01a23218-exit-right",
         "o-2026-12-08-directions-cafe-01a254ce-exit-first",
         "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
-        "o-2026-12-08-review-takeaway-01a254ce-location"
+        "o-2026-12-08-review-takeaway-01a254ce-location",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning"
       ]
     },
     {
@@ -4917,15 +4923,20 @@
       "spanish": "el dinero",
       "english": "the money",
       "status": "used_successfully",
-      "note": "Money meaning understood in statement and later question; no Spanish money-production test.",
+      "note": "Money meaning understood in statement and later question; no Spanish money-production test. Knowledge lesson: money meaning correctly retained in questions/statements and Spanish knowledge-location production.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-money",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
       ]
     },
     {
@@ -4958,6 +4969,102 @@
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-plan"
+      ]
+    },
+    {
+      "id": "v-no-lo-se",
+      "spanish": "No lo sé.",
+      "english": "I don't know.",
+      "status": "used_successfully",
+      "note": "Meaning understood in exchange; fixed phrase correctly produced from memory including sé accent.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-production"
+      ]
+    },
+    {
+      "id": "v-sabemos",
+      "spanish": "sabemos",
+      "english": "we know",
+      "status": "used_successfully",
+      "note": "Meaning understood in negative location statements, including todavía no. Complete No sabemos… wording later produced; embedded dónde/está accents supplied separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
+      ]
+    },
+    {
+      "id": "v-nadie",
+      "spanish": "nadie",
+      "english": "nobody / no one",
+      "status": "used_successfully",
+      "note": "Meaning understood; later correctly produced in novel Nadie sabe la verdad combination.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+      ]
+    },
+    {
+      "id": "v-sabe",
+      "spanish": "sabe",
+      "english": "knows",
+      "status": "used_successfully",
+      "note": "Meaning understood with nadie; correctly produced in later truth sentence.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+      ]
+    },
+    {
+      "id": "v-saber",
+      "spanish": "saber",
+      "english": "to know",
+      "status": "used_successfully",
+      "note": "Meaning understood after infinitive introduction in Queremos saber la verdad; independent infinitive production untested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning"
+      ]
+    },
+    {
+      "id": "v-verdad",
+      "spanish": "la verdad",
+      "english": "the truth",
+      "status": "used_successfully",
+      "note": "Meaning understood after introduction; later correctly combined with nadie sabe in Spanish production.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
       ]
     }
   ],
@@ -5078,7 +5185,8 @@
         "o-l12-ready-but-no-publish",
         "o-2026-11-10-14-learn",
         "o-2026-11-11-05-want-test",
-        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we"
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning"
       ],
       "nextReview": "Queremos was recalled correctly in a reason clause and Queremos probarla after intervening material. Longer-term retention remains untested.",
       "lastPractised": "2026-12-08",
@@ -5092,9 +5200,10 @@
         "2026-11-10-12",
         "2026-11-10-14",
         "2026-11-11-05",
-        "2026-12-08-restaurant-reservations-01a254ce"
+        "2026-12-08-restaurant-reservations-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
-      "note": "Restaurant lesson: Queremos reservar… correctly used for We want. It was a grammatical alternative to I'd like, with changed subject/request style explicitly explained.",
+      "note": "Restaurant lesson: Queremos reservar… correctly used for We want. It was a grammatical alternative to I'd like, with changed subject/request style explicitly explained. Knowledge lesson: Queremos saber la verdad completely understood as We want to know the truth.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -5168,7 +5277,12 @@
         "o-2026-12-08-casa-papel-core-01a254ce-police-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-hostages-meaning",
         "o-2026-12-08-casa-papel-core-01a254ce-police-first",
-        "o-2026-12-08-casa-papel-core-01a254ce-police-recall"
+        "o-2026-12-08-casa-papel-core-01a254ce-police-recall",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production"
       ],
       "nextReview": "Recall a full location statement after a longer gap; separately review está accent and baño ñ.",
       "lastPractised": "2026-12-08",
@@ -5178,10 +5292,11 @@
         "2026-12-08-directions-cafe-01a254ce",
         "2026-12-08-closing-times-01a254ce",
         "2026-12-08-review-takeaway-01a254ce",
-        "2026-12-08-casa-papel-core-01a254ce"
+        "2026-12-08-casa-papel-core-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
       "lastSeen": "2026-12-08",
-      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied. Series-goal lesson: police/hostage location meanings understood; first police production used estan, later singular esta correctly recalled after intervening material with accents supplied."
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery. On 8 December full shop-location wording and esta choice correctly recalled after opening/closing practice; está accent supplied. Review: full exit-location sentence correctly chose esta; está accent supplied. Series-goal lesson: police/hostage location meanings understood; first police production used estan, later singular esta correctly recalled after intervening material with accents supplied. Knowledge lesson: all where-money/where-exit meanings understood; complete knowledge/location wording produced with dónde/está accents supplied."
     },
     {
       "id": "g-hablar-person",
@@ -5925,7 +6040,7 @@
       "id": "g-readiness-time",
       "pattern": "todavía no / ya with readiness or ability",
       "meaning": "Not yet versus already/now in the practised contexts.",
-      "status": "used_with_correction",
+      "status": "used_successfully",
       "explanation": "El logo todavía no está listo = The logo isn't ready yet. La función ya está lista = The feature is ready now. Podemos usarla ya and Ya podemos usarla are both natural here; this is not a universal rule for all adverb positions.",
       "observationIds": [
         "o-l9-not-yet",
@@ -5942,7 +6057,8 @@
         "o-l12-but-not-yet",
         "o-l13-publish-this-yet",
         "o-l13-publish-it-yet",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet"
       ],
       "nextReview": "Correct not-yet meaning with sentence-final todavía, then valid initial Todavía no... transformation. Recheck after a gap alongside readiness agreement.",
       "lastPractised": "2026-12-08",
@@ -5952,9 +6068,10 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-10-13",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-knowledge-01a254ce"
       ],
-      "note": "Urgency lesson: todavía no in ability statement rendered as now cannot; not yet meaning supplied without retry.",
+      "note": "Urgency lesson: todavía no in ability statement rendered as now cannot; not yet meaning supplied without retry. Knowledge lesson: todavía no correctly understood as not yet in a fresh knowledge context, after earlier correction.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -7366,6 +7483,29 @@
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall complete exit phrase after a gap; review aquí accent separately."
+    },
+    {
+      "id": "g-saber-forms",
+      "pattern": "No lo sé / no sabemos / nadie sabe / saber",
+      "meaning": "Understand and use the practised forms of knowing/not knowing.",
+      "status": "used_successfully",
+      "explanation": "Selected forms taught in fixed/contextual lines: No lo sé (I don't know), sabemos (we know), sabe (knows), saber (to know). Meaning checks complete, and No lo sé, No sabemos… and Nadie sabe la verdad produced. No full conjugation or listening skill inferred.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-knowledge-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-production",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
+        "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall selected forms in fresh contexts after a gap; review embedded dónde/está accents separately."
     }
   ],
   "practiceUnits": [
@@ -9420,6 +9560,106 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-casa-papel-urgency-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-dont-know",
+      "title": "Use I don't know",
+      "grammarIds": [
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-no-lo-se",
+        "v-dinero"
+      ],
+      "prompt": "Say in Spanish: I don't know.",
+      "modelAnswer": "No lo sé.",
+      "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
+      "attemptCount": 2,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Exchange understood; No lo sé produced correctly including accent.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-we-dont-know",
+      "title": "Understand and say what we do not know",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location",
+        "g-readiness-time"
+      ],
+      "vocabularyIds": [
+        "v-sabemos",
+        "v-dinero",
+        "v-salida",
+        "v-todavia-no"
+      ],
+      "prompt": "Say in Spanish: We don't know where the money is.",
+      "modelAnswer": "No sabemos dónde está el dinero.",
+      "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Exit and not-yet money meanings correct; complete production wording correct with dónde/está accents supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-nobody-knows",
+      "title": "Say nobody knows the truth",
+      "grammarIds": [
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-verdad",
+        "v-dinero"
+      ],
+      "prompt": "Say in Spanish: Nobody knows the truth.",
+      "modelAnswer": "Nadie sabe la verdad.",
+      "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
+      "attemptCount": 2,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Location meaning understood; novel truth sentence correctly produced.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-want-truth",
+      "title": "Understand wanting to know the truth",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-querer-person"
+      ],
+      "vocabularyIds": [
+        "v-queremos",
+        "v-saber",
+        "v-verdad"
+      ],
+      "prompt": "Translate: Queremos saber la verdad.",
+      "modelAnswer": "We want to know the truth.",
+      "feedbackFocus": "Assess intended knowledge/person meaning and complete clauses; distinguish written marks from comprehension and do not infer listening ability.",
+      "attemptCount": 1,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Complete meaning understood after vocabulary introduction.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

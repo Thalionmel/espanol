@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-knowledge-01a254ce",
+  "date": "2026-12-08",
+  "source": "La casa de papel comprehension goal",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Actual random draw chose new-content-focused; location, queremos and todavía no were review elements.",
+  "lessonTheme": "Knowing/not knowing, nobody and truth in original scene-style lines",
+  "materialNote": "All practice sentences/exchanges are original. No verified-dialogue, frequency, pronunciation or listening claim.",
+  "summary": "Eight responses: five written comprehension checks and three Spanish productions. All complete meanings understood, including No lo sé, no sabemos, nadie sabe and queremos saber la verdad. No lo sé correctly produced with sé accent. Todavía no correctly understood as not yet after earlier correction. Complete No sabemos dónde está el dinero wording recalled with dónde/está accents supplied. Novel Nadie sabe la verdad combination correctly produced. No mastery or listening ability inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-exchange",
+      "kind": "written_comprehension",
+      "prompt": "Translate original exchange ¿Dónde está el dinero? / No lo sé. No lo sé introduced as I don't know.",
+      "learnerText": "Where is the money\nI don't know",
+      "correctedText": "Where is the money?\nI don't know.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-dinero",
+        "v-no-lo-se"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both lines completely understood; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-exit-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line No sabemos dónde está la salida. Sabemos introduced as we know.",
+      "learnerText": "We don't now where the exit is",
+      "correctedText": "We don't know where the exit is.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-sabemos",
+        "v-salida"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood. English now/know typo not scored as a Spanish comprehension error."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-nobody-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Nadie sabe dónde está el dinero. Nadie (nobody) and sabe (knows) introduced.",
+      "learnerText": "Nobody knows where the money is",
+      "correctedText": "Nobody knows where the money is.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning correctly understood."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-unknown-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: I don't know.",
+      "learnerText": "No lo sé",
+      "correctedText": "No lo sé.",
+      "grammarIds": [
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-no-lo-se"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Fixed response correctly recalled including sé accent."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-not-yet",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Todavía no sabemos dónde está el dinero, without a fresh todavía-no model.",
+      "learnerText": "We don't know yet where the money is",
+      "correctedText": "We don't know where the money is yet.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location",
+        "g-readiness-time"
+      ],
+      "vocabularyIds": [
+        "v-todavia-no",
+        "v-sabemos",
+        "v-dinero"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete meaning correct including not yet, after prior lesson temporal-nuance correction."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Queremos saber la verdad. Verdad (truth) and saber (to know) introduced.",
+      "learnerText": "We want to know the truth",
+      "correctedText": "We want to know the truth.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-querer-person"
+      ],
+      "vocabularyIds": [
+        "v-queremos",
+        "v-saber",
+        "v-verdad"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete request/knowledge/truth meaning correctly understood."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-location-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: We don't know where the money is.",
+      "learnerText": "No sabemos donde esta el  dinero",
+      "correctedText": "No sabemos dónde está el dinero.",
+      "grammarIds": [
+        "g-saber-forms",
+        "g-location"
+      ],
+      "vocabularyIds": [
+        "v-sabemos",
+        "v-dinero"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording and no sabemos correctly recalled after intervening material; dónde/está accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: Nobody knows the truth. Novel combination of earlier nadie sabe and la verdad.",
+      "learnerText": "nadie sabe la verdad",
+      "correctedText": "Nadie sabe la verdad.",
+      "grammarIds": [
+        "g-saber-forms"
+      ],
+      "vocabularyIds": [
+        "v-nadie",
+        "v-sabe",
+        "v-verdad"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete new combination correctly produced without fresh answer model; punctuation/capitalization supplied."
+    }
+  ],
+  "nextSteps": [
+    "Recall No lo sé, no sabemos, nadie sabe and saber after a gap; distinguish person/forms.",
+    "Retain correctly produced Nadie sabe la verdad and full knowledge/location sentence in later contexts.",
+    "Revisit dónde/está accents in production while preserving accurate meaning.",
+    "Retain restored todavía no meaning as not yet in a different context.",
+    "Introduce further series-relevant vocabulary gradually; actual spoken recognition remains unassessed."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight written responses: five comprehension checks (one two-line exchange) and three Spanish productions. All intended meanings complete; one Spanish production needed accents. Model-supported meaning checks and later production are distinct evidence."
+}
