@@ -162,9 +162,15 @@
     "g-estar-closed-agreement",
     "g-y-connection",
     "g-quedamos-plans",
-    "g-me-viene-bien"
+    "g-me-viene-bien",
+    "g-tiene-table",
+    "g-reservar-request",
+    "g-nos-gustaria-request"
   ],
   "nextUnitIds": [
+    "u-table-availability",
+    "u-table-reservation",
+    "u-tomorrow-one",
     "u-closed-status",
     "u-cafe-takeaway",
     "u-cafe-order",
@@ -241,7 +247,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-review-takeaway-01a254ce",
+  "latestSessionId": "2026-12-08-restaurant-reservations-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

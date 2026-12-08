@@ -27,9 +27,9 @@
       "spanish": "queremos",
       "english": "we want",
       "status": "used_successfully",
-      "note": "Quieremos has recurred in longer sentences despite earlier correct uses; then Queremos leer was correct after an immediate correction. Longer-gap recall remains a priority.",
+      "note": "Quieremos has recurred in longer sentences despite earlier correct uses; then Queremos leer was correct after an immediate correction. Longer-gap recall remains a priority. Restaurant lesson: Queremos reservar una mesa para dos correctly used as a grammatical We want alternative to an I'd like prompt; difference explicitly explained.",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-10-01",
         "2026-11-10-03",
@@ -39,7 +39,8 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-10-14",
-        "2026-11-11-05"
+        "2026-11-11-05",
+        "2026-12-08-restaurant-reservations-01a254ce"
       ],
       "observationIds": [
         "o-work-transfer",
@@ -60,7 +61,8 @@
         "o-l12-but-not-yet",
         "o-l12-ready-but-no-publish",
         "o-2026-11-10-14-learn",
-        "o-2026-11-11-05-want-test"
+        "o-2026-11-11-05-want-test",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we"
       ]
     },
     {
@@ -3230,16 +3232,20 @@
       "spanish": "tres",
       "english": "three",
       "status": "used_successfully",
-      "note": "Shown in 53 and 253 models; not attempted. On 2 December correctly used tres in Cuesta tres euros after a two-euro model; one immediate transfer.",
+      "note": "Shown in 53 and 253 models; not attempted. On 2 December correctly used tres in Cuesta tres euros after a two-euro model; one immediate transfer. Restaurant lesson: tres correctly used for table/reservation party size in three responses.",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-18-01",
-        "2026-12-02-cafe-01a23218"
+        "2026-12-02-cafe-01a23218",
+        "2026-12-08-restaurant-reservations-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-18-01-number-models",
-        "o-2026-12-02-cafe-01a23218-price-three"
+        "o-2026-12-02-cafe-01a23218-price-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three"
       ]
     },
     {
@@ -4194,14 +4200,15 @@
       "spanish": "a la una",
       "english": "at one o’clock",
       "status": "used_successfully",
-      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested. A las una recurred in closing-time recall; corrected to a la una. Earlier model-supported success retained as historical evidence. Correctly recalled a la una in initial meeting transfer, café/one combination and tomorrow/one-thirty proposal. Previous a las una error remains historical; longer-gap recall untested. Review: a la una y media correctly recalled in meeting proposal.",
+      "note": "Correct in full café sentence after singular one-o’clock model; longer-gap recall untested. A las una recurred in closing-time recall; corrected to a la una. Earlier model-supported success retained as historical evidence. Correctly recalled a la una in initial meeting transfer, café/one combination and tomorrow/one-thirty proposal. Previous a las una error remains historical; longer-gap recall untested. Review: a la una y media correctly recalled in meeting proposal. Restaurant lesson: la la una corrected to a la una. Focused phrase, polite reservation and final table question then retained a la una; longer-gap recall untested.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-opening-times-01a254ce",
         "2026-12-08-closing-times-01a254ce",
         "2026-12-08-meeting-plans-01a254ce",
-        "2026-12-08-review-takeaway-01a254ce"
+        "2026-12-08-review-takeaway-01a254ce",
+        "2026-12-08-restaurant-reservations-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-one",
@@ -4209,7 +4216,11 @@
         "o-2026-12-08-meeting-plans-01a254ce-one",
         "o-2026-12-08-meeting-plans-01a254ce-place-time",
         "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
-        "o-2026-12-08-review-takeaway-01a254ce-meeting"
+        "o-2026-12-08-review-takeaway-01a254ce-meeting",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-time-focused",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
       ]
     },
     {
@@ -4406,18 +4417,24 @@
       "spanish": "mañana",
       "english": "tomorrow",
       "status": "used_with_correction",
-      "note": "Introduced as tomorrow. Used in meeting proposals and response with correct meaning/placement; consistently typed manana and needed ñ. Review: full mañana response correct in wording; ñ still supplied.",
+      "note": "Introduced as tomorrow. Used in meeting proposals and response with correct meaning/placement; consistently typed manana and needed ñ. Review: full mañana response correct in wording; ñ still supplied. Restaurant lesson: a la manana for tomorrow corrected to mañana alone. Final full table question retained mañana without extra preposition; ñ supplied throughout.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-meeting-plans-01a254ce",
-        "2026-12-08-review-takeaway-01a254ce"
+        "2026-12-08-review-takeaway-01a254ce",
+        "2026-12-08-restaurant-reservations-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
         "o-2026-12-08-meeting-plans-01a254ce-tomorrow-response",
         "o-2026-12-08-meeting-plans-01a254ce-full-recall",
-        "o-2026-12-08-review-takeaway-01a254ce-response"
+        "o-2026-12-08-review-takeaway-01a254ce-response",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-time-focused",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
       ]
     },
     {
@@ -4434,6 +4451,96 @@
       "observationIds": [
         "o-2026-12-08-review-takeaway-01a254ce-takeaway-first",
         "o-2026-12-08-review-takeaway-01a254ce-takeaway-recall"
+      ]
+    },
+    {
+      "id": "v-tiene",
+      "spanish": "¿Tiene…?",
+      "english": "Do you have…? (polite singular address)",
+      "status": "used_successfully",
+      "note": "Introduced in table-availability model; tiene retained correctly in all four question attempts. Other lexical/time/punctuation corrections assessed separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
+      ]
+    },
+    {
+      "id": "v-mesa",
+      "spanish": "una mesa",
+      "english": "a table",
+      "status": "used_successfully",
+      "note": "Initial pesa corrected to mesa; mesa then correctly retained in all later table/reservation sentences.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
+      ]
+    },
+    {
+      "id": "v-reservar",
+      "spanish": "reservar",
+      "english": "to reserve",
+      "status": "used_successfully",
+      "note": "Introduced in Me gustaría reservar una mesa. Correctly used after queremos and in both attempted nos gustaría requests.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three"
+      ]
+    },
+    {
+      "id": "v-nos-gustaria",
+      "spanish": "Nos gustaría…",
+      "english": "We'd like…",
+      "status": "used_with_correction",
+      "note": "Learner initiated Nos gustamos; corrected to Nos gustaría. Later complete three-person reservation request wording correct with gustaría accent supplied.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three"
+      ]
+    },
+    {
+      "id": "v-dos",
+      "spanish": "dos",
+      "english": "two",
+      "status": "used_successfully",
+      "note": "Introduced in initial table-for-two model; correctly used throughout table/reservation attempts for two. No unobserved earlier learning inferred.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
       ]
     }
   ],
@@ -4553,10 +4660,11 @@
         "o-l12-but-not-yet",
         "o-l12-ready-but-no-publish",
         "o-2026-11-10-14-learn",
-        "o-2026-11-11-05-want-test"
+        "o-2026-11-11-05-want-test",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we"
       ],
       "nextReview": "Queremos was recalled correctly in a reason clause and Queremos probarla after intervening material. Longer-term retention remains untested.",
-      "lastPractised": "2026-11-11",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-01",
         "2026-11-10-03",
@@ -4566,8 +4674,11 @@
         "2026-11-10-11",
         "2026-11-10-12",
         "2026-11-10-14",
-        "2026-11-11-05"
-      ]
+        "2026-11-11-05",
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "note": "Restaurant lesson: Queremos reservar… correctly used for We want. It was a grammatical alternative to I'd like, with changed subject/request style explicitly explained.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-negation",
@@ -6446,7 +6557,8 @@
         "2026-12-08-opening-times-01a254ce",
         "2026-12-08-closing-times-01a254ce",
         "2026-12-08-meeting-plans-01a254ce",
-        "2026-12-08-review-takeaway-01a254ce"
+        "2026-12-08-review-takeaway-01a254ce",
+        "2026-12-08-restaurant-reservations-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-opening-times-01a254ce-eight",
@@ -6463,12 +6575,16 @@
         "o-2026-12-08-meeting-plans-01a254ce-counterproposal",
         "o-2026-12-08-meeting-plans-01a254ce-tomorrow-half",
         "o-2026-12-08-meeting-plans-01a254ce-full-recall",
-        "o-2026-12-08-review-takeaway-01a254ce-meeting"
+        "o-2026-12-08-review-takeaway-01a254ce-meeting",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-time-focused",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Contrast a la una with a las ocho and a las nueve after a gap.",
-      "note": "On 8 December correct closing half-past and combined hours. A las una recurred for one o’clock and required a la una; no corrected singular-time retry observed. On 8 December transferred clock-time expressions to meeting proposals. Singular a la una retained in three prompts; plural a las also correct. No longer-gap retention assessed. Review: singular a la una correctly recalled in one-thirty meeting proposal."
+      "note": "On 8 December correct closing half-past and combined hours. A las una recurred for one o’clock and required a la una; no corrected singular-time retry observed. On 8 December transferred clock-time expressions to meeting proposals. Singular a la una retained in three prompts; plural a las also correct. No longer-gap retention assessed. Review: singular a la una correctly recalled in one-thirty meeting proposal. Restaurant lesson: la la una needed a la una; focused phrase and two later complete sentences retained a la una. Final table/tomorrow/one question correct after intervening material."
     },
     {
       "id": "g-half-past",
@@ -6578,6 +6694,60 @@
       "lastSeen": "2026-12-08",
       "nextReview": "Recall Mañana me viene bien and a negative counterproposal after a gap.",
       "note": "Review: complete Mañana me viene bien recalled including me without fresh model; ñ separate."
+    },
+    {
+      "id": "g-tiene-table",
+      "pattern": "¿Tiene una mesa para + party size (+ mañana) (+ time)?",
+      "meaning": "Politely ask whether a table is available.",
+      "status": "used_with_correction",
+      "explanation": "¿Tiene…? politely asks Do you have…? Table is mesa. Tomorrow uses mañana alone; at one is a la una. Final complete wording correct after intervening practice, written marks supplied.",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-three",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+        "o-2026-12-08-restaurant-reservations-01a254ce-table-final"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall complete table-availability question after a gap."
+    },
+    {
+      "id": "g-reservar-request",
+      "pattern": "queremos / nos gustaría + reservar una mesa para…",
+      "meaning": "Ask to reserve a table and state the party size.",
+      "status": "used_successfully",
+      "explanation": "Reservar means to reserve. Queremos means we want; nos gustaría means we'd like. First is a valid grammatical alternative with a different subject/style from I'd like.",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall reservar/mesa with an appropriate request phrase and time."
+    },
+    {
+      "id": "g-nos-gustaria-request",
+      "pattern": "Nos gustaría + infinitive",
+      "meaning": "Make a polite request for we.",
+      "status": "used_with_correction",
+      "explanation": "Use nos gustaría for we'd like. Nos gustamos corrected; next full request wording correct, gustaría accent supplied.",
+      "sessionIds": [
+        "2026-12-08-restaurant-reservations-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+        "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall nos gustaría after a gap; contrast with queremos."
     }
   ],
   "practiceUnits": [
@@ -8266,6 +8436,85 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-review-takeaway-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-table-availability",
+      "title": "Ask for an available restaurant table",
+      "grammarIds": [
+        "g-tiene-table",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-dos",
+        "v-tres",
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "prompt": "Ask: Do you have a table for two tomorrow at one?",
+      "modelAnswer": "¿Tiene una mesa para dos mañana a la una?",
+      "feedbackFocus": "Assess intended subject/request style, table/time phrases and written marks separately; accept grammatical alternatives with clear meaning feedback.",
+      "attemptCount": 4,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Pesa/mesa, mañana alone and a la una corrected; final full wording recalled after reservation practice with ñ/question marks supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-restaurant-reservations-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-tomorrow-one",
+      "title": "Say tomorrow at one",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "prompt": "Say: Tomorrow at one.",
+      "modelAnswer": "Mañana a la una.",
+      "feedbackFocus": "Assess intended subject/request style, table/time phrases and written marks separately; accept grammatical alternatives with clear meaning feedback.",
+      "attemptCount": 1,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Focused phrase correct immediately after time correction; ñ supplied. Not independent full-sentence recall.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-restaurant-reservations-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-table-reservation",
+      "title": "Politely reserve a table for a group",
+      "grammarIds": [
+        "g-reservar-request",
+        "g-nos-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-nos-gustaria",
+        "v-queremos",
+        "v-reservar",
+        "v-mesa",
+        "v-dos",
+        "v-tres"
+      ],
+      "prompt": "Say: We'd like to reserve a table for three.",
+      "modelAnswer": "Nos gustaría reservar una mesa para tres.",
+      "feedbackFocus": "Assess intended subject/request style, table/time phrases and written marks separately; accept grammatical alternatives with clear meaning feedback.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Valid Queremos alternative accepted with changed meaning; nos gustamos corrected to nos gustaría, then full request words correct with accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-restaurant-reservations-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

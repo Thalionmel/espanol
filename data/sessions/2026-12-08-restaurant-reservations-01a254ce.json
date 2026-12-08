@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-restaurant-reservations-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Actual random draw chose new-content-focused; numbers, mañana and clock-time expressions were the review element.",
+  "lessonTheme": "Restaurant table questions, reserving, and queremos versus nos gustaría",
+  "summary": "Eight responses. Pesa corrected to mesa, then mesa retained. Tomorrow first had extra a la; later la la una corrected to a la una with natural mañana a la una order. Focused time phrase correct, and final full table/two/tomorrow/one wording recalled after reservation practice. Queremos reservar sentence was grammatical but changed I'd like to We want; accepted with meaning explained. Later nos gustamos needed nos gustaría; following three-person reservation wording correct. Mañana ñ, gustaría accent and question marks supplied. No mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-table-three",
+      "kind": "prompted_transfer",
+      "prompt": "Do you have a table for three? ¿Tiene una mesa para dos? model supplied.",
+      "learnerText": "Tiene una pesa para tres?",
+      "correctedText": "¿Tiene una mesa para tres?",
+      "grammarIds": [
+        "g-tiene-table"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-tres"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Tiene and para tres correct; pesa corrected to mesa. Opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-table-tomorrow",
+      "kind": "prompted_combination",
+      "prompt": "Do you have a table for two tomorrow?",
+      "learnerText": "Tiene una mesa para dos a la manana?",
+      "correctedText": "¿Tiene una mesa para dos mañana?",
+      "grammarIds": [
+        "g-tiene-table"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-dos",
+        "v-manana"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Mesa retained. A la manana corrected to mañana on its own for tomorrow; ñ/opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-table-one",
+      "kind": "prompted_combination",
+      "prompt": "Do you have a table for three tomorrow at one?",
+      "learnerText": "Tiene una mesa para tres la la una manana?",
+      "correctedText": "¿Tiene una mesa para tres mañana a la una?",
+      "grammarIds": [
+        "g-tiene-table",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-tres",
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Table/party-size wording correct. La la una corrected to a la una; natural mañana a la una order supplied. Ñ/opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-time-focused",
+      "kind": "focused_recall",
+      "prompt": "Tomorrow at one. After full time-phrase correction.",
+      "learnerText": "Manana a la una",
+      "correctedText": "Mañana a la una.",
+      "grammarIds": [
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Focused tomorrow/one phrase correct in wording; mañana ñ supplied. This is scaffolded practice, not independent full-sentence recall."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-reserve-we",
+      "kind": "valid_alternative",
+      "prompt": "I'd like to reserve a table for two. Me gustaría reservar una mesa model supplied.",
+      "learnerText": "Queremos reservar una mesa para dos",
+      "correctedText": "Queremos reservar una mesa para dos.",
+      "grammarIds": [
+        "g-reservar-request",
+        "g-querer-person"
+      ],
+      "vocabularyIds": [
+        "v-queremos",
+        "v-reservar",
+        "v-mesa",
+        "v-dos"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Grammatical alternative accepted with meaning We want to reserve a table for two. Subject/request style differs from I'd like; me gustaría contrast explained. No first-person polite-request recall inferred."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-first",
+      "kind": "self_adapted_request",
+      "prompt": "We want to reserve a table for two tomorrow at one.",
+      "learnerText": "Nos gustamos reservar una mesa para dos manana a la una",
+      "correctedText": "Nos gustaría reservar una mesa para dos mañana a la una.",
+      "grammarIds": [
+        "g-reservar-request",
+        "g-nos-gustaria-request",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-nos-gustaria",
+        "v-reservar",
+        "v-mesa",
+        "v-dos",
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Learner attempted a polite we-request; nos gustamos corrected to nos gustaría (we'd like), which differs in style from the original we want prompt. Reservar, party size and a la una correct; gustaría accent/mañana ñ supplied."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-reserve-nos-three",
+      "kind": "prompted_transfer",
+      "prompt": "We'd like to reserve a table for three.",
+      "learnerText": "nos gustaria reservar una mesa para tres",
+      "correctedText": "Nos gustaría reservar una mesa para tres.",
+      "grammarIds": [
+        "g-reservar-request",
+        "g-nos-gustaria-request"
+      ],
+      "vocabularyIds": [
+        "v-nos-gustaria",
+        "v-reservar",
+        "v-mesa",
+        "v-tres"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Nos gustaría request words and reservar/mesa/party size correct after correction; gustaría accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-restaurant-reservations-01a254ce-table-final",
+      "kind": "within_session_recall",
+      "prompt": "Do you have a table for two tomorrow at one? After reservation practice, no fresh table-question model.",
+      "learnerText": "Tiene una mesa para dos manana a la una",
+      "correctedText": "¿Tiene una mesa para dos mañana a la una?",
+      "grammarIds": [
+        "g-tiene-table",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-dos",
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full question wording, mañana without extra preposition and a la una correct after intervening reservation practice. Mañana ñ and both question marks supplied; no longer-gap mastery inferred."
+    }
+  ],
+  "nextSteps": [
+    "Recall ¿Tiene una mesa para dos mañana a la una? after a longer gap.",
+    "Keep mañana alone for tomorrow and a la una together for at one.",
+    "Recall nos gustaría reservar… after a gap, avoiding nos gustamos; contrast with queremos (we want).",
+    "Retain mesa, reservar and party-size para dos/tres.",
+    "Revisit mañana ñ, gustaría accent and opening/closing question marks."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. Valid alternatives with a changed subject/request style are separated from exact target meaning. Focused practice and later full-sentence within-session recall are distinct."
+}
