@@ -57,7 +57,9 @@ A shared Spanish learning record for conversation-based teaching and future trai
 
 - [Checking for more problems: comprueba ending and más accent](data/sessions/2026-11-24-check-01a20876.json)
 
-## Current learning position — 2 December 2026
+## Current learning position — 8 December 2026
+
+Latest directions/café lesson (8 December): six exercise attempts and one language question. **Uscita → salida** and **es → está** corrected; **a la derecha** retained. After café practice, full **El baño está a la izquierda** wording recalled, with **ñ** and the **está** accent still supplied. **Iscierda → izquierda** corrected and later spelling retained. Coffee-with-milk request words correct; **gustaría/café** accents supplied. Card-payment question needed **podeo → puedo**; **pagar con tarjeta** correct, with no corrected verb retry. Next: longer-gap location recall, **puedo**, and written diacritics; within-session improvement is not mastery. [Session evidence](data/sessions/2026-12-08-directions-cafe-01a254ce.json).
 
 Latest receipt/location practice (2 December): **Quiero pagar en efectivo, por favor** was fully correct. Receipt-request words correct; **gustaría** accent supplied. **Donde esta la salida?** retained correct question words after a model, with accents/opening punctuation supplied. Both location statements used **es → está**; focused verb practice then selected **esta** correctly but had **al al izquierda → a la izquierda**. **Baño** still needed **ñ**. Next: location with **está** after intervening material; no independent complete location success yet. [Session evidence](data/sessions/2026-12-02-receipt-location-01a23218.json).
 
@@ -182,7 +184,7 @@ Latest short recall: **Abre il perfil, por favor** correctly recalled **abre** w
 
 Next: recall **el perfil** after intervening material, alongside **hay / no hay** with plural problems without a fresh model, reuse **abre** after a gap. Retain **este problema**, **este archivo**, **publiques**, **un poco de**, purpose/reason and location targets; immediate success does not establish durable recall.
 Review software vocabulary such as **probar**, **revisar**, **los logros**, and **ejecutar las pruebas**.
-Location with **estar** still needs independent recall. **Hablo** was recalled without a hint; the surrounding phrase needed **un poco de español** and spelling corrections.
+Location with **estar** now has correct full-sentence verb choice within the 8 December session after intervening practice; longer-gap recall and written diacritics remain open. **Hablo** was recalled without a hint; the surrounding phrase needed **un poco de español** and spelling corrections.
 
 “Introduced”, “discussed”, “used with correction”, and “used successfully” are distinct states.
 Successful use once does not establish durable mastery.

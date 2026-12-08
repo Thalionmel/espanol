@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "learnerId": "primary",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-08",
   "interfaceLanguage": "en",
   "targetLanguage": "es",
   "selfReportedLevel": "Speaks a little Spanish",
@@ -147,11 +147,11 @@
   ],
   "nextUnitIds": [
     "u-location-directions",
+    "u-cafe-payment",
+    "u-cafe-order",
     "u-location-question",
     "u-receipt-request",
-    "u-cafe-payment",
     "u-cafe-handover",
-    "u-cafe-order",
     "u-cafe-price-question",
     "u-cafe-price-answer",
     "u-offer-includes",
@@ -211,7 +211,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-02-receipt-location-01a23218",
+  "latestSessionId": "2026-12-08-directions-cafe-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

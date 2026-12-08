@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-08",
   "vocabulary": [
     {
       "id": "v-quiero",
@@ -1833,10 +1833,10 @@
       "id": "v-por-favor",
       "spanish": "por favor",
       "english": "please",
-      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order. Por favor retained in café order. Retained in cash-payment statement and receipt request.",
+      "note": "Used in five prompted commands after phrase model; no independent long-gap recall established. Later typed pr favor; tutor corrected por favor. No corrected retry observed. On 2026-11-17, delayed prompted recall produced abre este archivo por favor without a fresh Spanish model; command, masculine reference and por favor were correct. Punctuation was supplied; one successful recall does not establish mastery. On 2 December used in a tea-with-milk order, added as a supplement to an earlier order, then recalled in a final full order. Por favor retained in café order. Retained in cash-payment statement and receipt request. On 8 December por favor correctly recalled in café request.",
       "status": "used_successfully",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-11-02",
         "2026-11-11-03",
@@ -1857,7 +1857,8 @@
         "2026-11-23-offer-f13dad",
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-11-11-02-review-function",
@@ -1910,7 +1911,8 @@
         "o-2026-12-02-cafe-01a23218-order-recall",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
         "o-2026-12-02-receipt-location-01a23218-payment-choice",
-        "o-2026-12-02-receipt-location-01a23218-receipt"
+        "o-2026-12-02-receipt-location-01a23218-receipt",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ]
     },
     {
@@ -3693,13 +3695,14 @@
       "spanish": "Me gustaría…",
       "english": "I'd like…",
       "status": "used_with_correction",
-      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied. Later café role-play recalled request wording; gustaría accent supplied. Request wording recalled for new recibo; gustaría accent still supplied.",
+      "note": "Polite request taught as a fixed phrase. Gusteria corrected to gustaría once; final wording recalled after price practice, but written accent consistently supplied. Later café role-play recalled request wording; gustaría accent supplied. Request wording recalled for new recibo; gustaría accent still supplied. On 8 December complete coffee-with-milk request wording recalled; gustaría accent supplied.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
@@ -3707,7 +3710,8 @@
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-order-recall",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
-        "o-2026-12-02-receipt-location-01a23218-receipt"
+        "o-2026-12-02-receipt-location-01a23218-receipt",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ]
     },
     {
@@ -3734,17 +3738,19 @@
       "spanish": "un café",
       "english": "a coffee",
       "status": "used_with_correction",
-      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times.",
+      "note": "Coffee introduced in the initial request model; coffee prompt once answered with valid tea order. Later cafe correctly selected for coffee without milk, accent supplied. Café correctly selected in order and spontaneous Solo un café; accent supplied both times. On 8 December cafe correctly chosen in coffee-with-milk request; café accent supplied.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
-        "o-2026-12-02-cafe-payment-01a23218-decline"
+        "o-2026-12-02-cafe-payment-01a23218-decline",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ]
     },
     {
@@ -3785,18 +3791,20 @@
       "spanish": "leche",
       "english": "milk",
       "status": "used_successfully",
-      "note": "Correct with con and sin; final con leche recalled after price practice. Leche retained in café order.",
+      "note": "Correct with con and sin; final con leche recalled after price practice. Leche retained in café order. On 8 December con leche correctly recalled without a fresh model.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-order-recall",
-        "o-2026-12-02-cafe-payment-01a23218-order-question"
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ]
     },
     {
@@ -3855,17 +3863,19 @@
       "id": "v-puedo",
       "spanish": "puedo",
       "english": "I can / can I",
-      "status": "used_successfully",
-      "note": "Puedo initially correct in cash question; Pudeo transposition then corrected for card question. Puedo correctly recalled in final cash question after intervening phrase.",
+      "status": "used_with_correction",
+      "note": "Puedo initially correct in cash question; Pudeo transposition then corrected for card question. Puedo correctly recalled in final cash question after intervening phrase. On 8 December podeo needed puedo despite earlier successes. No corrected retry; delayed recall remains open.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
-        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+        "o-2026-12-08-directions-cafe-01a254ce-card-payment"
       ]
     },
     {
@@ -3873,18 +3883,20 @@
       "spanish": "pagar",
       "english": "to pay",
       "status": "used_successfully",
-      "note": "Correct pagar after puedo in cash/card questions and final recall. Retained pagar after quiero in a correct cash-payment statement.",
+      "note": "Correct pagar after puedo in cash/card questions and final recall. Retained pagar after quiero in a correct cash-payment statement. On 8 December pagar correctly recalled after attempted puedo.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
         "o-2026-12-02-cafe-payment-01a23218-cash-recall",
-        "o-2026-12-02-receipt-location-01a23218-payment-choice"
+        "o-2026-12-02-receipt-location-01a23218-payment-choice",
+        "o-2026-12-08-directions-cafe-01a254ce-card-payment"
       ]
     },
     {
@@ -3910,14 +3922,16 @@
       "spanish": "con tarjeta",
       "english": "by card",
       "status": "used_successfully",
-      "note": "Model supplied; correctly recalled in card-payment question, whose separate Pudeo error was corrected.",
+      "note": "Model supplied; correctly recalled in card-payment question, whose separate Pudeo error was corrected. On 8 December con tarjeta correctly recalled in payment question.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-02-cafe-payment-01a23218-card"
+        "o-2026-12-02-cafe-payment-01a23218-card",
+        "o-2026-12-08-directions-cafe-01a254ce-card-payment"
       ]
     },
     {
@@ -3970,15 +3984,18 @@
       "spanish": "la salida",
       "english": "the exit",
       "status": "used_successfully",
-      "note": "New vocabulary supplied and correctly used in a question and location statement; separate es/está error corrected.",
+      "note": "New vocabulary supplied and correctly used in a question and location statement; separate es/está error corrected. On 8 December initially substituted Italian uscita; later salida correct in focused sentence. Revisit after a gap.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-where-exit",
-        "o-2026-12-02-receipt-location-01a23218-exit-right"
+        "o-2026-12-02-receipt-location-01a23218-exit-right",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-first",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-gap"
       ]
     },
     {
@@ -3986,31 +4003,37 @@
       "spanish": "el baño",
       "english": "the bathroom",
       "status": "used_with_correction",
-      "note": "Introduced in a question model; learner used bano in two location statements. Ñ supplied; no corrected ñ retry.",
+      "note": "Introduced in a question model; learner used bano in two location statements. Ñ supplied; no corrected ñ retry. On 8 December bathroom wording retained but bano consistently needed ñ; no corrected ñ attempt observed.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
-        "o-2026-12-02-receipt-location-01a23218-location-gap"
+        "o-2026-12-02-receipt-location-01a23218-location-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
       ]
     },
     {
       "id": "v-a-la-izquierda",
       "spanish": "a la izquierda",
       "english": "on the left",
-      "status": "used_with_correction",
-      "note": "Correct after introduction in first location statement. Later al al izquierda in focused verb exercise needed three-word a la izquierda.",
+      "status": "used_successfully",
+      "note": "Correct after introduction in first location statement. Later al al izquierda in focused verb exercise needed three-word a la izquierda. On 8 December iscierda corrected to izquierda; full a la izquierda correctly recalled after café practice.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
-        "o-2026-12-02-receipt-location-01a23218-location-gap"
+        "o-2026-12-02-receipt-location-01a23218-location-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
       ]
     },
     {
@@ -4018,14 +4041,32 @@
       "spanish": "a la derecha",
       "english": "on the right",
       "status": "used_successfully",
-      "note": "Model supplied; correctly used in exit-location statement, whose separate es/está choice needed correction.",
+      "note": "Model supplied; correctly used in exit-location statement, whose separate es/está choice needed correction. On 8 December direction chunk retained in initial recall and focused verb sentence.",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-02-receipt-location-01a23218-exit-right"
+        "o-2026-12-02-receipt-location-01a23218-exit-right",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-first",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-gap"
+      ]
+    },
+    {
+      "id": "v-italiano",
+      "spanish": "italiano",
+      "english": "Italian (language / adjective)",
+      "status": "used_successfully",
+      "note": "Used in spontaneous question about uscita. Question wording accepted; punctuation supplied. No broader language-adjective skill inferred.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-directions-cafe-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-directions-cafe-01a254ce-italian-question"
       ]
     }
   ],
@@ -4222,16 +4263,21 @@
         "o-2026-12-02-receipt-location-01a23218-where-exit",
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
         "o-2026-12-02-receipt-location-01a23218-exit-right",
-        "o-2026-12-02-receipt-location-01a23218-location-gap"
+        "o-2026-12-02-receipt-location-01a23218-location-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-first",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
       ],
-      "nextReview": "Recall está in a full location statement after intervening material; retain a la izquierda and baño spelling.",
-      "lastPractised": "2026-12-02",
+      "nextReview": "Recall a full location statement after a longer gap; separately review está accent and baño ñ.",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-01",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
-      "lastSeen": "2026-12-02",
-      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success."
+      "lastSeen": "2026-12-08",
+      "note": "On 2 December Where-is-exit question retained esta after a model. Both full location statements used es and needed está. Focused verb-gap response then chose esta but omitted its accent and malformed the direction chunk. No independent full location-statement success. On 8 December two full statements again used es. Focused esta then correct; final full bathroom statement chose esta after café practice. Accent still supplied; improvement within session, not mastery."
     },
     {
       "id": "g-hablar-person",
@@ -4951,16 +4997,20 @@
         "o-l12-request-retry",
         "o-l13-test-this",
         "o-l13-test-function",
-        "o-l13-review-this-function"
+        "o-l13-review-this-function",
+        "o-2026-12-08-directions-cafe-01a254ce-italian-question"
       ],
       "nextReview": "Recheck a familiar yes/no question after a gap; all current successes were prompted within one practice sequence.",
-      "lastPractised": "2026-11-10",
+      "lastPractised": "2026-12-08",
       "sessionIds": [
         "2026-11-10-08",
         "2026-11-10-10",
         "2026-11-10-12",
-        "2026-11-10-13"
-      ]
+        "2026-11-10-13",
+        "2026-12-08-directions-cafe-01a254ce"
+      ],
+      "note": "On 8 December spontaneous uscita es italiano? accepted as natural wording with opening ¿ supplied.",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "g-readiness-time",
@@ -5801,7 +5851,8 @@
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-tea-first",
@@ -5810,12 +5861,13 @@
         "o-2026-12-02-cafe-01a23218-please-supplement",
         "o-2026-12-02-cafe-01a23218-order-recall",
         "o-2026-12-02-cafe-payment-01a23218-order-question",
-        "o-2026-12-02-receipt-location-01a23218-receipt"
+        "o-2026-12-02-receipt-location-01a23218-receipt",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ],
-      "lastPractised": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
-      "note": "Request wording recalled in coffee-with-milk role-play; written accent supplied. Correct request words transferred to a receipt request with supplied recibo; gustaría accent supplied."
+      "note": "Request wording recalled in coffee-with-milk role-play; written accent supplied. Correct request words transferred to a receipt request with supplied recibo; gustaría accent supplied. On 8 December complete request wording recalled with gustaría accent supplied."
     },
     {
       "id": "g-con-sin",
@@ -5825,18 +5877,20 @@
       "explanation": "Con leche and sin leche introduced; both used correctly. Final con leche recalled after intervening price practice.",
       "sessionIds": [
         "2026-12-02-cafe-01a23218",
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-01a23218-milk",
         "o-2026-12-02-cafe-01a23218-without-milk",
         "o-2026-12-02-cafe-01a23218-order-recall",
-        "o-2026-12-02-cafe-payment-01a23218-order-question"
+        "o-2026-12-02-cafe-payment-01a23218-order-question",
+        "o-2026-12-08-directions-cafe-01a254ce-cafe-order"
       ],
-      "lastPractised": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
-      "note": "Con leche correctly recalled in café role-play."
+      "note": "Con leche correctly recalled in café role-play. On 8 December con leche correctly recalled in café order."
     },
     {
       "id": "g-cuanto-cuesta",
@@ -5878,19 +5932,22 @@
       "id": "g-puedo-infinitive",
       "pattern": "¿Puedo + infinitive + …?",
       "meaning": "Ask whether I can do something.",
-      "status": "used_successfully",
+      "status": "used_with_correction",
       "explanation": "Payment question model introduced. Puedo pagar correct first; Pudeo transposition corrected, then Puedo pagar recalled after intervening phrase. Question punctuation supplied separately.",
       "sessionIds": [
-        "2026-12-02-cafe-payment-01a23218"
+        "2026-12-02-cafe-payment-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
-        "o-2026-12-02-cafe-payment-01a23218-cash-recall"
+        "o-2026-12-02-cafe-payment-01a23218-cash-recall",
+        "o-2026-12-08-directions-cafe-01a254ce-card-payment"
       ],
-      "lastPractised": "2026-12-02",
-      "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "after_a_gap",
+      "note": "On 8 December podeo corrected to puedo in uncued card-payment question; no corrected retry observed."
     },
     {
       "id": "g-payment-method",
@@ -5900,18 +5957,20 @@
       "explanation": "Cash expression needs en efectivo, with one f; initial English in and doubled f corrected. Con tarjeta correct; en efectivo recalled after intervening phrase.",
       "sessionIds": [
         "2026-12-02-cafe-payment-01a23218",
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-cafe-payment-01a23218-cash-first",
         "o-2026-12-02-cafe-payment-01a23218-card",
         "o-2026-12-02-cafe-payment-01a23218-cash-recall",
-        "o-2026-12-02-receipt-location-01a23218-payment-choice"
+        "o-2026-12-02-receipt-location-01a23218-payment-choice",
+        "o-2026-12-08-directions-cafe-01a254ce-card-payment"
       ],
-      "lastPractised": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "nextReview": "after_a_gap",
-      "note": "En efectivo correctly used in full Quiero pagar statement; permission-question recall not tested in this exercise."
+      "note": "En efectivo correctly used in full Quiero pagar statement; permission-question recall not tested in this exercise. On 8 December pagar con tarjeta correctly recalled; separate puedo form needed correction."
     },
     {
       "id": "g-aqui-tiene",
@@ -5952,16 +6011,22 @@
       "status": "used_with_correction",
       "explanation": "Direction chunks introduced. First left and right phrases correct, but later al al izquierda needed a la izquierda. Es/está assessed separately.",
       "sessionIds": [
-        "2026-12-02-receipt-location-01a23218"
+        "2026-12-02-receipt-location-01a23218",
+        "2026-12-08-directions-cafe-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-02-receipt-location-01a23218-bathroom-left",
         "o-2026-12-02-receipt-location-01a23218-exit-right",
-        "o-2026-12-02-receipt-location-01a23218-location-gap"
+        "o-2026-12-02-receipt-location-01a23218-location-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-first",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
+        "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
+        "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall"
       ],
-      "lastPractised": "2026-12-02",
-      "lastSeen": "2026-12-02",
-      "nextReview": "after_a_gap"
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "after_a_gap",
+      "note": "On 8 December right chunk retained. Iscierda corrected to izquierda; full left chunk correctly recalled after intervening café practice."
     }
   ],
   "practiceUnits": [
@@ -7152,14 +7217,14 @@
       "prompt": "Say: I'd like a tea, please.",
       "modelAnswer": "Me gustaría un té, por favor.",
       "feedbackFocus": "Request wording, gustaría spelling, drink choice and accents assessed separately.",
-      "attemptCount": 5,
+      "attemptCount": 6,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Coffee-with-milk order recalled in role-play; gustaría/café accents and punctuation supplied.",
+      "lastAttemptVariant": "Coffee-with-milk wording recalled without a fresh model; gustaría/café accents supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-cafe-payment-01a23218",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-directions-cafe-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -7226,14 +7291,14 @@
       "prompt": "Ask: Can I pay in cash?",
       "modelAnswer": "¿Puedo pagar en efectivo?",
       "feedbackFocus": "Puedo vowel order, Spanish en efectivo with one f, con tarjeta and question punctuation assessed separately.",
-      "attemptCount": 4,
-      "lastOutcome": "used_successfully",
-      "lastAttemptVariant": "Cash/card choice answered with valid Quiero pagar en efectivo, por favor. Permission question not tested in this variant.",
+      "attemptCount": 5,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Card-payment recall: podeo corrected to puedo; pagar con tarjeta correct. Opening ¿ supplied; no corrected retry.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-directions-cafe-01a254ce",
       "nextReview": "after_a_gap"
     },
     {
@@ -7323,14 +7388,14 @@
       "prompt": "Say: The bathroom is on the left.",
       "modelAnswer": "El baño está a la izquierda.",
       "feedbackFocus": "Estar for location; direction chunks and baño ñ assessed separately. Revisit after intervening material.",
-      "attemptCount": 3,
+      "attemptCount": 7,
       "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Two full statements used es. Focused verb-gap response chose esta but wrote al al izquierda; está accent, baño ñ and a la izquierda supplied.",
+      "lastAttemptVariant": "Initial two full statements used es; focused esta correct; final bathroom-location wording recalled after café practice. Initial iscierda corrected; final izquierda correct. Ñ/está accent still supplied.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-receipt-location-01a23218",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-directions-cafe-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

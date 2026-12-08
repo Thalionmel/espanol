@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-directions-cafe-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested Spanish lesson",
+  "lessonTheme": "Location with estar, left/right directions and café requests",
+  "summary": "Seven learner responses: six exercise attempts and one spontaneous language question. Initially used Italian uscita and location es twice. Focused esta choice was correct; final complete bathroom-location wording recalled after café practice, with ñ/accent supplied. Left-direction spelling improved from iscierda to izquierda. Coffee-with-milk request wording correct with accents supplied. Card-payment question needed podeo → puedo; pagar con tarjeta correct. No mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-exit-first",
+      "kind": "prompted_recall",
+      "prompt": "The exit is on the right. No Spanish model supplied.",
+      "learnerText": "la uscita es a la derecha",
+      "correctedText": "La salida está a la derecha.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-salida",
+        "v-a-la-derecha"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "A la derecha retained. Italian uscita corrected to Spanish salida; es corrected to está for location."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-italian-question",
+      "kind": "spontaneous_language_question",
+      "prompt": "Learner asked whether uscita is Italian.",
+      "learnerText": "uscita es italiano?",
+      "correctedText": "¿«Uscita» es italiano?",
+      "grammarIds": [
+        "g-yes-no-question"
+      ],
+      "vocabularyIds": [
+        "v-italiano"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Question wording accepted as natural; opening ¿ and capitalization supplied. Explained Italian l’uscita versus Spanish la salida."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-bathroom-first",
+      "kind": "prompted_recall",
+      "prompt": "The bathroom is on the left. Follows location feedback; no complete Spanish answer supplied for this prompt.",
+      "learnerText": "El bano es a la iscierda",
+      "correctedText": "El baño está a la izquierda.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-bano",
+        "v-a-la-izquierda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Es recurred and needed está. Iscierda corrected to izquierda; baño ñ supplied."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-exit-gap",
+      "kind": "focused_gap_fill",
+      "prompt": "La salida ___ a la derecha.",
+      "learnerText": "la salida esta a la derecha",
+      "correctedText": "La salida está a la derecha.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-salida",
+        "v-a-la-derecha"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct verb choice esta in focused practice; accent supplied. Full direction chunk correct."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-cafe-order",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a coffee with milk, please. No fresh Spanish model supplied.",
+      "learnerText": "me gustaria un cafe con leche, por favor",
+      "correctedText": "Me gustaría un café con leche, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-cafe-drink",
+        "v-leche",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Request words and con leche correctly recalled; gustaría/café accents supplied."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-card-payment",
+      "kind": "prompted_recall",
+      "prompt": "Can I pay by card? No fresh Spanish model supplied.",
+      "learnerText": "podeo pagar con tarjeta?",
+      "correctedText": "¿Puedo pagar con tarjeta?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-con-tarjeta"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Podeo corrected to puedo; pagar con tarjeta retained. Opening ¿ supplied; no corrected puedo retry observed."
+    },
+    {
+      "id": "o-2026-12-08-directions-cafe-01a254ce-bathroom-recall",
+      "kind": "within_session_recall",
+      "prompt": "The bathroom is on the left. After intervening café-order and card-payment practice; no fresh location model supplied.",
+      "learnerText": "el bano esta a la izquierda",
+      "correctedText": "El baño está a la izquierda.",
+      "grammarIds": [
+        "g-location",
+        "g-directions-left-right"
+      ],
+      "vocabularyIds": [
+        "v-bano",
+        "v-a-la-izquierda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full sentence now chose esta correctly and recalled a la izquierda spelling after intervening material. Baño ñ and está accent still supplied. Within-session improvement does not establish durable retention."
+    }
+  ],
+  "nextSteps": [
+    "Recall está for location after a longer gap, keeping a la izquierda and a la derecha.",
+    "Revisit baño ñ, está accent, and salida instead of Italian uscita.",
+    "Recall ¿Puedo pagar con tarjeta? after a gap; podeo needed correction and was not retried.",
+    "Retain café request wording; revisit gustaría and café accents."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Six exercise attempts plus one spontaneous clarification. Focused practice and later within-session full-sentence recall are recorded separately. Written diacritics remain review targets."
+}
