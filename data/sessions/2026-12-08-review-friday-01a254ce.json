@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-review-friday-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "review-focused",
+  "lessonSelection": "Actual random draw chose review-focused; el viernes was the small new-content element.",
+  "lessonTheme": "Restaurant/café/status/meeting/payment review with Friday expression",
+  "summary": "Eight responses. Full nos gustaría reservation retained with oara → para and written marks supplied. Feminine cerrada correctly recalled, as were sin leche/para llevar and cash-payment puedo pagar en efectivo. Me no corrected to no me, then correct in Friday counterproposal. New el viernes first used correctly for meeting, then table question omitted el and used a la ocho; corrected to el viernes a las ocho. Final full table question retained both chunks after payment practice. Diacritics/question marks remain supported; no mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-reservation",
+      "kind": "prompted_recall",
+      "prompt": "We'd like to reserve a table for two tomorrow at one.",
+      "learnerText": "nos gustaria reservar una mesa oara dos manana a la una",
+      "correctedText": "Nos gustaría reservar una mesa para dos mañana a la una.",
+      "grammarIds": [
+        "g-nos-gustaria-request",
+        "g-reservar-request",
+        "g-opening-time-answer"
+      ],
+      "vocabularyIds": [
+        "v-nos-gustaria",
+        "v-reservar",
+        "v-mesa",
+        "v-dos",
+        "v-manana",
+        "v-a-la-una"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete request structure, nos gustaría and a la una retained. Oara corrected to para; gustaría accent/mañana ñ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-closed",
+      "kind": "prompted_recall",
+      "prompt": "The shop is closed.",
+      "learnerText": "la tienda esta cerrada",
+      "correctedText": "La tienda está cerrada.",
+      "grammarIds": [
+        "g-estar-closed-agreement"
+      ],
+      "vocabularyIds": [
+        "v-tienda",
+        "v-cerrada"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Feminine cerrada correctly recalled without a fresh model after earlier cerrado error; está accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-takeaway",
+      "kind": "prompted_recall",
+      "prompt": "I'd like a coffee without milk to go, please.",
+      "learnerText": "me gustaria un cafe sin leche para llevar por favor",
+      "correctedText": "Me gustaría un café sin leche para llevar, por favor.",
+      "grammarIds": [
+        "g-me-gustaria-request",
+        "g-con-sin"
+      ],
+      "vocabularyIds": [
+        "v-me-gustaria",
+        "v-cafe-drink",
+        "v-sin",
+        "v-leche",
+        "v-para-llevar",
+        "v-por-favor"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording retained, including sin leche and para llevar; gustaría/café accents and punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-negative-first",
+      "kind": "prompted_recall",
+      "prompt": "Tomorrow doesn't work for me.",
+      "learnerText": "manana me no viene bien",
+      "correctedText": "Mañana no me viene bien.",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Me no word order corrected to no me; mañana ñ supplied. Explained putting no before me."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-friday-meeting",
+      "kind": "prompted_combination",
+      "prompt": "Tomorrow doesn't work for me. Shall we meet on Friday? El viernes introduced as on Friday.",
+      "learnerText": "Manana no me viene bien. Quedamos el viernes?",
+      "correctedText": "Mañana no me viene bien. ¿Quedamos el viernes?",
+      "grammarIds": [
+        "g-me-viene-bien",
+        "g-quedamos-plans",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien",
+        "v-quedamos",
+        "v-el-viernes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct no me word order after correction; new el viernes correctly combined with meeting question. Mañana ñ/opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-friday-table-first",
+      "kind": "prompted_recall",
+      "prompt": "Do you have a table for three on Friday at eight?",
+      "learnerText": "Tiene una mesa para tres viernes a la ocho?",
+      "correctedText": "¿Tiene una mesa para tres el viernes a las ocho?",
+      "grammarIds": [
+        "g-tiene-table",
+        "g-opening-time-answer",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-tres",
+        "v-el-viernes",
+        "v-ocho",
+        "v-a-las"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Missing el before viernes supplied; a la ocho corrected to a las ocho. Other table-question wording correct; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-payment",
+      "kind": "prompted_recall",
+      "prompt": "Can I pay in cash?",
+      "learnerText": "Puedo pagar en efectivo?",
+      "correctedText": "¿Puedo pagar en efectivo?",
+      "grammarIds": [
+        "g-puedo-infinitive",
+        "g-payment-method"
+      ],
+      "vocabularyIds": [
+        "v-puedo",
+        "v-pagar",
+        "v-en-efectivo"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete cash permission question correctly recalled without fresh model; opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-friday-01a254ce-friday-table-recall",
+      "kind": "prompted_recall",
+      "prompt": "Do you have a table for three on Friday at eight? After payment question, no fresh table/time model.",
+      "learnerText": "Tiene una mesa para tres el viernes a las ocho",
+      "correctedText": "¿Tiene una mesa para tres el viernes a las ocho?",
+      "grammarIds": [
+        "g-tiene-table",
+        "g-opening-time-answer",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-tiene",
+        "v-mesa",
+        "v-tres",
+        "v-el-viernes",
+        "v-ocho",
+        "v-a-las"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full question wording now retained el viernes and a las ocho after intervening payment practice; both question marks supplied. No durable mastery inferred."
+    }
+  ],
+  "nextSteps": [
+    "Recall Mañana no me viene bien after a gap, keeping no before me.",
+    "Recall el viernes in meeting/table questions after a gap; article omitted once before later correct use.",
+    "Keep a las ocho versus a la una; a la ocho recurred before correction.",
+    "Retain correct feminine cerrada, full nos gustaría reservation, sin leche/para llevar and cash payment.",
+    "Revisit mañana ñ, gustaría/café/está accents, para typo and question marks."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Eight observed responses. Correct wording/grammar is separated from written-mark support. Initial errors and later within-session correction retention are both preserved."
+}
