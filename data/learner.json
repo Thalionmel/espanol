@@ -169,6 +169,11 @@
     "g-friday-expression"
   ],
   "nextUnitIds": [
+    "u-closing-time-question",
+    "u-opening-time-question",
+    "u-discount-percentage",
+    "u-price-total",
+    "u-price-hundreds-recall",
     "u-meeting-response",
     "u-friday-table",
     "u-friday-meeting",
@@ -183,8 +188,6 @@
     "u-half-past",
     "u-meeting-counterproposal",
     "u-closing-time-answer",
-    "u-closing-time-question",
-    "u-opening-time-question",
     "u-combined-hours",
     "u-opening-time-answer",
     "u-location-directions",
@@ -194,8 +197,6 @@
     "u-cafe-price-question",
     "u-cafe-price-answer",
     "u-offer-includes",
-    "u-price-hundreds-recall",
-    "u-discount-percentage",
     "u-price-thousands",
     "u-comprueba-si",
     "u-cien-ciento",
@@ -250,7 +251,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-review-friday-01a254ce",
+  "latestSessionId": "2026-12-08-review-prices-total-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,

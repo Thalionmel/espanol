@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-review-prices-total-01a254ce",
+  "date": "2026-12-08",
+  "source": "Requested next Spanish lesson",
+  "lessonType": "review-focused",
+  "lessonSelection": "Actual random draw chose review-focused; en total was the planned small new-content element. Cerrar meaning explained in response to learner's verb error.",
+  "lessonTheme": "Prices/numbers/discounts, negative response and opening/closing questions; total-price phrase",
+  "summary": "Nine responses. 250-euro price and twenty-percent discount fully correct. Setecientos correct at 750; cinuenta needed cincuenta, then cincuenta recalled after intervening negative-response practice in correct en total transfer. Negative no me order correct. Closing question needed cerrar → cierra and en el viernes → el viernes. Later cierra/el viernes retained, but initial a omitted; short opening-time transfer then restored a qué hora. Thirty-percent response needed eel → del and trenta → treinta without retry. Accents/ñ/question marks supported. No mastery inferred.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-price-250",
+      "kind": "prompted_recall",
+      "prompt": "The price is two hundred and fifty euros.",
+      "learnerText": "El precio es de doscientos cincuenta euros",
+      "correctedText": "El precio es de doscientos cincuenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-doscientos",
+        "v-cincuenta",
+        "v-euros"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full price wording and 250 number correctly recalled; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-discount-20",
+      "kind": "prompted_recall",
+      "prompt": "The discount is twenty percent.",
+      "learnerText": "El descuento es del veinte por ciento",
+      "correctedText": "El descuento es del veinte por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-veinte",
+        "v-por-ciento"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Full percentage wording, del and veinte correctly recalled; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-price-750",
+      "kind": "prompted_recall",
+      "prompt": "The price is seven hundred and fifty euros.",
+      "learnerText": "el precio es de setecientos cinuenta euros",
+      "correctedText": "El precio es de setecientos cincuenta euros.",
+      "grammarIds": [
+        "g-price-es-de",
+        "g-cardinal-hundreds-tens"
+      ],
+      "vocabularyIds": [
+        "v-precio-es-de",
+        "v-setecientos",
+        "v-cincuenta",
+        "v-euros"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Setecientos and price structure correct; cinuenta corrected to cincuenta, missing c."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-negative",
+      "kind": "prompted_recall",
+      "prompt": "Tomorrow doesn't work for me.",
+      "learnerText": "Manana no me viene bien",
+      "correctedText": "Mañana no me viene bien.",
+      "grammarIds": [
+        "g-me-viene-bien"
+      ],
+      "vocabularyIds": [
+        "v-manana",
+        "v-me-viene-bien"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Correct no-before-me order recalled after earlier lesson error; mañana ñ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-total",
+      "kind": "prompted_transfer",
+      "prompt": "It costs fifty euros altogether. En total introduced with Cuesta tres euros en total.",
+      "learnerText": "cuesta cincuenta euros en total",
+      "correctedText": "Cuesta cincuenta euros en total.",
+      "grammarIds": [
+        "g-cuesta-price"
+      ],
+      "vocabularyIds": [
+        "v-cuesta",
+        "v-cincuenta",
+        "v-euros",
+        "v-en-total"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete new total-price transfer correct after model. Cincuenta spelling correctly recalled after intervening negative-response practice; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-closing-first",
+      "kind": "prompted_recall",
+      "prompt": "What time does the café close on Friday?",
+      "learnerText": "a que hora el cafe cerrar en el viernes?",
+      "correctedText": "¿A qué hora cierra el café el viernes?",
+      "grammarIds": [
+        "g-opening-time-question",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-cafe-drink",
+        "v-cerrar",
+        "v-cierra",
+        "v-el-viernes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Opening a qué hora retained initially. Infinitive cerrar corrected to cierra and finite-question model supplied; en el viernes corrected to el viernes. Qué/café accents and opening ¿ supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-discount-30",
+      "kind": "prompted_recall",
+      "prompt": "The discount is thirty percent.",
+      "learnerText": "el descuento es eel trenta por ciento",
+      "correctedText": "El descuento es del treinta por ciento.",
+      "grammarIds": [
+        "g-discount-percentage"
+      ],
+      "vocabularyIds": [
+        "v-descuento",
+        "v-treinta",
+        "v-por-ciento"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Eel corrected to del and trenta to treinta; complete del treinta por ciento chunk supplied. No corrected thirty-percent retry observed."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-closing-recall",
+      "kind": "prompted_recall",
+      "prompt": "What time does the café close on Friday? After intervening discount practice.",
+      "learnerText": "que hora cierra el cafe el viernes",
+      "correctedText": "¿A qué hora cierra el café el viernes?",
+      "grammarIds": [
+        "g-opening-time-question",
+        "g-friday-expression"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-cafe-drink",
+        "v-cierra",
+        "v-el-viernes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Cierra and el viernes correctly retained after correction; initial a now omitted and supplied. Explained a qué hora as at what time. Qué/café accents/question marks supplied."
+    },
+    {
+      "id": "o-2026-12-08-review-prices-total-01a254ce-opening-transfer",
+      "kind": "prompted_recall",
+      "prompt": "What time does the shop open? Immediately after a qué hora feedback.",
+      "learnerText": "a que hora abre la tienda?",
+      "correctedText": "¿A qué hora abre la tienda?",
+      "grammarIds": [
+        "g-opening-time-question"
+      ],
+      "vocabularyIds": [
+        "v-a-que-hora",
+        "v-abre",
+        "v-tienda"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Full a qué hora opening, abre and la tienda correct in short transfer after focused feedback; qué accent/opening ¿ supplied. This is scaffolded within-session use, not durable recall."
+    }
+  ],
+  "nextSteps": [
+    "Recall complete ¿A qué hora cierra el café el viernes? after a gap, retaining initial a and finite cierra.",
+    "Revisit del treinta por ciento and treinta spelling; no corrected retry observed.",
+    "Retain correct 250 price, veinte percent, setecientos and repaired cincuenta spelling.",
+    "Recall en total after a longer gap; one correct model-supported transfer observed.",
+    "Retain negative no me order; revisit mañana ñ, qué/café accents and question marks."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Nine observed responses. Correct first recalls, spelling repair after intervening practice and immediate question scaffolding are distinct. En total has only one model-supported learner use."
+}
