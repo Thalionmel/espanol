@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-casa-papel-fear-trust-01a254ce",
+  "date": "2026-12-08",
+  "source": "La casa de papel comprehension goal",
+  "goalId": "goal-la-casa-de-papel",
+  "lessonType": "new-content-focused",
+  "lessonSelection": "Actual random draw chose new-content-focused; tener obligation, esperar, pero, negative ability and plan/possession were review elements.",
+  "lessonTheme": "Fear, trust and reassurance in original scene-style sentences",
+  "materialNote": "All practice sentences are original; no verified-dialogue, frequency or listening claim.",
+  "summary": "Ten responses: five written comprehension checks and five Spanish productions. Fear/trust meanings generally correct. Pero once translated as because, corrected to but; later pero production/meaning correct. Complete Tenemos miedo pero tenemos que esperar correctly produced, including esperar spelling. Confío en ti wording recalled with accent supplied. Reassurance initially produced as No tienes miedo (a statement); contrast with No tengas miedo explained. Tengo miedo correctly recalled, then No tengas miedo correctly retained after one intervening response. No mastery/listening claim.",
+  "observations": [
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tenemos miedo, pero tenemos que esperar. Miedo/fear and Tenemos miedo/we're afraid introduced.",
+      "learnerText": "W are afraid but we have to wait",
+      "correctedText": "We are afraid, but we have to wait.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-miedo",
+        "v-tenemos",
+        "v-pero",
+        "v-tenemos-que",
+        "v-esperar"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete Spanish meaning understood; English typo not scored as Spanish failure."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line No confío en el plan. Confío en introduced as I trust.",
+      "learnerText": "I don't trust the plan",
+      "correctedText": "I don't trust the plan.",
+      "grammarIds": [
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-plan"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete negative trust meaning correctly understood."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Tengo miedo, pero no podemos salir. Tengo miedo introduced as I'm afraid.",
+      "learnerText": "I'm afraid because we can't leave",
+      "correctedText": "I'm afraid, but we can't leave.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-tengo-miedo",
+        "v-miedo",
+        "v-pero",
+        "v-podemos",
+        "v-salir"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Fear and negative ability meanings understood; pero incorrectly rendered because. But versus porque/because contrast explained."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: We're afraid, but we have to wait.",
+      "learnerText": "Tenemos miedo pero tenemos que esperar",
+      "correctedText": "Tenemos miedo, pero tenemos que esperar.",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-miedo",
+        "v-tenemos",
+        "v-pero",
+        "v-tenemos-que",
+        "v-esperar"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete wording correct after correction/intervening trust/fear examples. Pero and esperar spelling retained; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line Confío en ti, pero tengo miedo. Ti introduced as you after en.",
+      "learnerText": "I trust you but i am afraid",
+      "correctedText": "I trust you, but I am afraid.",
+      "grammarIds": [
+        "g-confio-en",
+        "g-tener-miedo",
+        "g-pero"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-ti",
+        "v-pero",
+        "v-tengo-miedo",
+        "v-miedo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Complete trust-you/fear meaning correct, including but."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+      "kind": "written_comprehension",
+      "prompt": "Translate original practice line No tengas miedo. Tenemos un plan. Reassurance No tengas miedo introduced as Don't be afraid.",
+      "learnerText": "Don't be afraid, we have a plan",
+      "correctedText": "Don't be afraid. We have a plan.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-tenemos",
+        "v-plan"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Both reassurance and possession sentences correctly understood after model."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: I trust you.",
+      "learnerText": "confio en ti.",
+      "correctedText": "Confío en ti.",
+      "grammarIds": [
+        "g-confio-en"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-ti"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Complete wording correctly recalled after intervening reassurance example; confío accent supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish from memory: Don't be afraid. We have a plan.",
+      "learnerText": "no tienes miedo. Tenemos un plan",
+      "correctedText": "No tengas miedo. Tenemos un plan.",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-tener-miedo",
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-tenemos",
+        "v-plan"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "No tienes miedo is a statement You aren't afraid, not the intended reassurance. Corrected to No tengas miedo; contrast explained. Second sentence correct."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short",
+      "kind": "spanish_production",
+      "prompt": "Say in Spanish: I'm afraid. After reassurance-versus-statement feedback.",
+      "learnerText": "Tengo miedo",
+      "correctedText": "Tengo miedo.",
+      "grammarIds": [
+        "g-tener-miedo"
+      ],
+      "vocabularyIds": [
+        "v-tengo-miedo",
+        "v-miedo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "First-person fear phrase correctly recalled; punctuation supplied."
+    },
+    {
+      "id": "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall",
+      "kind": "spanish_production",
+      "prompt": "Reassure that person in Spanish: Don't be afraid. After intervening Tengo miedo recall, no fresh reassurance model.",
+      "learnerText": "No tengas miedo",
+      "correctedText": "No tengas miedo.",
+      "grammarIds": [
+        "g-no-tengas-miedo"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct reassurance form retained after contrast and one intervening response; no longer-gap mastery inferred."
+    }
+  ],
+  "nextSteps": [
+    "Recall No tengas miedo after a longer gap, contrasting statement No tienes miedo and first-person Tengo miedo.",
+    "Retain confío en ti and its accent in later production.",
+    "Revisit pero/but versus porque/because after a gap; later within-session uses were correct.",
+    "Retain correct tener-que obligation and esperar spelling in new contexts.",
+    "Continue original series-oriented phrases with mixed review; actual spoken recognition untested."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "Ten written responses. Correct comprehension, corrected conjunction meaning and within-session reassurance retention are distinguished. No audio or actual episode dialogue was tested."
+}

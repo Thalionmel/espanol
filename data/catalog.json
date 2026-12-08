@@ -1441,7 +1441,7 @@
       "spanish": "podemos",
       "english": "we can",
       "status": "used_successfully",
-      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar. Urgency lesson: can-we-leave question and negative ability understood; todavía-no temporal nuance corrected separately.",
+      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar. Urgency lesson: can-we-leave question and negative ability understood; todavía-no temporal nuance corrected separately. Fear/trust lesson: no podemos salir negative ability understood; conjunction meaning corrected separately.",
       "observationIds": [
         "o-l7-can-no-object",
         "o-l7-can-positive",
@@ -1458,7 +1458,8 @@
         "o-2026-11-11-10-explain-cannot-publish",
         "o-2026-11-11-14-check-can-publish",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave"
       ],
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-08",
@@ -1471,7 +1472,8 @@
         "2026-11-11-08",
         "2026-11-11-10",
         "2026-11-11-14",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ]
     },
     {
@@ -1708,17 +1710,22 @@
       "spanish": "pero",
       "english": "but",
       "status": "used_successfully",
-      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested. Urgency lesson: but meaning correctly retained in money/leave exchange.",
+      "note": "Introduced as a connector, then correctly used in two prompted contrasts during the same round. Delayed recall untested. Urgency lesson: but meaning correctly retained in money/leave exchange. Fear/trust lesson: one because substitution corrected to but; later Spanish pero and English but correctly retained within session.",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-11-10-12",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
         "o-l12-ready-but-no-publish",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning"
       ]
     },
     {
@@ -4866,18 +4873,23 @@
       "spanish": "tenemos",
       "english": "we have / we've got",
       "status": "used_successfully",
-      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately. Urgency lesson: plain possession statement/question about money understood; distinguished from tenemos que obligation in meaning.",
+      "note": "Meaning understood in Tenemos un problema and Tenemos tres rehenes; final quantity omitted separately. Urgency lesson: plain possession statement/question about money understood; distinguished from tenemos que obligation in meaning. Fear/trust lesson: plural fear expression and We have a plan meanings/productions correct.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
         "2026-12-08-casa-papel-core-01a254ce",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
         "o-2026-12-08-casa-papel-core-01a254ce-have-three",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first"
       ]
     },
     {
@@ -4885,18 +4897,21 @@
       "spanish": "tenemos que…",
       "english": "we have to…",
       "status": "used_successfully",
-      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately.",
+      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately. Fear/trust lesson: complete Tenemos miedo pero tenemos que esperar correctly understood and produced.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
       ]
     },
     {
@@ -4904,18 +4919,20 @@
       "spanish": "salir",
       "english": "to leave / get out",
       "status": "used_successfully",
-      "note": "Meaning understood and verb retained in productions. First salir de aquí production omitted de; final full exit phrase retained it after intervening material.",
+      "note": "Meaning understood and verb retained in productions. First salir de aquí production omitted de; final full exit phrase retained it after intervening material. Fear/trust lesson: leave meaning understood in negative-ability sentence.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave"
       ]
     },
     {
@@ -4943,17 +4960,20 @@
       "id": "v-esperar",
       "spanish": "esperar",
       "english": "to wait",
-      "status": "used_with_correction",
-      "note": "Meaning understood in obligation exchange and plan statement. Spanish production eperar needed missing s; no corrected spelling retry observed.",
+      "status": "used_successfully",
+      "note": "Meaning understood in obligation exchange and plan statement. Spanish production eperar needed missing s; no corrected spelling retry observed. Fear/trust lesson: esperar correctly understood and spelled in full obligation production after earlier eperar correction.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
       ]
     },
     {
@@ -4961,14 +4981,18 @@
       "spanish": "el plan",
       "english": "the plan",
       "status": "used_successfully",
-      "note": "Correctly understood in El plan es esperar aquí; one model-supported recognition, no production or audio test.",
+      "note": "Correctly understood in El plan es esperar aquí; one model-supported recognition, no production or audio test. Fear/trust lesson: plan meaning retained in trust and possession sentences; Tenemos un plan correctly produced.",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
-        "o-2026-12-08-casa-papel-urgency-01a254ce-plan"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-plan",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first"
       ]
     },
     {
@@ -5065,6 +5089,95 @@
       "observationIds": [
         "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-meaning",
         "o-2026-12-08-casa-papel-knowledge-01a254ce-truth-production"
+      ]
+    },
+    {
+      "id": "v-miedo",
+      "spanish": "miedo",
+      "english": "fear",
+      "status": "used_successfully",
+      "note": "Meaning understood in tener-miedo expressions; fear word retained in production. Statement versus reassurance form assessed separately.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
+      ]
+    },
+    {
+      "id": "v-tengo-miedo",
+      "spanish": "Tengo miedo.",
+      "english": "I'm afraid.",
+      "status": "used_successfully",
+      "note": "Meaning understood after model and short first-person phrase correctly recalled later.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short"
+      ]
+    },
+    {
+      "id": "v-confio-en",
+      "spanish": "confío en…",
+      "english": "I trust…",
+      "status": "used_with_correction",
+      "note": "Negative plan-trust and trust-you meanings correct. Confio en ti production wording retained with confío accent supplied.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+      ]
+    },
+    {
+      "id": "v-ti",
+      "spanish": "ti",
+      "english": "you (after en in practised phrase)",
+      "status": "used_successfully",
+      "note": "Correct meaning in Confío en ti, and ti correctly produced after intervening material. No broader pronoun skill inferred.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+      ]
+    },
+    {
+      "id": "v-no-tengas-miedo",
+      "spanish": "No tengas miedo.",
+      "english": "Don't be afraid.",
+      "status": "used_successfully",
+      "note": "Meaning understood. First production used No tienes miedo statement; contrast explained. Correct No tengas miedo retained after one intervening Tengo miedo recall; longer-gap recall untested.",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
       ]
     }
   ],
@@ -5875,7 +5988,8 @@
         "o-2026-11-11-10-explain-cannot-publish",
         "o-2026-11-11-14-check-can-publish",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave"
       ],
       "nextReview": "Publicamos was grammatical but did not express requested can publish. After podemos-publicar model, correctly transferred Dime si podemos probarlo. Recheck ability meaning after a gap.",
       "lastPractised": "2026-12-08",
@@ -5889,9 +6003,10 @@
         "2026-11-11-08",
         "2026-11-11-10",
         "2026-11-11-14",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
-      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately.",
+      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately. Fear/trust lesson: negative ability meaning understood; separate pero/because error corrected.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -6082,16 +6197,21 @@
       "explanation": "Pero = but. Learner correctly produced Queremos usarla, pero todavía no está lista and Está lista, pero no queremos publicarla after introduction.",
       "sessionIds": [
         "2026-11-10-12",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-l12-but-not-yet",
         "o-l12-ready-but-no-publish",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning"
       ],
       "nextReview": "Recheck one contrasting work sentence after intervening material.",
       "lastPractised": "2026-12-08",
-      "note": "Urgency lesson: but relation correctly understood in money/negative-ability exchange.",
+      "note": "Urgency lesson: but relation correctly understood in money/negative-ability exchange. Fear/trust lesson: pero once rendered because, corrected to but with porque contrast; later full Spanish production and meaning correct.",
       "lastSeen": "2026-12-08"
     },
     {
@@ -7433,18 +7553,21 @@
       "explanation": "Tenemos un problema means We have/We've got a problem. Final tres rehenes response retained main meaning but omitted quantity.",
       "sessionIds": [
         "2026-12-08-casa-papel-core-01a254ce",
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-core-01a254ce-have-problem",
         "o-2026-12-08-casa-papel-core-01a254ce-have-three",
         "o-2026-12-08-casa-papel-urgency-01a254ce-money",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-money-exchange",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recognise complete tenemos statements including numbers; no audio assessment yet.",
-      "note": "Urgency lesson: plain Tenemos el dinero and its question correctly understood, distinguished from obligation phrase."
+      "note": "Urgency lesson: plain Tenemos el dinero and its question correctly understood, distinguished from obligation phrase. Fear/trust lesson: Tenemos un plan correctly understood and produced."
     },
     {
       "id": "g-tenemos-que",
@@ -7453,18 +7576,22 @@
       "status": "used_successfully",
       "explanation": "Tenemos que adds obligation, unlike plain tenemos possession. Que initially omitted in Spanish production, then retained in wait and exit lines after intervening material.",
       "sessionIds": [
-        "2026-12-08-casa-papel-urgency-01a254ce"
+        "2026-12-08-casa-papel-urgency-01a254ce",
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-exchange",
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-first",
         "o-2026-12-08-casa-papel-urgency-01a254ce-wait-production",
-        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall"
+        "o-2026-12-08-casa-papel-urgency-01a254ce-leave-recall",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production"
       ],
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
-      "nextReview": "Recall obligation phrase after a gap, preserving que."
+      "nextReview": "Recall obligation phrase after a gap, preserving que.",
+      "note": "Fear/trust lesson: full obligation clause correctly understood/produced without missing que."
     },
     {
       "id": "g-salir-de-aqui",
@@ -7506,6 +7633,63 @@
       "lastPractised": "2026-12-08",
       "lastSeen": "2026-12-08",
       "nextReview": "Recall selected forms in fresh contexts after a gap; review embedded dónde/está accents separately."
+    },
+    {
+      "id": "g-tener-miedo",
+      "pattern": "Tengo miedo / tenemos miedo",
+      "meaning": "Say I am / we are afraid using tener.",
+      "status": "used_successfully",
+      "explanation": "Spanish uses tener miedo, literally have fear. Tengo miedo and Tenemos miedo correctly understood and produced. No tienes miedo later explained as statement You aren't afraid, distinct from reassurance.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-wait",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-leave",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-production",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-fear-short"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall singular/plural fear statements after a gap."
+    },
+    {
+      "id": "g-confio-en",
+      "pattern": "(No) confío en + el plan / ti",
+      "meaning": "Say I trust or do not trust a plan/person.",
+      "status": "used_with_correction",
+      "explanation": "Confío en means I trust; ti refers to you after en. Complete meanings understood and confio en ti wording recalled, with accent supplied.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-plan",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-you-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-trust-production"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall trust phrase and confío accent after a gap."
+    },
+    {
+      "id": "g-no-tengas-miedo",
+      "pattern": "No tengas miedo",
+      "meaning": "Reassure one person: Don't be afraid.",
+      "status": "used_successfully",
+      "explanation": "Learnt as a fixed reassurance. Initial No tienes miedo is an indicative statement You aren't afraid; corrected to No tengas miedo. Final correct phrase retained after contrast and one intervening response, not durable mastery.",
+      "sessionIds": [
+        "2026-12-08-casa-papel-fear-trust-01a254ce"
+      ],
+      "observationIds": [
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-meaning",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-first",
+        "o-2026-12-08-casa-papel-fear-trust-01a254ce-reassurance-recall"
+      ],
+      "lastPractised": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "nextReview": "Recall reassurance after a longer gap, preserving tengas rather than tienes."
     }
   ],
   "practiceUnits": [
@@ -9660,6 +9844,90 @@
       "selection": "enabled",
       "lastAttempt": "2026-12-08",
       "lastAttemptSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-fear-statements",
+      "title": "Understand and say a fear statement",
+      "grammarIds": [
+        "g-tener-miedo",
+        "g-pero",
+        "g-tenemos-que",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-miedo",
+        "v-tengo-miedo",
+        "v-tenemos",
+        "v-pero",
+        "v-tenemos-que",
+        "v-esperar"
+      ],
+      "prompt": "Say in Spanish: We're afraid, but we have to wait.",
+      "modelAnswer": "Tenemos miedo, pero tenemos que esperar.",
+      "feedbackFocus": "Separate fear statement from reassurance, trust meaning and written accents. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 4,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Meanings mostly correct except one pero/because error; full plural production and later Tengo miedo correctly recalled.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-trust",
+      "title": "Understand and say I trust you",
+      "grammarIds": [
+        "g-confio-en",
+        "g-tener-miedo",
+        "g-pero"
+      ],
+      "vocabularyIds": [
+        "v-confio-en",
+        "v-ti",
+        "v-plan",
+        "v-tengo-miedo",
+        "v-pero"
+      ],
+      "prompt": "Say in Spanish: I trust you.",
+      "modelAnswer": "Confío en ti.",
+      "feedbackFocus": "Separate fear statement from reassurance, trust meaning and written accents. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 3,
+      "lastOutcome": "used_with_correction",
+      "lastAttemptVariant": "Both trust meanings correct; complete Confio en ti wording produced with accent supplied.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-series-reassurance",
+      "title": "Reassure someone not to be afraid",
+      "grammarIds": [
+        "g-no-tengas-miedo",
+        "g-tenemos-statement"
+      ],
+      "vocabularyIds": [
+        "v-no-tengas-miedo",
+        "v-miedo",
+        "v-tenemos",
+        "v-plan"
+      ],
+      "prompt": "Say in Spanish: Don't be afraid. We have a plan.",
+      "modelAnswer": "No tengas miedo. Tenemos un plan.",
+      "feedbackFocus": "Separate fear statement from reassurance, trust meaning and written accents. Original practice is not verified dialogue; listening untested.",
+      "attemptCount": 3,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Meaning correct; first production No tienes changed statement/command intent. Final No tengas miedo retained after contrast and one intervening response.",
+      "seconds": 60,
+      "optional": true,
+      "selection": "enabled",
+      "lastAttempt": "2026-12-08",
+      "lastAttemptSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
       "nextReview": "after_a_gap"
     }
   ]

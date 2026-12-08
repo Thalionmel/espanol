@@ -195,14 +195,20 @@
     "g-tenemos-statement",
     "g-tenemos-que",
     "g-salir-de-aqui",
-    "g-saber-forms"
+    "g-saber-forms",
+    "g-tener-miedo",
+    "g-confio-en",
+    "g-no-tengas-miedo"
   ],
   "nextUnitIds": [
+    "u-series-reassurance",
+    "u-series-trust",
+    "u-series-fear-statements",
     "u-series-dont-know",
+    "u-series-obligation",
     "u-series-we-dont-know",
     "u-series-nobody-knows",
     "u-series-want-truth",
-    "u-series-obligation",
     "u-series-location",
     "u-series-money-exchange",
     "u-series-plan-wait",
@@ -292,7 +298,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-08-casa-papel-knowledge-01a254ce",
+  "latestSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
@@ -321,8 +327,8 @@
       "requestedOn": "2026-12-08",
       "goal": "Understand and watch La casa de papel in Spanish",
       "source": "Explicit learner request",
-      "assessment": "Third goal-focused written lesson: all intended meanings understood; knowledge forms produced, with embedded dónde/está accents supported. Todavía no nuance correctly recalled. Listening remains unassessed.",
-      "latestSessionId": "2026-12-08-casa-papel-knowledge-01a254ce"
+      "assessment": "Fourth goal-focused written lesson: fear/trust meanings and productions mostly correct; reassurance statement/command repaired within session, conjunction nuance and confío accent need later review. Listening remains unassessed.",
+      "latestSessionId": "2026-12-08-casa-papel-fear-trust-01a254ce"
     }
   ]
 }
