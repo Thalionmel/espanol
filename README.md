@@ -253,3 +253,5 @@ This public repository excludes unrelated work contents and personal circumstanc
 No application, dependency installation, server, or deployment is needed to use these records.
 
 - [Recipe recall: comprueba and más spelling](data/sessions/2026-11-27-recipes-01a21c6e.json) — Correct sentence pattern; command spelling and accent corrected, with delayed recall still to revisit.
+
+Latest brief recall (9 December): **Tenemos que revisarlo** was recalled correctly, retaining **que** and attaching **lo** after a gap. The full exit phrase and listening remain untested in this recall. [Session evidence](data/sessions/2026-12-09-obligation-recall-01a25b5c.json).

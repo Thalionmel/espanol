@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "vocabulary": [
     {
       "id": "v-quiero",
@@ -1009,17 +1009,20 @@
       "spanish": "revisarlo",
       "english": "to review / check it",
       "status": "used_successfully",
-      "note": "Initially separated as revisar lo; then used correctly in Queremos revisarlo. Recall after a gap remains untested.",
+      "note": "Initially separated as revisar lo; then used correctly in Queremos revisarlo. Recall after a gap remains untested. Brief recall 9 December: Tenemos que revisarlo correctly retained que and attached lo after a gap; the full exit phrase and listening were not retested.",
       "observationIds": [
         "o-l3-spacing",
         "o-l3-queremos",
-        "o-l3-reason-success"
+        "o-l3-reason-success",
+        "o-2026-12-09-obligation-recall-01a25b5c-review"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
+      "lastSeen": "2026-12-09",
       "sessionIds": [
-        "2026-11-10-03"
-      ]
+        "2026-11-10-03",
+        "2026-12-09-obligation-recall-01a25b5c"
+      ],
+      "lastPractised": "2026-12-09"
     },
     {
       "id": "v-regla",
@@ -4984,16 +4987,17 @@
       "spanish": "tenemos que…",
       "english": "we have to…",
       "status": "used_with_correction",
-      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately. Fear/trust lesson: complete Tenemos miedo pero tenemos que esperar correctly understood and produced. Practice: obligation meaning correct and Spanish que retained in full fear/wait sentence. Practice 2: obligation que correctly retained in full exit/cause production. Practice 3: tenemos que retained in both exit attempts. Review/wait lesson: obligation meaning understood, but que omitted in final exit production and corrected.",
+      "note": "Meaning understood. First Spanish exit attempt omitted que; later wait and exit productions retained it after intervening material. Other spelling/accents assessed separately. Fear/trust lesson: complete Tenemos miedo pero tenemos que esperar correctly understood and produced. Practice: obligation meaning correct and Spanish que retained in full fear/wait sentence. Practice 2: obligation que correctly retained in full exit/cause production. Practice 3: tenemos que retained in both exit attempts. Review/wait lesson: obligation meaning understood, but que omitted in final exit production and corrected. Brief recall 9 December: Tenemos que revisarlo correctly retained que and attached lo after a gap; the full exit phrase and listening were not retested.",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "sessionIds": [
         "2026-12-08-casa-papel-urgency-01a254ce",
         "2026-12-08-casa-papel-fear-trust-01a254ce",
         "2026-12-08-casa-papel-practice-01a254ce",
         "2026-12-08-casa-papel-practice-02-01a254ce",
         "2026-12-08-casa-papel-practice-03-01a254ce",
-        "2026-12-08-casa-papel-review-wait-01a254ce"
+        "2026-12-08-casa-papel-review-wait-01a254ce",
+        "2026-12-09-obligation-recall-01a25b5c"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
@@ -5009,8 +5013,10 @@
         "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-first",
         "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-recall",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-money",
-        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-exit-recall"
-      ]
+        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-exit-recall",
+        "o-2026-12-09-obligation-recall-01a25b5c-review"
+      ],
+      "lastPractised": "2026-12-09"
     },
     {
       "id": "v-salir",
@@ -7913,7 +7919,8 @@
         "2026-12-08-casa-papel-practice-01a254ce",
         "2026-12-08-casa-papel-practice-02-01a254ce",
         "2026-12-08-casa-papel-practice-03-01a254ce",
-        "2026-12-08-casa-papel-review-wait-01a254ce"
+        "2026-12-08-casa-papel-review-wait-01a254ce",
+        "2026-12-09-obligation-recall-01a25b5c"
       ],
       "observationIds": [
         "o-2026-12-08-casa-papel-urgency-01a254ce-leave-meaning",
@@ -7929,12 +7936,13 @@
         "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-first",
         "o-2026-12-08-casa-papel-practice-03-01a254ce-exit-recall",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-money",
-        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-exit-recall"
+        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-exit-recall",
+        "o-2026-12-09-obligation-recall-01a25b5c-review"
       ],
-      "lastPractised": "2026-12-08",
-      "lastSeen": "2026-12-08",
+      "lastPractised": "2026-12-09",
+      "lastSeen": "2026-12-09",
       "nextReview": "Recall obligation phrase after a gap, preserving que.",
-      "note": "Fear/trust lesson: full obligation clause correctly understood/produced without missing que. Practice: obligation understood and que correctly retained in Spanish fear/wait production. Practice 2: obligation que retained in full exit/cause production. Practice 3: obligation construction retained in both exit attempts. Review/wait lesson: comprehension correct, but final Tenemos salir omitted que; correction given, no retry."
+      "note": "Fear/trust lesson: full obligation clause correctly understood/produced without missing que. Practice: obligation understood and que correctly retained in Spanish fear/wait production. Practice 2: obligation que retained in full exit/cause production. Practice 3: obligation construction retained in both exit attempts. Review/wait lesson: comprehension correct, but final Tenemos salir omitted que; correction given, no retry. Brief recall 9 December: Tenemos que revisarlo correctly retained que and attached lo after a gap; the full exit phrase and listening were not retested."
     },
     {
       "id": "g-salir-de-aqui",
@@ -10086,14 +10094,14 @@
       "prompt": "Say in Spanish: We have to get out of here.",
       "modelAnswer": "Tenemos que salir de aquí.",
       "feedbackFocus": "Assess complete written meaning, obligation markers and temporal nuance separately. Original practice is not verified dialogue; listening untested.",
-      "attemptCount": 9,
-      "lastOutcome": "used_with_correction",
-      "lastAttemptVariant": "Espera correctly recalled after three intervening prompts and de aquí retained after prior-session repair. Que omitted from tenemos que salir and corrected; aquí accent/opening exclamation marks supplied. No subsequent retry yet.",
+      "attemptCount": 10,
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Correct Tenemos que revisarlo after a gap, retaining que. The unit's full salir de aquí model was not retested.",
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "lastAttempt": "2026-12-08",
-      "lastAttemptSessionId": "2026-12-08-casa-papel-review-wait-01a254ce",
+      "lastAttempt": "2026-12-09",
+      "lastAttemptSessionId": "2026-12-09-obligation-recall-01a25b5c",
       "nextReview": "after_a_gap"
     },
     {

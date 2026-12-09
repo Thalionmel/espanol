@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-09-obligation-recall-01a25b5c",
+  "date": "2026-12-09",
+  "source": "Optional recall during ordinary work",
+  "lessonType": "brief-recall",
+  "lessonTheme": "Obligation with tenemos que and attached object pronoun",
+  "materialNote": "Original practice, not verified source dialogue.",
+  "coverage": {
+    "prompts": 1,
+    "learnerResponses": 1,
+    "spanishProductionPrompts": 1
+  },
+  "summary": "Tenemos que revisarlo was recalled correctly. Que was retained after the omission in the previous recorded exit sentence; revisarlo was also correctly joined after a long gap.",
+  "observations": [
+    {
+      "id": "o-2026-12-09-obligation-recall-01a25b5c-review",
+      "promptNumber": 1,
+      "kind": "spanish_production",
+      "prompt": "How would you say: We have to review this?",
+      "learnerText": "Tenemos que revisarlo",
+      "correctedText": "Tenemos que revisarlo.",
+      "grammarIds": [
+        "g-tenemos-que"
+      ],
+      "vocabularyIds": [
+        "v-tenemos-que",
+        "v-revisarlo"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Natural equivalent meaning We have to review it. Que retained and revisarlo correctly joined. This does not independently test salir de aquí, listening or durable mastery."
+    }
+  ],
+  "nextSteps": [
+    "Revisit tenemos que salir de aquí after intervening material, checking que and de separately.",
+    "Keep recall brief and optional during ordinary work."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One correct written production after a gap; no new listening evidence or mastery claim."
+}
