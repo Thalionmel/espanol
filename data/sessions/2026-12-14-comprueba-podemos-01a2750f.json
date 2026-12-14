@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-14-comprueba-podemos-01a2750f",
+  "date": "2026-12-14",
+  "source": "Optional brief practice during ordinary conversation",
+  "lessonType": "brief-practice",
+  "lessonTheme": "Comprueba si + podemos + infinitive",
+  "coverage": {
+    "models": 1,
+    "learnerResponses": 1,
+    "independentRecallPrompts": 1
+  },
+  "summary": "Comprueba and feminine publicarla were retained; podemos was omitted and supplied in a concise correction.",
+  "observations": [
+    {
+      "id": "o-2026-12-14-comprueba-podemos-01a2750f-finite-clause",
+      "kind": "spanish_production",
+      "prompt": "Say: Check whether we can publish it. It refers to la función. No model was supplied in the prompt.",
+      "learnerText": "Comprueba si publicarla",
+      "correctedText": "Comprueba si podemos publicarla.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-podemos-infinitive",
+        "g-object-gender"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-si-whether",
+        "v-podemos",
+        "v-publicar"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "The tutor supplied podemos after si to preserve whether we can, followed by the infinitive publicarla.",
+      "support": "Recall attempt before the correction; no subsequent retry or retention check."
+    }
+  ],
+  "nextSteps": [
+    "Recall the complete finite clause after si after intervening material.",
+    "Preserve the learner's selected topics and optional practice preference."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One partial written production with a correction; no evidence of durable mastery or listening comprehension."
+}

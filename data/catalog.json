@@ -9099,11 +9099,11 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 17,
-      "lastAttempt": "2026-12-02",
-      "lastAttemptSessionId": "2026-12-02-other-options-01a235c9",
-      "lastAttemptVariant": "With Comprueba si hay cued, correctly used plural otras opciones without una. This differed from the singular target but was acknowledged as valid; independent verb and singular-accent recall not tested.",
-      "lastOutcome": "used_successfully",
+      "attemptCount": 18,
+      "lastAttempt": "2026-12-14",
+      "lastAttemptSessionId": "2026-12-14-comprueba-podemos-01a2750f",
+      "lastAttemptVariant": "Correctly retained comprueba and feminine publicarla, but omitted podemos in the requested whether-we-can clause. Tutor supplied Comprueba si podemos publicarla; no retry yet.",
+      "lastOutcome": "used_with_correction",
       "nextReview": "after_a_gap"
     },
     {
