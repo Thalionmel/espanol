@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-14-podemos-convertir-01a273ac",
+  "date": "2026-12-14",
+  "source": "Optional brief practice during ordinary conversation",
+  "lessonType": "brief-practice",
+  "lessonTheme": "Podemos + infinitive and convertir X en Y",
+  "coverage": {
+    "models": 1,
+    "learnerResponses": 1,
+    "independentRecallPrompts": 0
+  },
+  "summary": "Podemos convertir regalos en premios was repeated accurately after a supplied model. No correction was needed.",
+  "observations": [
+    {
+      "id": "o-2026-12-14-podemos-convertir-01a273ac-model-repeat",
+      "kind": "spanish_production",
+      "prompt": "Tutor model: Podemos convertir regalos en premios.",
+      "learnerText": "Podemos convertir regalos en premios",
+      "correctedText": "Podemos convertir regalos en premios.",
+      "grammarIds": [
+        "g-podemos-infinitive",
+        "g-convertir-en"
+      ],
+      "vocabularyIds": [
+        "v-podemos",
+        "v-convertir",
+        "v-regalo",
+        "v-premio"
+      ],
+      "outcome": "used_successfully",
+      "feedback": "Correct full sentence. The tutor explained that podemos takes an infinitive.",
+      "support": "Exact model was supplied before this response; not independent recall."
+    }
+  ],
+  "nextSteps": [
+    "Recall podemos + infinitive after a gap, without showing the model.",
+    "Retain the learner's selected series-comprehension priorities."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One accurate model-supported written repetition; listening, independent transfer and durable mastery untested."
+}

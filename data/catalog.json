@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-14",
   "vocabulary": [
     {
       "id": "v-quiero",
@@ -1444,7 +1444,7 @@
       "spanish": "podemos",
       "english": "we can",
       "status": "used_successfully",
-      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar. Urgency lesson: can-we-leave question and negative ability understood; todavía-no temporal nuance corrected separately. Fear/trust lesson: no podemos salir negative ability understood; conjunction meaning corrected separately. Practice 2: no podemos salir interpreted as don't know how to get out; corrected to can't leave, contrasted with no sabemos. Practice 3: no podemos salir correctly understood as cannot leave, preserving yet. Review/wait lesson: full No podemos salir todavía produced correctly twice.",
+      "note": "Correct verb form throughout practice; object or negation initially missing in some responses, followed by correct No lo podemos publicar. Urgency lesson: can-we-leave question and negative ability understood; todavía-no temporal nuance corrected separately. Fear/trust lesson: no podemos salir negative ability understood; conjunction meaning corrected separately. Practice 2: no podemos salir interpreted as don't know how to get out; corrected to can't leave, contrasted with no sabemos. Practice 3: no podemos salir correctly understood as cannot leave, preserving yet. Review/wait lesson: full No podemos salir todavía produced correctly twice. 14 December: accurately repeated Podemos convertir regalos en premios after a supplied model; no independent recall claim.",
       "observationIds": [
         "o-l7-can-no-object",
         "o-l7-can-positive",
@@ -1466,10 +1466,11 @@
         "o-2026-12-08-casa-papel-practice-02-01a254ce-trust-ability",
         "o-2026-12-08-casa-papel-practice-03-01a254ce-ability",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-cannot-yet",
-        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first"
+        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first",
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
       "sessionIds": [
         "2026-11-10-07",
         "2026-11-10-08",
@@ -1483,8 +1484,10 @@
         "2026-12-08-casa-papel-fear-trust-01a254ce",
         "2026-12-08-casa-papel-practice-02-01a254ce",
         "2026-12-08-casa-papel-practice-03-01a254ce",
-        "2026-12-08-casa-papel-review-wait-01a254ce"
-      ]
+        "2026-12-08-casa-papel-review-wait-01a254ce",
+        "2026-12-14-podemos-convertir-01a273ac"
+      ],
+      "lastPractised": "2026-12-14"
     },
     {
       "id": "v-crear",
@@ -5438,6 +5441,51 @@
       "observationIds": [
         "o-2026-12-08-casa-papel-review-wait-01a254ce-reassurance-we-here"
       ]
+    },
+    {
+      "id": "v-convertir",
+      "spanish": "convertir",
+      "english": "to turn / convert",
+      "status": "used_successfully",
+      "note": "Accurately used in a repetition of a supplied model; independent recall is untested.",
+      "observationIds": [
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
+      ],
+      "sessionIds": [
+        "2026-12-14-podemos-convertir-01a273ac"
+      ],
+      "lastPractised": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "v-regalo",
+      "spanish": "regalo",
+      "english": "gift / present",
+      "status": "used_successfully",
+      "note": "Accurately used in a repetition of a supplied model; independent recall is untested.",
+      "observationIds": [
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
+      ],
+      "sessionIds": [
+        "2026-12-14-podemos-convertir-01a273ac"
+      ],
+      "lastPractised": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "v-premio",
+      "spanish": "premio",
+      "english": "prize",
+      "status": "used_successfully",
+      "note": "Accurately used in a repetition of a supplied model; independent recall is untested.",
+      "observationIds": [
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
+      ],
+      "sessionIds": [
+        "2026-12-14-podemos-convertir-01a273ac"
+      ],
+      "lastPractised": "2026-12-14",
+      "lastSeen": "2026-12-14"
     }
   ],
   "grammar": [
@@ -6276,10 +6324,11 @@
         "o-2026-12-08-casa-papel-practice-02-01a254ce-trust-ability",
         "o-2026-12-08-casa-papel-practice-03-01a254ce-ability",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-cannot-yet",
-        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first"
+        "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first",
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
       ],
       "nextReview": "Publicamos was grammatical but did not express requested can publish. After podemos-publicar model, correctly transferred Dime si podemos probarlo. Recheck ability meaning after a gap.",
-      "lastPractised": "2026-12-08",
+      "lastPractised": "2026-12-14",
       "sessionIds": [
         "2026-11-10-07",
         "2026-11-10-08",
@@ -6294,10 +6343,11 @@
         "2026-12-08-casa-papel-fear-trust-01a254ce",
         "2026-12-08-casa-papel-practice-02-01a254ce",
         "2026-12-08-casa-papel-practice-03-01a254ce",
-        "2026-12-08-casa-papel-review-wait-01a254ce"
+        "2026-12-08-casa-papel-review-wait-01a254ce",
+        "2026-12-14-podemos-convertir-01a273ac"
       ],
-      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately. Fear/trust lesson: negative ability meaning understood; separate pero/because error corrected. Practice 2: no podemos salir misread as lack of knowing how; corrected to inability to leave, with no sabemos contrast. Practice 3: no podemos salir correctly understood as inability, following prior confusion with lack of knowledge. Review/wait lesson: complete negative-ability phrase correctly produced twice.",
-      "lastSeen": "2026-12-08"
+      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately. Fear/trust lesson: negative ability meaning understood; separate pero/because error corrected. Practice 2: no podemos salir misread as lack of knowing how; corrected to inability to leave, with no sabemos contrast. Practice 3: no podemos salir correctly understood as inability, following prior confusion with lack of knowledge. Review/wait lesson: complete negative-ability phrase correctly produced twice. 14 December: accurately repeated Podemos convertir regalos en premios after a supplied model; no independent recall claim.",
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "g-estar-readiness",
@@ -8100,6 +8150,22 @@
       "lastSeen": "2026-12-08",
       "nextReview": "Recall reassurance after a longer gap, preserving tengas rather than tienes.",
       "note": "Practice: reassurance correctly recalled in both initial/final prompts after prior lesson contrast. Practice 2: meanings of No tienes miedo / No tengas miedo reversed; final reassurance correctly produced after three intervening prompts. Practice 3: No tengas miedo correctly understood as reassurance, distinct from statement prompt 3. Review/wait lesson: reassurance meaning correctly understood again."
+    },
+    {
+      "id": "g-convertir-en",
+      "pattern": "convertir X en Y",
+      "meaning": "turn X into Y",
+      "status": "used_successfully",
+      "explanation": "Podemos convertir regalos en premios = We can turn gifts into prizes.",
+      "note": "Used in model-supported repetition; independent transfer remains untested.",
+      "observationIds": [
+        "o-2026-12-14-podemos-convertir-01a273ac-model-repeat"
+      ],
+      "sessionIds": [
+        "2026-12-14-podemos-convertir-01a273ac"
+      ],
+      "lastPractised": "2026-12-14",
+      "lastSeen": "2026-12-14"
     }
   ],
   "practiceUnits": [
@@ -10362,6 +10428,32 @@
       "lastAttemptSessionId": "2026-12-08-casa-papel-review-wait-01a254ce",
       "lastAttemptVariant": "New espera command correctly used after model, with complete negative ability and todavía accent; opening exclamation mark supplied. Espera correctly recalled after three intervening prompts and de aquí retained after prior-session repair. Que omitted from tenemos que salir and corrected; aquí accent/opening exclamation marks supplied. No subsequent retry yet.",
       "lastOutcome": "used_successfully",
+      "nextReview": "after_a_gap"
+    },
+    {
+      "id": "u-convertir-en",
+      "title": "Turn something into something else",
+      "grammarIds": [
+        "g-podemos-infinitive",
+        "g-convertir-en"
+      ],
+      "vocabularyIds": [
+        "v-podemos",
+        "v-convertir",
+        "v-regalo",
+        "v-premio"
+      ],
+      "prompt": "Say: We can turn gifts into prizes.",
+      "modelAnswer": "Podemos convertir regalos en premios.",
+      "feedbackFocus": "Use an infinitive after podemos and en for the resulting thing.",
+      "seconds": 45,
+      "optional": true,
+      "selection": "enabled",
+      "attemptCount": 1,
+      "lastAttempt": "2026-12-14",
+      "lastAttemptSessionId": "2026-12-14-podemos-convertir-01a273ac",
+      "lastOutcome": "used_successfully",
+      "lastAttemptVariant": "Accurate repetition of the tutor's model; no independent recall tested.",
       "nextReview": "after_a_gap"
     }
   ]

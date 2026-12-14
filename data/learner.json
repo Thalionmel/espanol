@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "learnerId": "primary",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-14",
   "interfaceLanguage": "en",
   "targetLanguage": "es",
   "selfReportedLevel": "Speaks a little Spanish",
@@ -283,7 +283,8 @@
     "u-regular-er-we",
     "u-necesitamos",
     "u-usar-logo",
-    "u-open-file"
+    "u-open-file",
+    "u-convertir-en"
   ],
   "reviewPolicy": {
     "mode": "During suitable conversations; no reminders or background scheduling",
@@ -299,7 +300,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-09-obligation-recall-01a25b5c",
+  "latestSessionId": "2026-12-14-podemos-convertir-01a273ac",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
