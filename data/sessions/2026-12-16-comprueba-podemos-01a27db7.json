@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-16-comprueba-podemos-01a27db7",
+  "date": "2026-12-16",
+  "source": "Optional brief practice during ordinary conversation",
+  "lessonType": "brief-practice",
+  "lessonTheme": "Recall the finite clause after Comprueba si",
+  "coverage": {
+    "models": 1,
+    "learnerResponses": 1,
+    "independentRecallPrompts": 1
+  },
+  "summary": "Comprueba si and feminine publicarla were recalled. Podemos was omitted again and supplied in the correction.",
+  "observations": [
+    {
+      "id": "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+      "kind": "spanish_production",
+      "prompt": "Recall how to say ‘Check whether we can publish it.’ ‘It’ refers to la función. No model was supplied.",
+      "learnerText": "Comprueba si publicarla",
+      "correctedText": "Comprueba si podemos publicarla.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-podemos-infinitive",
+        "g-object-gender"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-si-whether",
+        "v-podemos",
+        "v-publicar"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Podemos supplies ‘we can’ and takes the infinitive publicarla.",
+      "support": "Independent recall before one correction. No post-correction attempt observed."
+    }
+  ],
+  "nextSteps": [
+    "Revisit another complete ability clause after si following intervening practice."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One written recall attempt with correction. No post-correction retry or listening evidence."
+}

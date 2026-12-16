@@ -257,3 +257,5 @@ No application, dependency installation, server, or deployment is needed to use 
 Latest brief recall (9 December): **Tenemos que revisarlo** was recalled correctly, retaining **que** and attaching **lo** after a gap. The full exit phrase and listening remain untested in this recall. [Session evidence](data/sessions/2026-12-09-obligation-recall-01a25b5c.json).
 
 Brief practice (14 December): **Podemos convertir regalos en premios** was repeated accurately after a supplied model. Independent recall and listening were not tested. [Session evidence](data/sessions/2026-12-14-podemos-convertir-01a273ac.json).
+
+Brief recall (16 December): **Comprueba si** and **publicarla** were recalled. **Podemos** was supplied in the correction. [Session evidence](data/sessions/2026-12-16-comprueba-podemos-01a27db7.json).

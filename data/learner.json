@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "learnerId": "primary",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-16",
   "interfaceLanguage": "en",
   "targetLanguage": "es",
   "selfReportedLevel": "Speaks a little Spanish",
@@ -300,7 +300,7 @@
     ],
     "intervalsAreFlexible": true
   },
-  "latestSessionId": "2026-12-14-comprueba-podemos-01a2750f",
+  "latestSessionId": "2026-12-16-comprueba-podemos-01a27db7",
   "disclosureAuthorization": {
     "publicLearningRecord": true,
     "ongoingUpdatesAuthorized": true,
