@@ -1470,7 +1470,8 @@
         "o-2026-12-08-casa-papel-review-wait-01a254ce-cannot-yet",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first",
         "o-2026-12-14-podemos-convertir-01a273ac-model-repeat",
-        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause"
+        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
       ],
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-16",
@@ -1489,7 +1490,8 @@
         "2026-12-08-casa-papel-practice-03-01a254ce",
         "2026-12-08-casa-papel-review-wait-01a254ce",
         "2026-12-14-podemos-convertir-01a273ac",
-        "2026-12-16-comprueba-podemos-01a27db7"
+        "2026-12-16-comprueba-podemos-01a27db7",
+        "2026-12-16-podemos-ver-01a27e6d"
       ],
       "lastPractised": "2026-12-16"
     },
@@ -2364,7 +2366,8 @@
         "2026-11-27-recipes-01a21c6e",
         "2026-11-30-comment-recall-01a21d37",
         "2026-12-01-problem-recall-01a23178",
-        "2026-12-16-comprueba-podemos-01a27db7"
+        "2026-12-16-comprueba-podemos-01a27db7",
+        "2026-12-16-podemos-ver-01a27e6d"
       ],
       "observationIds": [
         "o-2026-11-11-08-tell-ready",
@@ -2381,8 +2384,10 @@
         "o-2026-11-27-recipes-01a21c6e-check",
         "o-2026-11-30-comment-recall-01a21d37-check",
         "o-2026-12-01-problem-recall-01a23178-check",
-        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause"
-      ]
+        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
+      ],
+      "lastPractised": "2026-12-16"
     },
     {
       "id": "v-publicamos",
@@ -2774,7 +2779,8 @@
         "2026-11-30-comment-recall-01a21d37",
         "2026-12-01-problem-recall-01a23178",
         "2026-12-08-review-options-momento-01a254ce",
-        "2026-12-16-comprueba-podemos-01a27db7"
+        "2026-12-16-comprueba-podemos-01a27db7",
+        "2026-12-16-podemos-ver-01a27e6d"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -2794,8 +2800,10 @@
         "o-2026-12-01-problem-recall-01a23178-check",
         "o-2026-12-08-review-options-momento-01a254ce-options-first",
         "o-2026-12-08-review-options-momento-01a254ce-options-final",
-        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause"
-      ]
+        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
+      ],
+      "lastPractised": "2026-12-16"
     },
     {
       "id": "v-hay",
@@ -5494,6 +5502,38 @@
       ],
       "lastPractised": "2026-12-14",
       "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "v-ver",
+      "spanish": "ver",
+      "english": "to see",
+      "status": "used_with_correction",
+      "note": "Corrected vider to ver after podemos.",
+      "firstSeen": "2026-12-16",
+      "sessionIds": [
+        "2026-12-16-podemos-ver-01a27e6d"
+      ],
+      "observationIds": [
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
+      ],
+      "lastPractised": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    {
+      "id": "v-los-mensajes",
+      "spanish": "los mensajes",
+      "english": "the messages",
+      "status": "used_successfully",
+      "note": "Supplied in the prompt and used correctly.",
+      "firstSeen": "2026-12-16",
+      "sessionIds": [
+        "2026-12-16-podemos-ver-01a27e6d"
+      ],
+      "observationIds": [
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
+      ],
+      "lastPractised": "2026-12-16",
+      "lastSeen": "2026-12-16"
     }
   ],
   "grammar": [
@@ -6337,7 +6377,8 @@
         "o-2026-12-08-casa-papel-review-wait-01a254ce-cannot-yet",
         "o-2026-12-08-casa-papel-review-wait-01a254ce-wait-command-first",
         "o-2026-12-14-podemos-convertir-01a273ac-model-repeat",
-        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause"
+        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
       ],
       "nextReview": "Practise independent recall of a complete clause after si with podemos + an infinitive. Podemos was omitted again on 16 December.",
       "lastPractised": "2026-12-16",
@@ -6357,9 +6398,10 @@
         "2026-12-08-casa-papel-practice-03-01a254ce",
         "2026-12-08-casa-papel-review-wait-01a254ce",
         "2026-12-14-podemos-convertir-01a273ac",
-        "2026-12-16-comprueba-podemos-01a27db7"
+        "2026-12-16-comprueba-podemos-01a27db7",
+        "2026-12-16-podemos-ver-01a27e6d"
       ],
-      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately. Fear/trust lesson: negative ability meaning understood; separate pero/because error corrected. Practice 2: no podemos salir misread as lack of knowing how; corrected to inability to leave, with no sabemos contrast. Practice 3: no podemos salir correctly understood as inability, following prior confusion with lack of knowledge. Review/wait lesson: complete negative-ability phrase correctly produced twice. 14 December: accurately repeated Podemos convertir regalos en premios after a supplied model; no independent recall claim.",
+      "note": "Urgency lesson: ¿Podemos salir? and no podemos salir meanings understood; todavía-no nuance corrected separately. Fear/trust lesson: negative ability meaning understood; separate pero/because error corrected. Practice 2: no podemos salir misread as lack of knowing how; corrected to inability to leave, with no sabemos contrast. Practice 3: no podemos salir correctly understood as inability, following prior confusion with lack of knowledge. Review/wait lesson: complete negative-ability phrase correctly produced twice. 14 December: accurately repeated Podemos convertir regalos en premios after a supplied model; no independent recall claim. 16 December: Podemos recalled with the opening supplied. Corrected vider to ver.",
       "lastSeen": "2026-12-16"
     },
     {
@@ -7060,7 +7102,8 @@
         "2026-12-01-problem-recall-01a23178",
         "2026-12-01-check-option-4e8d2b",
         "2026-12-08-review-options-momento-01a254ce",
-        "2026-12-16-comprueba-podemos-01a27db7"
+        "2026-12-16-comprueba-podemos-01a27db7",
+        "2026-12-16-podemos-ver-01a27e6d"
       ],
       "observationIds": [
         "o-2026-11-11-14-partial-ready",
@@ -7081,12 +7124,13 @@
         "o-2026-12-01-check-option-4e8d2b-check",
         "o-2026-12-08-review-options-momento-01a254ce-options-first",
         "o-2026-12-08-review-options-momento-01a254ce-options-final",
-        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause"
+        "o-2026-12-16-comprueba-podemos-01a27db7-finite-clause",
+        "o-2026-12-16-podemos-ver-01a27e6d-recall"
       ],
       "lastPractised": "2026-12-16",
       "nextReview": "Recall after a gap, preserving más; no corrected accent retry observed.",
       "lastSeen": "2026-12-16",
-      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed. Review: command frame correct initially, but clause omitted hay; final full request including hay recalled after intervening total-price/closing practice."
+      "note": "Recipe recall on 27 November: si hay and recetas were correct. Compruepa needed comprueba; mas needed más. A corrected model was given; no corrected retry observed. On 30 November, si hay was correct with a comprobar + si + hay hint. Combrueba needed comprueba, and commentarios needed comentarios with one m. No corrected retry observed. On 1 December, recalled 'comprueba si hay un problema' correctly after an English prompt without a fresh model; command spelling, si hay and masculine un problema were correct. Capitalization/punctuation supplied; one successful recall is not mastery. Recalled Comprueba si hay correctly without a fresh verb model. With otra opción supplied as vocabulary, wrote 'una otra opcion'; corrected to otra opción, omitting una and restoring the accent. No corrected retry observed. Review: command frame correct initially, but clause omitted hay; final full request including hay recalled after intervening total-price/closing practice. 16 December: Podemos recalled with the opening supplied. Corrected vider to ver."
     },
     {
       "id": "g-hay-existential",
@@ -9114,10 +9158,10 @@
       "seconds": 60,
       "optional": true,
       "selection": "enabled",
-      "attemptCount": 18,
-      "lastAttempt": "2026-12-14",
-      "lastAttemptSessionId": "2026-12-14-comprueba-podemos-01a2750f",
-      "lastAttemptVariant": "Correctly retained comprueba and feminine publicarla, but omitted podemos in the requested whether-we-can clause. Tutor supplied Comprueba si podemos publicarla; no retry yet.",
+      "attemptCount": 19,
+      "lastAttempt": "2026-12-16",
+      "lastAttemptSessionId": "2026-12-16-podemos-ver-01a27e6d",
+      "lastAttemptVariant": "Opening and object supplied. Podemos recalled, vider corrected to ver.",
       "lastOutcome": "used_with_correction",
       "nextReview": "after_a_gap"
     },

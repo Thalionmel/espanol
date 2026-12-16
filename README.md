@@ -259,3 +259,5 @@ Latest brief recall (9 December): **Tenemos que revisarlo** was recalled correct
 Brief practice (14 December): **Podemos convertir regalos en premios** was repeated accurately after a supplied model. Independent recall and listening were not tested. [Session evidence](data/sessions/2026-12-14-podemos-convertir-01a273ac.json).
 
 Brief recall (16 December): **Comprueba si** and **publicarla** were recalled. **Podemos** was supplied in the correction. [Session evidence](data/sessions/2026-12-16-comprueba-podemos-01a27db7.json).
+
+Brief recall (16 December) with the opening and object supplied. **Podemos** was recalled independently. The correction was **vider → ver** in **Comprueba si podemos ver los mensajes**. [Session evidence](data/sessions/2026-12-16-podemos-ver-01a27e6d.json).

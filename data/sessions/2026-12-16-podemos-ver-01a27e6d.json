@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-16-podemos-ver-01a27e6d",
+  "date": "2026-12-16",
+  "source": "Optional brief practice during ordinary conversation",
+  "lessonType": "brief-practice",
+  "lessonTheme": "Comprueba si podemos + infinitive",
+  "coverage": {
+    "models": 0,
+    "learnerResponses": 1,
+    "independentRecallPrompts": 1
+  },
+  "summary": "Podemos recalled after an earlier omission. The infinitive ver needed correction.",
+  "observations": [
+    {
+      "id": "o-2026-12-16-podemos-ver-01a27e6d-recall",
+      "kind": "spanish_production",
+      "prompt": "Say “Check whether we can see the messages” using Comprueba si and los mensajes.",
+      "learnerText": "comprueba si podemos vider los mensajes",
+      "correctedText": "Comprueba si podemos ver los mensajes.",
+      "grammarIds": [
+        "g-comprueba-si",
+        "g-podemos-infinitive"
+      ],
+      "vocabularyIds": [
+        "v-comprueba",
+        "v-si-whether",
+        "v-podemos",
+        "v-ver",
+        "v-los-mensajes"
+      ],
+      "outcome": "used_with_correction",
+      "feedback": "Podemos was correct. The infinitive for “to see” is ver.",
+      "support": "Opening and object supplied. Podemos was recalled independently."
+    }
+  ],
+  "nextSteps": [
+    "Recall ver after podemos in a different sentence after a gap."
+  ],
+  "skippedUnitIds": [],
+  "assessmentNote": "One written attempt. No post-correction retry."
+}
